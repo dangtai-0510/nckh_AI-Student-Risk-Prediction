@@ -1,0 +1,423 @@
+{
+ "source": "Sổ tay sinh viên Đại học Phenikaa, https://sotaysv.phenikaa-uni.edu.vn/home",
+ "retrieved": "2026-12-26",
+ "source_sha256": "49f024da5908c9816c727b948ca604e1c8fa615a374cb74d7be2411b863c0206",
+ "documents": [
+  {
+   "doc_id": "PKA-01",
+   "support_types": [
+    "academic_regulation"
+   ],
+   "title": "Điều kiện cảnh báo học tập",
+   "section": "I.6.1",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/6.-canh-bao-hoc-vu/6.1.-cuoi-moi-hoc-ky-sinh-vien-duoc-canh-bao-hoc-tap-neu-roi-vao-mot-trong-cac-truong-hop-sau",
+   "applies_only_if": null,
+   "legal_basis": null,
+   "not_stated": "số quyết định, ngày hiệu lực",
+   "text": "- Điểm trung bình học kỳ đạt dưới 0,80 đối với học kỳ đầu của khóa học, dưới 1,00 đối với các học kỳ tiếp theo;\n- Điểm trung bình tích lũy đạt dưới 1,20 đối với sinh viên trình độ năm thứ nhất, dưới 1,40 đối với sinh viên trình độ năm thứ 2, dưới 1,60 đối với sinh viên trình độ năm thứ ba hoặc dưới 1,80 đối với sinh viên trình độ các năm tiếp theo;\n- Sinh viên có số tín chỉ nợ đọng từ đầu khóa lớn hơn 24 tín chỉ.",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-02",
+   "support_types": [
+    "academic_regulation"
+   ],
+   "title": "Các trường hợp buộc thôi học",
+   "section": "I.6.2",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/6.-canh-bao-hoc-vu/6.2.-sinh-vien-bi-buoc-thoi-hoc-neu-roi-vao-mot-trong-cac-truong-hop-sau",
+   "applies_only_if": null,
+   "legal_basis": "Khoản 5 Điều 2 Quy chế đào tạo (thời gian học tối đa)",
+   "not_stated": "thời gian học tối đa cụ thể, ngày hiệu lực",
+   "text": "- Số lần cảnh báo học tập vượt quá 2 lần liên tiếp;\n- Vượt quá thời gian tối đa được phép học tại Trường quy định tại Khoản 5 Điều 2 của Quy chế đào tạo;\n- Không đăng ký học tập trong 02 học kỳ chính liên tiếp.\nTrường thông báo danh sách sinh viên bị buộc thôi học trên cổng thông tin điện tử của Trường, Khoa/Viện quản lý sinh viên thông báo cho sinh viên hoặc thông báo cho người thân của sinh viên (nếu có địa chỉ).",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-03",
+   "support_types": [
+    "academic_support"
+   ],
+   "title": "Học lại và học cải thiện",
+   "section": "I.5",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/5.-hoc-lai-hoc-cai-thien",
+   "applies_only_if": null,
+   "legal_basis": "Điều 4 Quy chế đào tạo trình độ đại học",
+   "not_stated": "số lần học lại tối đa, thời hạn đăng ký",
+   "text": "a. Học lại\n- Sinh viên có học phần không đạt sẽ phải đăng ký học lại theo quy định tại Điều 4 của Quy chế đào tạo trình độ đại học;\n- Sinh viên thực hiện đăng ký học lại trong các học kỳ tiếp theo như đăng ký học lần đầu;\n- Tùy theo điều kiện thực tế, Trường tổ chức cho sinh viên có nhu cầu học lại theo một trong hai hình thức: (1) Học lại theo lớp ghép; (2) Học lại theo lớp riêng.\nb. Học cải thiện điểm (học nâng điểm)\n- Sinh viên đã có điểm học phần đạt được đăng ký học lại để cải thiện điểm;\n- Điểm của học phần là điểm cao nhất trong các lần học;\n- Sinh viên đã hoàn thành chương trình đào tạo nếu có nguyện vọng học cải thiện điểm phải làm đơn xin hoãn xét tốt nghiệp.",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-04",
+   "support_types": [
+    "academic_support"
+   ],
+   "title": "Đăng ký và hủy học phần",
+   "section": "I.2.3",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/2.-dang-ky-hoc-phan/2.3.-cong-thong-tin",
+   "applies_only_if": null,
+   "legal_basis": null,
+   "not_stated": "số tín chỉ tối thiểu/tối đa mỗi học kỳ, hạn rút học phần",
+   "text": "Trước khi bắt đầu học kỳ mới (khoảng 4 tuần) Nhà trường sẽ thông báo Kế hoạch đăng ký học tập đến sinh viên;\nCăn cứ vào thời gian tổ chức đăng ký học của Nhà trường sinh viên đăng nhập vào hệ thống; chọn ĐĂNG KÝ TRỰC TUYẾN/ĐĂNG KÝ HỌC; chọn Kế hoạch tổ chức đăng ký học nhà trường đã ban hành (hình 3)\nTại màn hình giao diện (hình 3); chọn Kế hoạch đăng ký ở vùng ❺ nhấn dòng Tổng số tín chỉ đã đăng ký xuất hiện hình 5; để hủy lớp học phần nào nhấn nút lệnh HỦY tương ứng lớp học phần đó:",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-05",
+   "support_types": [
+    "academic_regulation",
+    "academic_support"
+   ],
+   "title": "Điều kiện dự thi kết thúc học phần",
+   "section": "I.4.1",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/4.-kiem-tra-danh-gia/4.1.-dieu-kien-du-thi-hoc-phan",
+   "applies_only_if": null,
+   "legal_basis": null,
+   "not_stated": "ngày hiệu lực",
+   "text": "1. Đáp ứng các điều kiện dự thi theo Đề cương chi tiết học phần.\n2. Đảm bảo tỷ lệ tham dự lớp học theo quy định:\n- Học phần chỉ có lý thuyết: tham dự tối thiểu 80% số giờ học lý thuyết.\n- Học phần có lý thuyết và thực hành/thí nghiệm: tham dự tối thiểu 80% số giờ học lý thuyết và 100% số giờ thực hành/thí nghiệm đối với lĩnh vực Sức khỏe hoặc 90% số giờ thực hành/thí nghiệm đối với các lĩnh vực khác.\n- Học phần chỉ có thực hành/thí nghiệm: tham dự 100% số giờ thực hành/thí nghiệm đối với lĩnh vực Sức khỏe hoặc 90% số giờ thực hành/thí nghiệm đối với các lĩnh vực khác.\n3. Không có điểm đánh giá thành phần bị điểm liệt.\nĐiểm liệt: Là điểm dưới 2,0 (thang điểm 10) đối với các học phần và dưới 5,0 đối với học phần đồ án/khóa luận tốt nghiệp.\n4. Hoàn thành nghĩa vụ học phí theo quy định của Trường;\n5. Phòng Khảo thí (Ban Đào tạo) là đầu mối phối hợp với Ban Tài chính Kế toán và các khoa chuyên môn xét điều kiện dự thi kết thúc học phần của sinh viên thông qua dữ liệu trên phần mềm quản lý đào tạo.",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-06",
+   "support_types": [
+    "academic_regulation"
+   ],
+   "title": "Hoãn thi và thi bổ sung",
+   "section": "I.4.4",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/4.-kiem-tra-danh-gia/4.4.-dieu-kien-hoan-thi-va-thi-bo-sung",
+   "applies_only_if": "có lý do bất khả kháng và minh chứng",
+   "legal_basis": null,
+   "not_stated": "hạn nộp đơn",
+   "text": "- Sinh viên chỉ được hoãn thi trong các trường hợp bất khả kháng như:\n(I) Lý do sức khỏe phải nằm viện, chữa trị hoặc do bác sĩ chỉ định (có giấy tờ hợp pháp của Trung tâm y tế cấp xã/phường trở lên hoặc trạm y tế Đại học Phenikaa);\n(II) Tai nạn giao thông hoặc những tình huống bất thường khác;\n(III) Việc hiếu -hỉ của gia đình mà sinh viên không thể vắng mặt (liên quan trực tiếp tới người thân ruột thịt trong gia đình);\n(IV) Triệu tập của cơ quan chức năng có thẩm quyền;\n(VI) Sinh viên tham gia các kỳ thi khác của Đại học tổ chức hoặc được Đại học cử đi tham dự (có QĐ cử đi).\nNhững lý do liên quan đến kế hoạch riêng như du lịch cùng gia đình, đã đặt vé di chuyển trong và ngoài nước…đều không được chấp nhận là lý do chính đáng để hoãn tham gia kỳ thi hoặc các hoạt động đánh giá khác.\n- Sinh viên chỉ được phép hoãn thi khi cung cấp đầy đủ minh chứng và Đơn xin hoãn thi theo quy định.\n- Những sinh viên được phép hoãn thi từ kỳ trước và chưa thi bổ sung được thi bổ sung các học phần có ở đợt thi gần nhất.",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-07",
+   "support_types": [
+    "academic_support",
+    "contact_advisor"
+   ],
+   "title": "Cố vấn học tập",
+   "section": "II.1.1",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/1.-co-van-hoc-tap/1.1.-co-van-hoc-tap-cvht",
+   "applies_only_if": null,
+   "legal_basis": null,
+   "not_stated": null,
+   "text": "CVHT tư vấn cho sinh viên về chương trình đào tạo, cách thức xây dựng kế hoạch học tập cho toàn khóa học đảm bảo phù hợp với năng lực và hoàn cảnh của sinh viên; đăng ký học phần của sinh viên; phương pháp học tập và NCKH, tư vấn hướng nghiệp và việc làm cho sinh viên.\n- Tư vấn về mục tiêu, nội dung chương trình đào tạo, lựa chọn học phần và xây dựng lộ trình học tập phù hợp với năng lực và điều kiện của sinh viên.\n- Xác nhận đăng ký học phần, theo dõi tiến độ học tập, quản lý và hỗ trợ sinh viên thuộc diện cảnh báo học tập.\n- Hỗ trợ sinh viên giải quyết các khó khăn, vướng mắc trong học tập; giải đáp các thắc mắc phát sinh.",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-08",
+   "support_types": [
+    "contact_advisor",
+    "finance"
+   ],
+   "title": "Cán bộ quản lý lớp",
+   "section": "II.1.2",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/1.-co-van-hoc-tap/1.2.-can-bo-quan-ly-lop-cbqll",
+   "applies_only_if": null,
+   "legal_basis": null,
+   "not_stated": "hồ sơ, thời hạn, điều kiện cụ thể",
+   "route_to_for": [
+    "bảo lưu",
+    "quay trở lại",
+    "thôi học",
+    "gia hạn học phí"
+   ],
+   "note": "Đầu mối đầu tiên cho bảo lưu, thôi học, gia hạn học phí theo FAQ câu 20 (PKA-24).",
+   "text": "- Quản lý, cập nhật và theo dõi thông tin, hồ sơ, trạng thái học tập của sinh viên trên các hệ thống của Đại học; hướng dẫn sinh viên sử dụng các nền tảng học tập và dịch vụ trực tuyến.\n- Tư vấn, hướng dẫn và hỗ trợ sinh viên thực hiện các thủ tục hành chính, học vụ và chế độ chính sách như bảo lưu, thôi học, chuyển ngành, học phí, bảo hiểm, giấy xác nhận và các thủ tục liên quan.",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-09",
+   "support_types": [
+    "finance"
+   ],
+   "title": "Nộp học phí",
+   "section": "I.3",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/3.-hoc-phi",
+   "applies_only_if": null,
+   "legal_basis": null,
+   "not_stated": "hạn nộp cụ thể, ngày hiệu lực",
+   "see_also": [
+    "PKA-24",
+    "PKA-14"
+   ],
+   "text": "Sinh viên đăng ký học phần -> Nộp học phí -> Kiểm tra thông tin -> Phản hồi (nếu có).\n- Thời gian đóng học phí: Học phí được thu sau khi sinh viên hoàn tất việc đăng ký tín chỉ học tập mỗi học kỳ. Nhà trường sẽ có thông báo thời gian cụ thể hoàn thành nghĩa vụ học phí đối với sinh viên\n- Mức thu và cách thức nộp học phí: Sinh viên đăng nhập vào cổng thông tin quản lý đào tạo bằng tài khoản cá nhân đã được cấp để tra cứu và thanh toán học phí online tại địa chỉ: https://qldtbeta.phenikaa-uni.edu.vn/congsinhvien/login.aspx\nLưu ý:\n- Sau thời hạn thu tiền học phí, cổng thanh toán học phí sẽ đóng, sinh viên không thực hiện được việc thanh toán học phí.\n- Sinh viên không nộp/ nộp không đủ học phí sẽ bị xóa tên khỏi danh sách học phần đã đăng ký; danh sách thi kết thúc học phần; hủy điểm học phần (nếu có); không được giao đề tài tốt nghiệp và không được hưởng các chế độ khen thưởng, học bổng của Nhà trường.\n- Sinh viên còn nợ học phí của các học kỳ trước sẽ không được đăng ký học phần của học kỳ tiếp theo.",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-10",
+   "support_types": [
+    "finance"
+   ],
+   "title": "Miễn, giảm học phí của Đại học Phenikaa",
+   "section": "II.2.4.2",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/2.-hoc-bong-va-che-do-chinh-sach/2.4-che-do-chinh-sach/2.4.2.-chinh-sach-mien-giam-hoc-phi-cua-dai-hoc-phenikaa",
+   "applies_only_if": "không thuộc diện miễn, giảm của Nhà nước; không có học bổng đầu khóa; học kỳ liền trước có GPA trên 3,2 và điểm rèn luyện trên 80; đủ số tín chỉ tối thiểu",
+   "legal_basis": "Quyết định 1652/QĐ-ĐHP-CTSV&KN ngày 28/04/2026",
+   "not_stated": null,
+   "text": "Căn cứ Quyết định số 1652/QĐ-ĐHP-CTSV&KN ngày 28/04/2026 của Giám đốc Đại học Phenikaa về việc ban hành Quy định về chính sách miễn, giảm học phí đối với sinh viên đại học hệ chính quy không thuộc đối tượng chính sách theo quy định của Nhà nước tại Đại học Phenikaa\n- Sinh viên có hoàn cảnh khó khăn không được hưởng chính sách miễn giảm theo quy định của Nhà nước;\n- Sinh viên có anh, chị, em ruột đang học tại Đại học Phenikaa;\n- Sinh viên nộp hồ sơ xét miễn, giảm trong thời gian 02 tuần sau khi có thông báo thu học phí của Đại học Phenikaa. Kết quả xét miễn, giảm được thông báo cho sinh viên trước thời điểm kết thúc đợt cuối cùng thu học phí của học kỳ xét.\n- Đang trong thời gian học tập của chương trình đào tạo chuẩn;\n- Không thuộc các đối tượng được hưởng chế độ chính sách được miễn, giảm học phí theo quy định của Nhà nước;\n- Không thuộc các đối tượng được học bổng đầu khóa của Đại học Phenikaa;\n- Học kỳ được xét phải học số tín chỉ tối thiểu theo quy định;\n- Điểm trung bình chung học tập của kỳ liền trước (GPA) > 3.2;\n- Điểm rèn luyện trung bình của kỳ liền trước > 80.\n1 | Hộ nghèo hoặc cận nghèo | 20 | A1\n2 | Mồ côi bố hoặc mẹ | 20 | A2\n3 | Hộ nghèo hoặc cận nghèo và mồ côi bố hoặc mẹ | 40 | A3\n4 | Hộ nghèo hoặc cận nghèo, bố hoặc mẹ mắc bệnh hiểm nghèo hoặc bị tai nạn không còn khả năng lao động | 40 | A4\n5 | Hộ nghèo hoặc cận nghèo, mồ côi bố hoặc mẹ, người còn lại mắc bệnh hiểm nghèo hoặc bị tai nạn không còn khả năng lao động | 45 | A5\n6 | Sinh viên bị bệnh hiểm nghèo hoặc gặp tai nạn mức độ nặng cần điều trị trong thời gian dài | 45 | A6\n7 | Gia đình chịu thiệt hại nặng nề do thiên tai, hỏa hoạn, dịch bệnh | 50 | A7\nGiảm 10% học phí/học kỳ, áp dụng cho sinh viên có kết quả xếp loại tốt hơn (Đối tượng B).\nTuỳ theo mức độ, Hội đồng xét miễn giảm của Đại học Phenikaa sẽ xem xét miễn, giảm từ 10-100% học phí (Đối tượng C).\n+ Bản sao có chứng thực giấy khai sinh của anh, chị, em ruột đang học tại Đại học Phenikaa;",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-11",
+   "support_types": [
+    "finance"
+   ],
+   "title": "Miễn, giảm học phí của Nhà nước",
+   "section": "II.2.4.1",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/2.-hoc-bong-va-che-do-chinh-sach/2.4-che-do-chinh-sach/2.4.1.-chinh-sach-mien-giam-hoc-phi-cua-nha-nuoc",
+   "applies_only_if": "thuộc một trong các đối tượng CS01 đến CS08",
+   "legal_basis": "Nghị định 238/2025/NĐ-CP ngày 03/09/2025",
+   "not_stated": null,
+   "text": "Căn cứ Nghị định 238/2025/NĐ-CP ngày 03 tháng 9 năm 2025 của Chính phủ quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo.\nĐối tượng 1: Các đối tượng theo quy định tại Pháp lệnh Ưu đãi người có công với cách mạng nếu đang theo học tại các cơ sở giáo dục thuộc hệ thống giáo dục quốc dân. | CS01 | - Bản sao giấy khai sinh; - Giấy xác nhận của cơ quan quản lý đối với người có công được xác định theo Pháp lệnh Ưu đãi người có công với cách mạng. | Nộp hồ sơ một lần cho toàn khóa học\nĐối tượng 2: Sinh viên khuyết tật. | CS02 | Bản sao chứng thực Giấy xác nhận khuyết tật. | Nộp hồ sơ một lần cho toàn khóa học\nĐối tượng 3: Sinh viên từ 16 tuổi đến 22 tuổi đang học giáo dục đại học văn bằng thứ nhất thuộc đối tượng hưởng trợ cấp xã hội hàng tháng theo quy định tại khoản 1 và khoản 2 Điều 5 Nghị định số 20/2021/NĐ-CP ngày 15 tháng 3 năm 2021 của Chính phủ về chính sách trợ giúp xã hội đối với đối tượng bảo trợ xã hội | CS03 | - Quyết định về việc trợ cấp xã hội do Ủy ban nhân dân xã, phường, đặc khu trực thuộc cấp tỉnh cấp. | Nộp hồ sơ một lần cho toàn khóa học\nĐối tượng 4: Sinh viên là người dân tộc thiểu số có cha hoặc mẹ hoặc cả cha và mẹ hoặc ông bà (trong trường hợp ở với ông bà) thuộc hộ nghèo và hộ cận nghèo theo quy định của Thủ tướng Chính phủ. | CS04 | - Bản sao Giấy khai sinh; - Bản sao chứng thực Giấy xác nhận hộ nghèo hoặc hộ cận nghèo do Ủy ban nhân dân xã, phường, đặc khu trực thuộc cấp tỉnh cấp. | Nộp hồ sơ theo năm học\nĐối tượng 5: Sinh viên là người dân tộc thiểu số rất ít người theo quy định của Chính phủ (16 dân tộc có số dân dưới 10.000 người: Cống, Mảng, Pu Péo, Si La, Cờ Lao, Bố Y, La Ha, Ngái, Chứt, Ơ Đu, Brâu, Rơ Măm, Lô Lô, Lự, Pà Thẻn, La Hủ). | CS05 | - Bản sao Giấy khai sinh; - Giấy xác nhận thông tin về cư trú hoặc Giấy thông báo số định danh cá nhân và thông tin trong Cơ sở dữ liệu quốc gia về cư dân. | Nộp hồ sơ một lần cho toàn khóa học\nĐối tượng 6: Sinh viên là người dân tộc thiểu số (ngoài đối tượng dân tộc thiểu số rất ít người) ở thôn/bản đặc biệt khó khăn, xã khu vực III vùng dân tộc và miền núi, xã đặc biệt khó khăn vùng bãi ngang ven biển hải đảo theo quy định của cơ quan có thẩm quyền. | CS06 | - Bản sao Giấy khai sinh; - Giấy xác nhận thông tin về cư trú hoặc Giấy thông báo số định danh cá nhân và thông tin trong Cơ sở dữ liệu quốc gia về cư dân. | Nộp hồ sơ theo năm học\nĐối tượng 8: Sinh viên học một số ngành nghề học nặng nhọc, độc hại, nguy hiểm do cơ quan quản lý nhà nước về giáo dục nghề nghiệp ở trung ương quy định | CS08 | Sinh viên không cần nộp minh chứng, Ban Công tác Sinh viên và Khởi nghiệp căn cứ vào ngành học để xác nhận đối tượng này cho sinh viên. |\nĐối tượng 7: Con của người bị tai nạn lao động, thương binh | CS07 | - Bản sao Giấy khai sinh; - Bản sao chứng thực Quyết định hưởng trợ cấp hàng tháng của cha hoặc mẹ bị tai nạn lao động hoặc mắc bệnh nghề nghiệp do cơ quan bảo hiểm xã hội cấp. | Nộp hồ sơ một lần cho toàn khóa học\n- Không áp dụng chế độ miễn, giảm học phí trong thời gian sinh viên bị kỷ luật ngừng học hoặc buộc thôi học, bảo lưu, học lưu ban, học lại, học bổ sung. Trường hợp sinh viên phải dừng học; học lại, bảo lưu, lưu ban (không quá một lần) do ốm đau, tai nạn hoặc dừng học vì lý do bất khả kháng không do kỷ luật hoặc tự thôi học thì Ban Công tác Sinh viên và Khởi nghiệp xem xét cho tiếp tục học tập theo quy định và tiếp tục được hưởng chính sách hỗ trợ quy định tại Nghị định 238/2025/NĐ-CP;\n- Đại học Phenikaa (đầu mối là Ban Công tác Sinh viên và Khởi nghiệp) hướng dẫn và hỗ trợ sinh viên làm thủ tục hồ sơ;\n- Bước 1: Sinh viên truy cập hệ thống CTSV (https://ctsv.phenikaa-uni.edu.vn/), đăng nhập hệ thống bằng tài khoản sinh viên và tra cứu mục “Đối tượng chính sách” tại phần “Thông tin chung” và kiểm tra:\n+ Nếu đã được cập nhật mã đối tượng (Từ CS01 đến CS08 - Sinh viên đã nộp minh chứng đầy đủ): Sinh viên làm tiếp Bước 2.\n+ Nếu chưa được cập nhật đối tượng: Sinh viên nộp minh chứng đối tượng của mình theo hướng dẫn ở mục I của Thông báo, sau đó kiểm tra mã đối tượng của mình trên hệ thống và thực hiện Bước 2.\n- Bước 2: Sinh viên làm mẫu đơn (MĐ18) tại module Hành chính một cửa trên hệ thống CTSV (Nếu Sinh viên cần hỗ trợ thêm các giấy tờ khác, khi làm đơn MĐ18 sinh viên ghi rõ tại mục “Ghi chú”).\n- Bước 3: Sinh viên đến nhận kết quả hồ sơ theo Ngày hẹn lấy đơn trên hệ thống",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-12",
+   "support_types": [
+    "finance"
+   ],
+   "title": "Học bổng khuyến khích học tập",
+   "section": "II.2.2",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/2.-hoc-bong-va-che-do-chinh-sach/2.2.-hoc-bong-khuyen-khich-hoc-tap",
+   "applies_only_if": "không có học phần điểm F; ít nhất 24 tín chỉ học lần đầu trong năm; GPA từ 2,50 kèm điểm rèn luyện từ 80, hoặc GPA từ 3,2 kèm điểm rèn luyện từ 65; không bị kỷ luật từ khiển trách trở lên; đã nộp học phí đúng hạn hoặc có đơn xin nộp chậm đúng thời gian quy định",
+   "legal_basis": null,
+   "not_stated": "số quyết định",
+   "text": "- Số tín chỉ học phần lần đầu đăng ký học và thi trong năm học phải tối thiểu là 24 tín chỉ, hoặc bằng số tín chỉ tối đa quy định cho ngành/chương trình đào tạo (CTĐT) đó ở mỗi năm học;\n- Điểm xét học bổng KKHT là điểm trung bình chung học tập của năm học, chỉ tính điểm lần thi thứ nhất và không có học phần nào bị điểm F, tương đương với việc không có học phần phải học lại;\n- Sinh viên đã nộp đầy đủ, đúng hạn học phí của năm xét học bổng. Trường hợp sinh viên đã nộp đơn xin nộp chậm học phí đúng thời gian quy định vẫn sẽ được tham gia xét học bổng KKHT;\n- Điểm rèn luyện được xếp loại từ mức Khá trở lên. Kết quả rèn luyện được xác định theo “Quy định đánh giá điểm rèn luyện” hiện hành;\n- Sinh viên không vi phạm kỷ luật từ mức khiển trách trở lên trong năm xét học bổng. Nếu sinh viên bị kỷ luật từ mức cảnh cáo trở lên thì năm học tiếp theo sẽ không được xét học bổng KKHT;\nHọc bổng loại A (Xuất sắc): Có giá trị bằng 100% (một trăm phần trăm) mức học bổng\nHọc bổng loại B (Giỏi): Có giá trị bằng 50% (năm mươi phần trăm) mức học bổng\nHọc bổng loại C (Khá): Có giá trị bằng 20% (hai mươi phần trăm) mức học bổng\n| Kết quả học tập (GPA) | 2,50 – 3,19 | 3,2 – 3,59 | 3,60 – 4,00 |\n| 65 - 79 | Không xét | HB loại C | HB loại B |\n| 80 - 89 | HB loại C | HB loại B | HB loại B |\n| ≥ 90 | HB loại C | HB loại B | HB loại A |",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-13",
+   "support_types": [
+    "finance"
+   ],
+   "title": "Học bổng tài trợ",
+   "section": "II.2.3",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/2.-hoc-bong-va-che-do-chinh-sach/2.3.-hoc-bong-tai-tro",
+   "applies_only_if": null,
+   "legal_basis": null,
+   "not_stated": "điều kiện xét, hồ sơ, đầu mối",
+   "text": "- Tài trợ học bổng: Học bổng khuyến khích học tập, học bổng tài năng, học bổng vượt khó và các chương trình hỗ trợ tài chính do doanh nghiệp tài trợ.",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-14",
+   "support_types": [
+    "finance",
+    "contact_office"
+   ],
+   "title": "Ban Tài chính - Kế toán",
+   "section": "Đầu mối 1",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/cac-dau-moi-ho-tro/1.danh-sach-phong-ban",
+   "applies_only_if": null,
+   "legal_basis": null,
+   "not_stated": null,
+   "text": "| 4 | Ban Tài chính - Kế toán | Tầng 3 - Nhà A9 | tckt@phenikaa-uni.edu.vn | 02462918118/122 |",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-15",
+   "support_types": [
+    "finance",
+    "contact_office"
+   ],
+   "title": "Ban Công tác Sinh viên và Khởi nghiệp",
+   "section": "Đầu mối 1",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/cac-dau-moi-ho-tro/1.danh-sach-phong-ban",
+   "applies_only_if": null,
+   "legal_basis": null,
+   "not_stated": null,
+   "text": "| 8 | Ban Công tác Sinh viên và Khởi nghiệp | Tầng 1 - Nhà A10; Tầng 3 - Nhà A9 | ctsv-kn@phenikaa-uni.edu.vn | 02462918118/138 |",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-16",
+   "support_types": [
+    "academic_support",
+    "contact_office"
+   ],
+   "title": "Ban Đào tạo",
+   "section": "Đầu mối 1",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/cac-dau-moi-ho-tro/1.danh-sach-phong-ban",
+   "applies_only_if": null,
+   "legal_basis": null,
+   "not_stated": null,
+   "text": "| 3 | Ban Đào tạo | Tầng 4 - Nhà A9 | dt@phenikaa-uni.edu.vn | 02462918118/102 |\n| Phòng Đào tạo Đại học | Tầng 4 - Nhà A9 | dt@phenikaa-uni.edu.vn | 02462918118/102 | |\n| Phòng Khảo thí | Tầng 5 - Nhà A9 | khaothi@phenikaa-uni.edu.vn | | |",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-17",
+   "support_types": [
+    "referral"
+   ],
+   "title": "Tham vấn tâm lý học đường",
+   "section": "VI.5.3-5.5",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/vi.-cam-nang-ky-nang/5.-suc-kh-e-tinh-than/5.4.-sinh-vien-dang-ky-lich-tham-van-tu-van-tam-ly-hoc-duong-nhu-the-nao",
+   "applies_only_if": "chỉ khi cố vấn đã trao đổi trực tiếp; không suy ra từ dữ liệu SAGE",
+   "legal_basis": null,
+   "not_stated": "giờ làm việc",
+   "text": "Cách 1: Nhắn tin vào fanpage: m.me/pucounselingservices\nCách 2: Gửi email đến: pucs@phenikaa-uni.edu.vn\nCách 3: Đăng ký qua website: https://ctsv.phenikaa-uni.edu.vn/ tại chuyên mục “Tham vấn tâm lý”\n- Phòng tham vấn tâm lý tại 303-A8 là nơi riêng tư, kín đáo và yên tĩnh. Lối đi lên phòng thuận tiện và không gây chú ý.\n+ Tiếp cận dịch vụ tham vấn/tư vấn tâm lý hoàn toàn tự nguyện, không bị ép buộc, không phải trả bất cứ khoản phí nào trong quá trình tham vấn/tư vấn;\n+ Thông tin cá nhân và nội dung buổi tham vấn.tư vấn được bảo mật không được tiết lộ cho bên thứ ba khi chưa có sự đồng ý, hoặc trừ các trường hợp ngoại lệ theo quy định của pháp luật.\n+ Thông tin về việc sử dụng dịch vụ tham vấn/tư vấn tâm lý không được ghi vào hồ sơ học tập và không ảnh hưởng đến kết quả học tập hay quá trình xét kỷ luật.",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-18",
+   "support_types": [
+    "academic_support"
+   ],
+   "title": "Thư viện và khu tự học",
+   "section": "II.5",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/5.-trung-tam-thu-vien",
+   "applies_only_if": null,
+   "legal_basis": null,
+   "not_stated": null,
+   "text": "Địa điểm: Tầng 4,5,6 Tòa A10\nĐiện thoại: 024.6291.8118 Máy lẻ 117\nEmail: library@phenikaa-uni.edu.vn / elib@phenikaa-uni.edu.vn\nTẦNG 4, 5, 6 TÒA A10 : TỪ THỨ 2 – THỨ 6\nSÁNG 08H00-12H00; CHIỀU TỪ 13H00-17H00\nTẦNG 6 KHU TỰ HỌC : TỪ THỨ 2 ĐẾN CHỦ NHẬT\nTHỜI GIAN: 06H30 – 22H00",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-19",
+   "support_types": [
+    "finance"
+   ],
+   "title": "Hỗ trợ học phí năm đầu cho hộ nghèo, cận nghèo, người khuyết tật",
+   "section": "II.2.1.7",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/2.-hoc-bong-va-che-do-chinh-sach/2.1.-hoc-bong-tuyen-sinh/2.1.7.-chinh-sach-ho-tro-hoc-phi",
+   "applies_only_if": "sinh viên năm đầu; hộ nghèo, hộ cận nghèo hoặc người khuyết tật",
+   "legal_basis": null,
+   "not_stated": "thủ tục, hồ sơ",
+   "text": "- Học sinh thuộc diện gia đình hộ nghèo, hộ cận nghèo, người khuyết tật theo quy định hiện hành của Thủ tướng Chính phủ sẽ được hỗ trợ 50% học phí năm đầu tiên;",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-20",
+   "support_types": [
+    "academic_regulation"
+   ],
+   "title": "Vắng thi và điểm liệt",
+   "section": "I.4.5",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/4.-kiem-tra-danh-gia/4.5.-hinh-thuc-thi-nguyen-tac-cham-thi",
+   "applies_only_if": null,
+   "legal_basis": null,
+   "not_stated": null,
+   "text": "- Thang điểm chấm thi là thang điểm 10. Đối với các câu hỏi tự luận, các ý nhỏ được chấm lẻ đến 0,25 điểm. Đối với môn thi trắc nghiệm có thể chấm khác thang điểm 10 sau đó quy về thang điểm 10. Điểm bài thi làm tròn đến một chữ số thập phân. Đối với những trường hợp điểm thi là điểm liệt, điểm học phần bằng 0 (không) và phải học lại;\n- Những trường hợp sinh viên vắng mặt không có lý do chính đáng là những sinh viên không có đơn xin hoãn thi được phê duyệt, phải nhận điểm thi bằng 0 (không) và được tính điểm học phần bằng 0 (không); sinh viên vắng mặt có lý do chính đáng được thi bù ở những đợt kế tiếp và được tính điểm lần 1.",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-21",
+   "support_types": [
+    "academic_support"
+   ],
+   "title": "Hệ thống học tập Canvas",
+   "section": "II.6.1",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/6.-trung-tam-cong-nghe-thong-tin/6.1.-thong-tin-chung",
+   "applies_only_if": null,
+   "legal_basis": null,
+   "not_stated": null,
+   "text": "Hệ thống quản lý học tập – Canvas\nTrình duyệt với đường link: https://canvas.phenikaa-uni.edu.vn\nd. Tiếp nhận thông tin học tập của từng môn học như: bài giảng của môn học, tài liệu tham khảo của môn học, đề cương chi tiết của môn học, …;\ne. Tham gia diễn đàn trao đổi trực tiếp về nội dung môn học với giảng viên của môn học và các sinh viên cùng tham dự môn học;\nf. Thực hiện học tập với các môn học Elearning.",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-22",
+   "support_types": [
+    "academic_support",
+    "contact_office"
+   ],
+   "title": "Hỗ trợ sự cố tài khoản và mạng",
+   "section": "II.6.3",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/6.-trung-tam-cong-nghe-thong-tin/6.3.-ho-tro-xu-ly-su-co-cntt",
+   "applies_only_if": "sinh viên cho biết gặp khó khăn khi truy cập hệ thống",
+   "legal_basis": null,
+   "not_stated": null,
+   "text": "- Đối với trường hợp liên quan đến tài khoản: báo cáo online trên trang https://it-support.phenikaa-uni.edu.vn/ như sau: truy cập mục “DANH MỤC HỖ TRỢ XỬ LÝ SỰ CỐ” => “BÁO SỰ CỐ CNTT” => “CẤP LẠI MẬT KHẨU VÀ HỖ TRỢ SỰ CỐ TÀI KHOẢN”\n▪ Địa điểm: Tầng 3 Nhà A10\n▪ Số điện thoại: 024 6291 8118 nhánh 119\n▪ Email: itc@phenikaa-uni.edu.vn",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-23",
+   "support_types": [
+    "academic_support"
+   ],
+   "title": "Quản lý thời gian (ma trận Eisenhower)",
+   "section": "VI.3",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/vi.-cam-nang-ky-nang/3.-quan-ly-thoi-gian",
+   "applies_only_if": null,
+   "legal_basis": null,
+   "not_stated": null,
+   "text": "Lên đại học, bạn sẽ có nhiều việc cần làm hơn: học tập, bài tập nhóm, hoạt động ngoại khóa, làm thêm và cả thời gian dành cho bản thân. Để tránh quá tải và sử dụng thời gian hiệu quả, hãy thử áp dụng Ma trận Eisenhower – phương pháp giúp bạn xác định việc gì cần làm trước, việc gì có thể lên kế hoạch hoặc hạn chế.\n- Hoàn thành bài tập sắp đến hạn nộp.\n- Ôn bài sau mỗi buổi học.\nHãy đưa những việc này vào lịch học hằng tuần để hình thành thói quen tích cực.",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-24",
+   "support_types": [
+    "finance",
+    "contact_advisor"
+   ],
+   "title": "Thủ tục bảo lưu, quay trở lại, thôi học, gia hạn nộp học phí",
+   "section": "VI.7",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/vi.-cam-nang-ky-nang/7.-faq",
+   "applies_only_if": null,
+   "legal_basis": null,
+   "not_stated": "hồ sơ, thời hạn, điều kiện cụ thể",
+   "text": "| 20. Các vấn đề liên quan đến thủ tục bảo lưu, quay trở lại, thôi học, gia hạn nộp học phí ? - Trước tiên bạn hãy liên hệ với Thầy/ Cô quản lý lớp để được tư vấn và hỗ trợ các thủ tục cần thiết. - Sau đó mang đơn lên văn phòng trường/khoa mình theo học để xin xác nhận. |",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-25",
+   "support_types": [
+    "finance",
+    "contact_office"
+   ],
+   "title": "Giấy xác nhận vay vốn, giấy xác nhận sinh viên",
+   "section": "VI.7",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/vi.-cam-nang-ky-nang/7.-faq",
+   "applies_only_if": "sinh viên cho biết có nhu cầu vay vốn",
+   "legal_basis": null,
+   "not_stated": "điều kiện vay, mức vay",
+   "text": "| 3. Bạn cần hỗ trợ về xác nhận Giấy giới thiệu di chuyển NVQS, nộp giấy NVQS bổ sung. Bạn cần xin Giấy xác nhận sinh viên, Giấy xác nhận vay vốn. - Bạn hãy đến Bộ phận Hành chính một cửa – Ban Công tác sinh viên và khởi nghiệp, tầng 1 nhà A10 để được hướng dẫn 4. Bạn cần hỗ trợ về hồ sơ sinh viên, hay điểm ngoại khóa ? - Bạn hãy đến Ban Công tác Sinh viên và Khởi nghiệp (Tầng 3 tòa A9) để được hướng dẫn và thực hiện các thủ tục |",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-26",
+   "support_types": [
+    "finance",
+    "contact_office"
+   ],
+   "title": "Thắc mắc về học phí",
+   "section": "VI.7",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/vi.-cam-nang-ky-nang/7.-faq",
+   "applies_only_if": null,
+   "legal_basis": null,
+   "not_stated": null,
+   "text": "| 2. Bạn có vấn đề thắc mắc cần được hỗ trợ liên quan đến học phí? - Bạn vui lòng liên hệ với Ban Tài chính - Kế toán (Tầng 3 tòa A9) để được kiểm tra và hỗ trợ. - Biên lai thu học phí sẽ được gửi về email sinh viên của bạn sau khi hoàn tất thanh toán. |",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-27",
+   "support_types": [
+    "academic_support",
+    "academic_regulation",
+    "contact_office"
+   ],
+   "title": "Thắc mắc về học tập và đào tạo",
+   "section": "VI.7",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/vi.-cam-nang-ky-nang/7.-faq",
+   "applies_only_if": null,
+   "legal_basis": null,
+   "not_stated": null,
+   "text": "| 6. Bạn có thắc mắc về học tập hoặc đào tạo như: - Các trường hợp cần hoãn thi - Thắc mắc về điểm số - Quy chế đào tạo - Nộp chứng chỉ liên quan tới CTĐT - Bị đổi lịch học không lý do - Các vấn đề liên quan tới học tập và đào tạo - Miễn học phần chạy - Chuyển ngành/ chuyển điểm/ công nhận điểm - Làm đơn bổ sung thêm tín chỉ - Chứng nhận tốt nghiệp tạm thời Bạn vui lòng liên hệ Ban đào tạo (Tầng 4 tòa A9) để được hỗ trợ. |",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-28",
+   "support_types": [
+    "academic_support",
+    "contact_advisor"
+   ],
+   "title": "Tư vấn lộ trình đăng ký học phần và phương pháp học",
+   "section": "VI.7",
+   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/vi.-cam-nang-ky-nang/7.-faq",
+   "applies_only_if": null,
+   "legal_basis": null,
+   "not_stated": null,
+   "text": "| 26. Em cần tư vấn về chương trình đào tạo, cách thức xây dựng kế hoạch học tập cho toàn khóa học đảm bảo phù hợp với năng lực và hoàn cảnh của sinh viên ? Em cần tư vấn về lộ trình đăng ký học phần cho sinh viên ? Em cần tư vấn về phương pháp học tập và NCKH, tư vấn hướng nghiệp và việc làm cho sinh viên ? - Bạn tới Trường/Khoa đang theo học gặp thầy cô Cố vấn học tập để được tư vấn và hỗ trợ (ví dụ: sinh viên Khoa Luật thì tới trực tiếp văn phòng Khoa tại tầng 21 tòa A9,...). |",
+   "verified_against_original": true
+  }
+ ]
+}

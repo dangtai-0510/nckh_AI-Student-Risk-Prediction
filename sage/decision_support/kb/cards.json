@@ -1,0 +1,539 @@
+[
+ {
+  "doc_id": "PKA-01",
+  "support_types": [
+   "academic_regulation"
+  ],
+  "title": "Điều kiện cảnh báo học tập",
+  "section": "I.6.1",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/6.-canh-bao-hoc-vu/6.1.-cuoi-moi-hoc-ky-sinh-vien-duoc-canh-bao-hoc-tap-neu-roi-vao-mot-trong-cac-truong-hop-sau",
+  "applies_only_if": null,
+  "legal_basis": null,
+  "not_stated": "số quyết định, ngày hiệu lực",
+  "heading": "6.1. Cuối mỗi học kỳ, sinh viên được cảnh báo học tập nếu rơi vào một trong các trường hợp sau:",
+  "lines_containing": null
+ },
+ {
+  "doc_id": "PKA-02",
+  "support_types": [
+   "academic_regulation"
+  ],
+  "title": "Các trường hợp buộc thôi học",
+  "section": "I.6.2",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/6.-canh-bao-hoc-vu/6.2.-sinh-vien-bi-buoc-thoi-hoc-neu-roi-vao-mot-trong-cac-truong-hop-sau",
+  "applies_only_if": null,
+  "legal_basis": "Khoản 5 Điều 2 Quy chế đào tạo (thời gian học tối đa)",
+  "not_stated": "thời gian học tối đa cụ thể, ngày hiệu lực",
+  "heading": "6.2. Sinh viên bị buộc thôi học nếu rơi vào một trong các trường hợp sau:",
+  "lines_containing": null
+ },
+ {
+  "doc_id": "PKA-03",
+  "support_types": [
+   "academic_support"
+  ],
+  "title": "Học lại và học cải thiện",
+  "section": "I.5",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/5.-hoc-lai-hoc-cai-thien",
+  "applies_only_if": null,
+  "legal_basis": "Điều 4 Quy chế đào tạo trình độ đại học",
+  "not_stated": "số lần học lại tối đa, thời hạn đăng ký",
+  "heading": "5. HỌC LẠI, HỌC CẢI THIỆN",
+  "lines_containing": null
+ },
+ {
+  "doc_id": "PKA-04",
+  "support_types": [
+   "academic_support"
+  ],
+  "title": "Đăng ký và hủy học phần",
+  "section": "I.2.3",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/2.-dang-ky-hoc-phan/2.3.-cong-thong-tin",
+  "applies_only_if": null,
+  "legal_basis": null,
+  "not_stated": "số tín chỉ tối thiểu/tối đa mỗi học kỳ, hạn rút học phần",
+  "heading": "2.3. Cổng thông tin",
+  "lines_containing": [
+   "khoảng 4 tuần",
+   "Căn cứ vào thời gian tổ chức đăng ký học",
+   "để hủy lớp học phần nào"
+  ]
+ },
+ {
+  "doc_id": "PKA-05",
+  "support_types": [
+   "academic_regulation",
+   "academic_support"
+  ],
+  "title": "Điều kiện dự thi kết thúc học phần",
+  "section": "I.4.1",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/4.-kiem-tra-danh-gia/4.1.-dieu-kien-du-thi-hoc-phan",
+  "applies_only_if": null,
+  "legal_basis": null,
+  "not_stated": "ngày hiệu lực",
+  "heading": "4.1. Điều kiện dự thi học phần",
+  "lines_containing": null
+ },
+ {
+  "doc_id": "PKA-06",
+  "support_types": [
+   "academic_regulation"
+  ],
+  "title": "Hoãn thi và thi bổ sung",
+  "section": "I.4.4",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/4.-kiem-tra-danh-gia/4.4.-dieu-kien-hoan-thi-va-thi-bo-sung",
+  "applies_only_if": "có lý do bất khả kháng và minh chứng",
+  "legal_basis": null,
+  "not_stated": "hạn nộp đơn",
+  "heading": "4.4. Điều kiện hoãn thi và thi bổ sung",
+  "lines_containing": null
+ },
+ {
+  "doc_id": "PKA-07",
+  "support_types": [
+   "academic_support",
+   "contact_advisor"
+  ],
+  "title": "Cố vấn học tập",
+  "section": "II.1.1",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/1.-co-van-hoc-tap/1.1.-co-van-hoc-tap-cvht",
+  "applies_only_if": null,
+  "legal_basis": null,
+  "not_stated": null,
+  "heading": "1.1. Cố vấn học tập (CVHT)",
+  "lines_containing": [
+   "CVHT tư vấn cho sinh viên về",
+   "Tư vấn về mục tiêu",
+   "Xác nhận đăng ký học phần",
+   "Hỗ trợ sinh viên giải quyết"
+  ]
+ },
+ {
+  "doc_id": "PKA-08",
+  "support_types": [
+   "contact_advisor",
+   "finance"
+  ],
+  "title": "Cán bộ quản lý lớp",
+  "section": "II.1.2",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/1.-co-van-hoc-tap/1.2.-can-bo-quan-ly-lop-cbqll",
+  "applies_only_if": null,
+  "legal_basis": null,
+  "not_stated": "hồ sơ, thời hạn, điều kiện cụ thể",
+  "route_to_for": [
+   "bảo lưu",
+   "quay trở lại",
+   "thôi học",
+   "gia hạn học phí"
+  ],
+  "note": "Đầu mối đầu tiên cho bảo lưu, thôi học, gia hạn học phí theo FAQ câu 20 (PKA-24).",
+  "heading": "1.2. Cán bộ quản lý lớp (CBQLL)",
+  "lines_containing": [
+   "Tư vấn, hướng dẫn và hỗ trợ sinh viên thực hiện các thủ tục",
+   "Quản lý, cập nhật và theo dõi thông tin, hồ sơ"
+  ]
+ },
+ {
+  "doc_id": "PKA-09",
+  "support_types": [
+   "finance"
+  ],
+  "title": "Nộp học phí",
+  "section": "I.3",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/3.-hoc-phi",
+  "applies_only_if": null,
+  "legal_basis": null,
+  "not_stated": "hạn nộp cụ thể, ngày hiệu lực",
+  "see_also": [
+   "PKA-24",
+   "PKA-14"
+  ],
+  "heading": "3. HỌC PHÍ",
+  "lines_containing": null
+ },
+ {
+  "doc_id": "PKA-10",
+  "support_types": [
+   "finance"
+  ],
+  "title": "Miễn, giảm học phí của Đại học Phenikaa",
+  "section": "II.2.4.2",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/2.-hoc-bong-va-che-do-chinh-sach/2.4-che-do-chinh-sach/2.4.2.-chinh-sach-mien-giam-hoc-phi-cua-dai-hoc-phenikaa",
+  "applies_only_if": "không thuộc diện miễn, giảm của Nhà nước; không có học bổng đầu khóa; học kỳ liền trước có GPA trên 3,2 và điểm rèn luyện trên 80; đủ số tín chỉ tối thiểu",
+  "legal_basis": "Quyết định 1652/QĐ-ĐHP-CTSV&KN ngày 28/04/2026",
+  "not_stated": null,
+  "heading": "2.4.2. Chính sách miễn, giảm học phí của Đại học Phenikaa",
+  "lines_containing": [
+   "1652/QĐ",
+   "hoàn cảnh khó khăn không được hưởng chính sách miễn giảm",
+   "anh, chị, em ruột đang học tại Đại học Phenikaa;",
+   "02 tuần",
+   "Đang trong thời gian học tập",
+   "Không thuộc các đối tượng",
+   "số tín chỉ tối thiểu",
+   "GPA",
+   "Điểm rèn luyện trung bình",
+   "| A1",
+   "| A2",
+   "| A3",
+   "| A4",
+   "| A5",
+   "| A6",
+   "| A7",
+   "Giảm 10%",
+   "Hội đồng xét miễn giảm"
+  ]
+ },
+ {
+  "doc_id": "PKA-11",
+  "support_types": [
+   "finance"
+  ],
+  "title": "Miễn, giảm học phí của Nhà nước",
+  "section": "II.2.4.1",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/2.-hoc-bong-va-che-do-chinh-sach/2.4-che-do-chinh-sach/2.4.1.-chinh-sach-mien-giam-hoc-phi-cua-nha-nuoc",
+  "applies_only_if": "thuộc một trong các đối tượng CS01 đến CS08",
+  "legal_basis": "Nghị định 238/2025/NĐ-CP ngày 03/09/2025",
+  "not_stated": null,
+  "heading": "2.4.1. Chính sách miễn, giảm học phí của Nhà nước",
+  "lines_containing": [
+   "238/2025/NĐ-CP ngày 03",
+   "| CS0",
+   "Không áp dụng chế độ miễn",
+   "đầu mối là Ban Công tác",
+   "Bước 1",
+   "Bước 2",
+   "Bước 3"
+  ]
+ },
+ {
+  "doc_id": "PKA-12",
+  "support_types": [
+   "finance"
+  ],
+  "title": "Học bổng khuyến khích học tập",
+  "section": "II.2.2",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/2.-hoc-bong-va-che-do-chinh-sach/2.2.-hoc-bong-khuyen-khich-hoc-tap",
+  "applies_only_if": "không có học phần điểm F; ít nhất 24 tín chỉ học lần đầu trong năm; GPA từ 2,50 kèm điểm rèn luyện từ 80, hoặc GPA từ 3,2 kèm điểm rèn luyện từ 65; không bị kỷ luật từ khiển trách trở lên; đã nộp học phí đúng hạn hoặc có đơn xin nộp chậm đúng thời gian quy định",
+  "legal_basis": null,
+  "not_stated": "số quyết định",
+  "heading": "2.2. Học bổng khuyến khích học tập",
+  "lines_containing": [
+   "tối thiểu là 24 tín chỉ",
+   "không có học phần nào bị điểm F",
+   "nộp đầy đủ, đúng hạn học phí",
+   "mức Khá trở lên",
+   "khiển trách trở lên",
+   "Học bổng loại A (",
+   "Học bổng loại B (",
+   "Học bổng loại C (",
+   "Kết quả học tập (GPA)",
+   "| 65 - 79",
+   "| 80 - 89",
+   "| ≥ 90"
+  ]
+ },
+ {
+  "doc_id": "PKA-13",
+  "support_types": [
+   "finance"
+  ],
+  "title": "Học bổng tài trợ",
+  "section": "II.2.3",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/2.-hoc-bong-va-che-do-chinh-sach/2.3.-hoc-bong-tai-tro",
+  "applies_only_if": null,
+  "legal_basis": null,
+  "not_stated": "điều kiện xét, hồ sơ, đầu mối",
+  "heading": "2.3. Học bổng tài trợ",
+  "lines_containing": [
+   "Tài trợ học bổng"
+  ]
+ },
+ {
+  "doc_id": "PKA-14",
+  "support_types": [
+   "finance",
+   "contact_office"
+  ],
+  "title": "Ban Tài chính - Kế toán",
+  "section": "Đầu mối 1",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/cac-dau-moi-ho-tro/1.danh-sach-phong-ban",
+  "applies_only_if": null,
+  "legal_basis": null,
+  "not_stated": null,
+  "heading": "1. DANH SÁCH CÁC PHÒNG BAN",
+  "lines_containing": [
+   "Ban Tài chính - Kế toán"
+  ]
+ },
+ {
+  "doc_id": "PKA-15",
+  "support_types": [
+   "finance",
+   "contact_office"
+  ],
+  "title": "Ban Công tác Sinh viên và Khởi nghiệp",
+  "section": "Đầu mối 1",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/cac-dau-moi-ho-tro/1.danh-sach-phong-ban",
+  "applies_only_if": null,
+  "legal_basis": null,
+  "not_stated": null,
+  "heading": "1. DANH SÁCH CÁC PHÒNG BAN",
+  "lines_containing": [
+   "Ban Công tác Sinh viên và Khởi nghiệp"
+  ]
+ },
+ {
+  "doc_id": "PKA-16",
+  "support_types": [
+   "academic_support",
+   "contact_office"
+  ],
+  "title": "Ban Đào tạo",
+  "section": "Đầu mối 1",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/cac-dau-moi-ho-tro/1.danh-sach-phong-ban",
+  "applies_only_if": null,
+  "legal_basis": null,
+  "not_stated": null,
+  "heading": "1. DANH SÁCH CÁC PHÒNG BAN",
+  "lines_containing": [
+   "| Ban Đào tạo",
+   "Phòng Đào tạo Đại học",
+   "Phòng Khảo thí"
+  ]
+ },
+ {
+  "doc_id": "PKA-17",
+  "support_types": [
+   "referral"
+  ],
+  "title": "Tham vấn tâm lý học đường",
+  "section": "VI.5.3-5.5",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/vi.-cam-nang-ky-nang/5.-suc-kh-e-tinh-than/5.4.-sinh-vien-dang-ky-lich-tham-van-tu-van-tam-ly-hoc-duong-nhu-the-nao",
+  "applies_only_if": "chỉ khi cố vấn đã trao đổi trực tiếp; không suy ra từ dữ liệu SAGE",
+  "legal_basis": null,
+  "not_stated": "giờ làm việc",
+  "heading": "5.4. Sinh viên đăng ký lịch tham vấn/tư vấn tâm lý học đường như thế nào?",
+  "lines_containing": [
+   "Cách 1",
+   "Cách 2",
+   "Cách 3"
+  ],
+  "extra": [
+   {
+    "heading": "5.5. Ai là người hỗ trợ và nơi tham vấn/tư vấn tâm lý học đường với sinh viên ở đâu?",
+    "lines_containing": [
+     "303-A8"
+    ]
+   },
+   {
+    "heading": "5.3. Khi tham gia hoạt động tham vấn, tư vấn tâm lý thì sinh viên có quyền lợi và trách nhiệm gì? -",
+    "lines_containing": [
+     "hoàn toàn tự nguyện",
+     "được bảo mật",
+     "không được ghi vào hồ sơ học tập"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "PKA-18",
+  "support_types": [
+   "academic_support"
+  ],
+  "title": "Thư viện và khu tự học",
+  "section": "II.5",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/5.-trung-tam-thu-vien",
+  "applies_only_if": null,
+  "legal_basis": null,
+  "not_stated": null,
+  "heading": "5. TRUNG TÂM THƯ VIỆN",
+  "lines_containing": [
+   "Địa điểm: Tầng 4,5,6",
+   "Máy lẻ 117",
+   "Email: library",
+   "TỪ THỨ 2 – THỨ 6",
+   "SÁNG 08H00",
+   "TẦNG 6 KHU TỰ HỌC",
+   "THỜI GIAN: 06H30"
+  ]
+ },
+ {
+  "doc_id": "PKA-19",
+  "support_types": [
+   "finance"
+  ],
+  "title": "Hỗ trợ học phí năm đầu cho hộ nghèo, cận nghèo, người khuyết tật",
+  "section": "II.2.1.7",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/2.-hoc-bong-va-che-do-chinh-sach/2.1.-hoc-bong-tuyen-sinh/2.1.7.-chinh-sach-ho-tro-hoc-phi",
+  "applies_only_if": "sinh viên năm đầu; hộ nghèo, hộ cận nghèo hoặc người khuyết tật",
+  "legal_basis": null,
+  "not_stated": "thủ tục, hồ sơ",
+  "heading": "2.1.7. Chính sách hỗ trợ học phí",
+  "lines_containing": [
+   "hỗ trợ 50% học phí năm đầu tiên"
+  ]
+ },
+ {
+  "doc_id": "PKA-20",
+  "support_types": [
+   "academic_regulation"
+  ],
+  "title": "Vắng thi và điểm liệt",
+  "section": "I.4.5",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/4.-kiem-tra-danh-gia/4.5.-hinh-thuc-thi-nguyen-tac-cham-thi",
+  "applies_only_if": null,
+  "legal_basis": null,
+  "not_stated": null,
+  "heading": "4.5. Hình thức thi, nguyên tắc chấm thi",
+  "lines_containing": [
+   "điểm thi là điểm liệt",
+   "vắng mặt không có lý do chính đáng"
+  ]
+ },
+ {
+  "doc_id": "PKA-21",
+  "support_types": [
+   "academic_support"
+  ],
+  "title": "Hệ thống học tập Canvas",
+  "section": "II.6.1",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/6.-trung-tam-cong-nghe-thong-tin/6.1.-thong-tin-chung",
+  "applies_only_if": null,
+  "legal_basis": null,
+  "not_stated": null,
+  "heading": "6.1. Thông tin chung",
+  "lines_containing": [
+   "Hệ thống quản lý học tập – Canvas",
+   "canvas.phenikaa-uni.edu.vn",
+   "Tiếp nhận thông tin học tập",
+   "Tham gia diễn đàn",
+   "Thực hiện học tập với các môn học Elearning"
+  ]
+ },
+ {
+  "doc_id": "PKA-22",
+  "support_types": [
+   "academic_support",
+   "contact_office"
+  ],
+  "title": "Hỗ trợ sự cố tài khoản và mạng",
+  "section": "II.6.3",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/6.-trung-tam-cong-nghe-thong-tin/6.3.-ho-tro-xu-ly-su-co-cntt",
+  "applies_only_if": "sinh viên cho biết gặp khó khăn khi truy cập hệ thống",
+  "legal_basis": null,
+  "not_stated": null,
+  "heading": "6.3. Hỗ trợ xử lý sự cố CNTT",
+  "lines_containing": [
+   "CẤP LẠI MẬT KHẨU",
+   "Tầng 3 Nhà A10",
+   "nhánh 119",
+   "itc@"
+  ]
+ },
+ {
+  "doc_id": "PKA-23",
+  "support_types": [
+   "academic_support"
+  ],
+  "title": "Quản lý thời gian (ma trận Eisenhower)",
+  "section": "VI.3",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/vi.-cam-nang-ky-nang/3.-quan-ly-thoi-gian",
+  "applies_only_if": null,
+  "legal_basis": null,
+  "not_stated": null,
+  "heading": "3. QUẢN LÝ THỜI GIAN",
+  "lines_containing": [
+   "Ma trận Eisenhower – phương pháp",
+   "Hoàn thành bài tập sắp đến hạn",
+   "Ôn bài sau mỗi buổi học",
+   "đưa những việc này vào lịch"
+  ]
+ },
+ {
+  "doc_id": "PKA-24",
+  "support_types": [
+   "finance",
+   "contact_advisor"
+  ],
+  "title": "Thủ tục bảo lưu, quay trở lại, thôi học, gia hạn nộp học phí",
+  "section": "VI.7",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/vi.-cam-nang-ky-nang/7.-faq",
+  "applies_only_if": null,
+  "legal_basis": null,
+  "not_stated": "hồ sơ, thời hạn, điều kiện cụ thể",
+  "heading": "7. FAQ",
+  "lines_containing": [
+   "thủ tục bảo lưu, quay trở lại"
+  ]
+ },
+ {
+  "doc_id": "PKA-25",
+  "support_types": [
+   "finance",
+   "contact_office"
+  ],
+  "title": "Giấy xác nhận vay vốn, giấy xác nhận sinh viên",
+  "section": "VI.7",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/vi.-cam-nang-ky-nang/7.-faq",
+  "applies_only_if": "sinh viên cho biết có nhu cầu vay vốn",
+  "legal_basis": null,
+  "not_stated": "điều kiện vay, mức vay",
+  "heading": "7. FAQ",
+  "lines_containing": [
+   "Giấy xác nhận vay vốn"
+  ]
+ },
+ {
+  "doc_id": "PKA-26",
+  "support_types": [
+   "finance",
+   "contact_office"
+  ],
+  "title": "Thắc mắc về học phí",
+  "section": "VI.7",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/vi.-cam-nang-ky-nang/7.-faq",
+  "applies_only_if": null,
+  "legal_basis": null,
+  "not_stated": null,
+  "heading": "7. FAQ",
+  "lines_containing": [
+   "hỗ trợ liên quan đến học phí"
+  ]
+ },
+ {
+  "doc_id": "PKA-27",
+  "support_types": [
+   "academic_support",
+   "academic_regulation",
+   "contact_office"
+  ],
+  "title": "Thắc mắc về học tập và đào tạo",
+  "section": "VI.7",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/vi.-cam-nang-ky-nang/7.-faq",
+  "applies_only_if": null,
+  "legal_basis": null,
+  "not_stated": null,
+  "heading": "7. FAQ",
+  "lines_containing": [
+   "Bạn có thắc mắc về học tập hoặc đào tạo"
+  ]
+ },
+ {
+  "doc_id": "PKA-28",
+  "support_types": [
+   "academic_support",
+   "contact_advisor"
+  ],
+  "title": "Tư vấn lộ trình đăng ký học phần và phương pháp học",
+  "section": "VI.7",
+  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/vi.-cam-nang-ky-nang/7.-faq",
+  "applies_only_if": null,
+  "legal_basis": null,
+  "not_stated": null,
+  "heading": "7. FAQ",
+  "lines_containing": [
+   "Em cần tư vấn về lộ trình đăng ký học phần"
+  ]
+ }
+]
