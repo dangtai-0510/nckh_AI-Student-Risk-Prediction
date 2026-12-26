@@ -1,0 +1,11 @@
+respondent,item_wording,s1_format1,s1_format2,s2_format1,s2_format2,s3_format1,s3_format2,s4_format1,s4_format2,s5_format1,s5_format2,s6_format1,s6_format2,explains_why,whom_first,more_trustworthy,comment_en
+1,original,4,5,3,5,4,5,5,5,4,4,3,5,format2,no_difference,format1,
+2,original,4,5,4,5,4,5,5,5,3,5,3,5,format2,format2,format2,
+3,original,5,5,5,5,2,5,3,5,2,5,5,5,format2,format2,format2,
+4,original,1,2,3,3,3,2,2,2,2,2,2,2,format2,format2,format2,The questions above are not clear.
+5,revised,4,5,4,5,3,5,4,5,2,5,4,5,format2,format2,format2,
+6,revised,4,4,4,4,4,4,4,4,4,4,4,4,format2,format2,format2,
+7,revised,4,5,2,5,2,5,4,5,2,5,4,5,format2,format2,format2,
+8,revised,3,5,3,5,3,5,3,5,3,5,3,5,format2,format2,format2,The system should recommend a study path and plan for each alerted student.
+9,revised,2,5,2,5,2,5,1,5,2,5,2,5,format2,format2,format2,
+10,revised,2,5,2,5,2,5,2,5,1,5,1,5,format2,format2,no_difference,

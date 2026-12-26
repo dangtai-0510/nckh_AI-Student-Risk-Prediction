@@ -1,0 +1,11 @@
+respondent,s1_cardX,s1_cardY,s1_cardZ,s2_cardX,s2_cardY,s2_cardZ,s3_cardX,s3_cardY,s3_cardZ,s4_cardX,s4_cardY,s4_cardZ,s5_cardX,s5_cardY,s5_cardZ,s6_cardX,s6_cardY,s6_cardZ,contact_two,s1_actions,s2_actions,s3_actions,s4_actions,s5_actions,s6_actions,relied_on_most,whom_first,most_trusted,easiest_to_understand
+1,2,4,5,2,3,5,4,5,5,3,4,5,4,5,5,2,2,5,"S3,S5",no_contact;reminder,no_contact;reminder,academic_support,no_contact;reminder,financial_support,no_contact;reminder,cardZ,cardZ,cardZ,cardZ
+2,2,4,5,2,4,5,4,4,5,3,3,5,4,4,5,2,3,5,"S3,S5",no_contact;reminder,no_contact;reminder,meeting;academic_support,no_contact;reminder,meeting;financial_support;counselling,no_contact;reminder,cardZ,cardZ,cardZ,cardZ
+3,1,4,5,2,5,5,4,4,5,2,4,5,3,3,5,1,2,5,"S3,S5",no_contact;reminder,no_contact;reminder,meeting;academic_support,no_contact;reminder,meeting;financial_support;counselling,no_contact;reminder,cardZ,no_difference,cardZ,cardZ
+4,2,4,5,2,3,5,4,5,5,3,5,5,4,5,5,2,3,5,"S3,S5",no_contact;reminder,no_contact,meeting;academic_support,no_contact,meeting;financial_support;counselling,no_contact,cardZ,cardZ,cardZ,cardZ
+5,1,3,4,3,4,5,4,5,5,3,3,5,4,5,5,1,4,5,"S3,S5",no_contact;reminder,no_contact;reminder,meeting;academic_support,no_contact;reminder,meeting;financial_support;counselling,no_contact;reminder,cardZ,cardZ,cardZ,cardZ
+6,2,4,5,2,2,4,4,5,5,3,4,5,4,5,5,3,5,5,"S3,S5",no_contact,no_contact,meeting;academic_support,no_contact,reminder;meeting;financial_support;counselling,no_contact,cardZ,no_difference,cardZ,cardZ
+7,1,4,5,1,3,5,4,5,5,2,5,5,3,4,5,1,3,5,"S3,S5",no_contact,no_contact,reminder;meeting;academic_support,no_contact,reminder;meeting;financial_support;counselling,no_contact,cardZ,cardZ,cardZ,cardZ
+8,1,4,5,3,4,4,4,4,4,4,4,4,4,4,5,1,3,5,"S3,S5",no_contact,no_contact,reminder;meeting;academic_support,no_contact,meeting;academic_support;counselling,no_contact,cardZ,cardZ,cardZ,cardZ
+9,2,4,5,2,3,5,4,4,5,2,2,5,4,4,5,1,4,5,"S3,S5",no_contact,no_contact,reminder;meeting;academic_support,no_contact,meeting;financial_support;counselling,no_contact,cardZ,cardZ,cardZ,cardZ
+10,2,4,4,3,4,4,5,5,5,3,4,5,4,5,5,1,5,5,"S3,S5",no_contact,no_contact,reminder;meeting;academic_support;counselling,no_contact,reminder;meeting;financial_support;counselling,no_contact,cardZ,cardZ,cardZ,cardZ

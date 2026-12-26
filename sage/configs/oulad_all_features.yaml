@@ -1,0 +1,159 @@
+# OULAD, all features (comparable with earlier OULAD studies)
+# Settings used in the paper; tests/test_configs.py checks them against the code.
+name: OULAD, all features (comparable with earlier OULAD studies)
+dataset: oulad
+cutoff_day: 28
+protocol:
+  train: 2013 presentations
+  test: 2014 presentations, excluding students with a 2013 registration
+  n_train: 11818
+  n_test: 14269
+  at_risk: final_result in {Fail, Withdrawn}; students who withdrew before the cut-off are excluded
+  at_risk_rate_train: 0.4441
+  at_risk_rate_test: 0.4224
+features:
+  model:
+  - gender_M
+  - age_ord
+  - disability_Y
+  - imd_ord
+  - edu_ord
+  - num_of_prev_attempts
+  - studied_credits
+  - date_registration
+  - code_module
+  - n_fail_assess
+  - score_rel_course
+  - active_pct_in_course
+  - clicks_prestart
+  - activity_diversity
+  - forum_share
+  - quiz_share
+  - n_submitted
+  - n_missed
+  - mean_days_early
+  - active_days_last14
+  - recent_share
+  - clicks_week_slope
+  - weeks_inactive
+  - days_since_last_active
+  - engagement_cv
+  categorical:
+  - code_module
+  clustering:
+  - active_pct_in_course
+  - days_since_last_active
+  - weeks_inactive
+  - clicks_week_slope
+  - activity_diversity
+  - mean_score
+  - n_missed
+  - mean_days_early
+  correlation_filter: Spearman > 0.85, computed on the 2013 cohort
+sage:
+  components:
+  - LogReg
+  - DecisionTree
+  - RandomForest
+  - XGBoost
+  - XGB+Cluster
+  - ClusterRisk
+  out_of_fold_folds: 5
+  grk_means:
+    K_range:
+    - 3
+    - 8
+    population: 18
+    generations: 15
+    lambda_silhouette: 0.35
+    gamma_per_cluster: 0.003
+    subsample: 3000
+    min_cluster_share: 0.03
+  cluster_risk_calibration:
+    tau_grid:
+    - 0.25
+    - 0.5
+    - 1.0
+    - 2.0
+    - 4.0
+    m_grid:
+    - 5
+    - 10
+    - 20
+    - 50
+    - 100
+    colour_thresholds:
+    - 0.25
+    - 0.5
+    - 0.75
+  genetic_weighting:
+    population: 40
+    generations: 40
+    elitism: 2
+    crossover: convex
+    mutation: Dirichlet
+    bootstrap_samples: 5
+  alert_rule:
+    q_grid:
+      start: 0.1
+      step: 0.005
+      stop: 0.6
+    q_max: 0.6
+    P_min: max(0.5, training at-risk rate + 0.10)
+    objective: F2 (beta = 2) on out-of-bag students
+seeds:
+  seed_rule: seed = 100 + r for run r
+  main_runs:
+  - 100
+  - 199
+  stronger_baselines_ablation_groups_calibration_fairness:
+  - 100
+  - 149
+  capacity_score_free_strict:
+  - 100
+  - 149
+  ordering_variants_and_list_overlap:
+  - 100
+  - 109
+  group_stability:
+  - 100
+  - 105
+  milestones:
+  - 100
+  - 119
+  feature_selection_and_fixed_oulad_clustering: 42
+models:
+  LogReg:
+    C: 0.5
+    class_weight: balanced
+    max_iter: 3000
+  DecisionTree:
+    max_depth: 6
+    min_samples_leaf: 30
+    class_weight: balanced
+  RandomForest:
+    n_estimators: 300
+    min_samples_leaf: 3
+    class_weight: balanced_subsample
+  XGBoost:
+    n_estimators: 400
+    max_depth: 5
+    learning_rate: 0.05
+    subsample: 0.8
+    colsample_bytree: 0.8
+    scale_pos_weight: n_neg / n_pos
+  LightGBM:
+    n_estimators: 400
+    num_leaves: 31
+    learning_rate: 0.05
+  CatBoost:
+    iterations: 500
+    depth: 6
+    learning_rate: 0.05
+  Stacking: logistic-regression meta-learner on the out-of-fold probabilities of the four base models
+  SoftVoting: mean of the four base-model probabilities
+budgets_for_capacity_analysis:
+- 0.1
+- 0.15
+- 0.2
+- 0.25

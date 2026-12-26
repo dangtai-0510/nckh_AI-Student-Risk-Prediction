@@ -245,76 +245,66 @@ Các hệ thống cảnh báo sớm (Early Warning System - EWS) ở bậc phổ
 ## 10. Cấu trúc thư mục dự án
 
 ```
-NCKH_CanhBaoSomHocVu/
-│
-├── data/
-│   ├── oulad/                      # 7 file CSV gốc của OULAD
-│   ├── uci_697/                    # File CSV gốc của UCI 697
-│   └── processed/                  # Dữ liệu đã qua tiền xử lý (sinh ra từ notebook)
-│
-├── notebooks/
-│   └── OULAD_UCI697_Phan_tich_Tuan1.ipynb   # EDA + mô hình hóa + kiểm định chéo
-│
-├── src/                             # (Dự kiến, khi module hóa code từ notebook)
-│   ├── data_loader.py
-│   ├── feature_engineering.py
-│   ├── models.py
-│   └── evaluate.py
-│
-├── llm_module/                      # (Mở rộng) Module LLM/RAG
-│   ├── prompts/
-│   └── knowledge_base/              # Tài liệu quy chế học vụ cho RAG
-│
-├── dashboard/                       # (Mở rộng) Ứng dụng Streamlit
-│   └── app.py
-│
-├── docs/
-│   ├── de_cuong_goc.docx            # Đề cương gốc do GVHD cung cấp
-│   ├── tai_lieu_trao_doi_GVHD.docx  # Tài liệu trao đổi, mở rộng phạm vi
-│   └── related_work.md              # Tổng hợp chi tiết tài liệu tham khảo
-│
-├── reports/                         # Báo cáo tuần/tháng, kết quả thực nghiệm
-│
-├── README.md                        # File này
-└── requirements.txt                 # Danh sách thư viện Python cần cài
+nckh_AI-Student-Risk-Prediction/
+├── README.md
+├── requirements.txt                 # Thư viện cho các notebook
+├── nckh_2026_2027/                  # Notebook theo tuần (quá trình phát triển)
+│   ├── tuan1.ipynb                  # Phân tích dữ liệu, mô hình đầu tiên
+│   ├── Tuan2_GA-DCR_vs_Baseline.ipynb
+│   ├── Tuan3_GA-DCR_Mix.ipynb
+│   ├── tuan4v1.ipynb                # Phiên bản đầu của SAGE
+│   ├── StudentRisk_ImprovedFusion.ipynb
+│   └── uci_697/data.csv             # Dữ liệu UCI 697
+└── sage/                            # Mã nguồn chính thức của mô hình SAGE
+    ├── configs/                     # Cấu hình từng thí nghiệm
+    ├── data_preprocessing/          # Đọc dữ liệu, tạo đặc trưng
+    ├── models/                      # Baseline, GRK-Means++, trọng số di truyền, SAGE
+    ├── experiments/                 # Mỗi phân tích một script
+    ├── survey/                      # Hai khảo sát cố vấn (đã ẩn danh)
+    ├── results/paper/               # Kết quả tổng hợp
+    ├── tests/                       # Kiểm thử (pytest)
+    └── requirements.txt             # Phiên bản thư viện của SAGE
 ```
+
+Kết quả chính thức lấy từ thư mục `sage/`. Các notebook ghi lại quá trình phát triển, số liệu trong đó có thể khác.
 
 ---
 
 ## 11. Cài đặt & Hướng dẫn sử dụng
 
-### 11.1. Yêu cầu môi trường
-- Python ≥ 3.10
-- Jupyter Notebook (khuyến nghị qua Anaconda) hoặc Google Colab
+### 11.1. Dữ liệu
 
-### 11.2. Cài đặt thư viện
+| Bộ dữ liệu | Nguồn | Đặt vào |
+|---|---|---|
+| OULAD (7 file CSV) | https://analyse.kmi.open.ac.uk/open_dataset | `sage/data/oulad/` |
+| UCI 697 | có sẵn trong `nckh_2026_2027/uci_697/data.csv` | `sage/data/uci_697/data.csv` |
 
-```bash
-pip install pandas numpy matplotlib seaborn scikit-learn xgboost
-pip install kagglehub[pandas-datasets]   # tải OULAD trực tiếp từ Kaggle
-pip install ucimlrepo                     # tải UCI 697 trực tiếp qua API
+OULAD không được đưa lên repo vì dung lượng lớn.
+
+### 11.2. Chạy mô hình SAGE (Windows, cmd)
+
+Cần Python 3.13.
+
+```bat
+cd sage
+pip install -r requirements.txt
+set OMP_NUM_THREADS=1
+mkdir data\uci_697
+copy ..\nckh_2026_2027\uci_697\data.csv data\uci_697\data.csv
+python data_preprocessing\build_features.py
+python -m pytest -q tests
 ```
 
-### 11.3. Tải dữ liệu
+Lệnh tái lập từng bảng, hình nằm trong [`sage/README.md`](sage/README.md).
 
-**Cách 1 — Tự động (khuyến nghị):**
-```python
-import kagglehub
-from kagglehub import KaggleDatasetAdapter
+### 11.3. Chạy notebook
 
-df = kagglehub.load_dataset(
-    KaggleDatasetAdapter.PANDAS,
-    "anlgrbz/student-demographics-online-education-dataoulad",
-    "studentInfo.csv"
-)
+```bat
+pip install -r requirements.txt
+jupyter notebook
 ```
 
-**Cách 2 — Thủ công:** Tải 7 file CSV của OULAD và 1 file CSV của UCI 697, đặt vào đúng thư mục `data/oulad/` và `data/uci_697/` như cấu trúc ở mục 10.
-
-### 11.4. Chạy notebook
-1. Mở Jupyter Notebook: `jupyter notebook`
-2. Mở file `notebooks/OULAD_UCI697_Phan_tich_Tuan1.ipynb`
-3. **Kernel → Restart Kernel and Run All Cells** để đảm bảo chạy đúng thứ tự, tránh lỗi `NameError` do biến chưa được định nghĩa.
+Mở file trong `nckh_2026_2027/`, sửa đường dẫn dữ liệu nếu cần, rồi chọn **Restart Kernel and Run All Cells**.
 
 ---
 
@@ -324,20 +314,21 @@ Lộ trình được chia theo 3 cấp độ mở rộng, để nhóm chủ đ�
 
 ### Cấp độ 1 — Lõi bắt buộc (bám sát đề cương GVHD)
 - [x] Xây dựng notebook EDA + mô hình hóa OULAD và UCI 697
-- [ ] Chạy thực nghiệm hoàn chỉnh, thu thập số liệu Accuracy/Precision/Recall/F1
-- [ ] So sánh Random Forest vs XGBoost trên cả 2 bộ
+- [x] Chạy thực nghiệm hoàn chỉnh, thu thập số liệu Precision/Recall/F2/ROC-AUC
+- [x] So sánh Random Forest vs XGBoost trên cả 2 bộ
 - [ ] Dashboard cơ bản bằng Streamlit
 
 ### Cấp độ 2 — Mở rộng chiều sâu khoa học
-- [ ] Phân loại đa lớp 3 mức A/B/C có căn cứ khoa học (đã thiết kế, xem mục 8)
+- [x] Phân nhóm rủi ro bằng GRK-Means++ (4 mức Xanh, Vàng, Cam, Đỏ), thay cho khung 3 mức A/B/C ban đầu ở mục 8
 - [ ] Kiểm định chéo (cross-dataset validation) — trả lời RQ2/RQ3
-- [ ] Kiểm định chéo bằng cross-validation (k-fold) thay vì chỉ 1 lần chia train/test
-- [ ] Phân tích công bằng mô hình (fairness) theo giới tính/vùng miền/hoàn cảnh KT-XH
+- [x] Kiểm định chéo 5 phần trên UCI 697; huấn luyện khóa 2013, kiểm tra khóa 2014 trên OULAD
+- [x] Phân tích công bằng mô hình (fairness) theo nhóm sinh viên
+- [x] Hai khảo sát cố vấn học tập về đầu ra của SAGE
 - [ ] Khảo sát định lượng đánh giá chất lượng khuyến nghị LLM (thang Likert)
 
 ### Cấp độ 3 — Mở rộng nâng cao (nếu đủ thời gian)
 - [ ] Tích hợp RAG cho module LLM (tra cứu quy chế học vụ thật của trường)
-- [ ] Dự báo theo thời gian (temporal/early prediction theo tuần học)
+- [x] Dự báo sớm tại nhiều mốc thời gian
 - [ ] Giải thích mô hình bằng SHAP values (Explainable AI)
 - [ ] Kết hợp SHAP values làm input cho prompt LLM (khuyến nghị có căn cứ định lượng)
 
@@ -359,29 +350,25 @@ Lộ trình được chia theo 3 cấp độ mở rộng, để nhóm chủ đ�
 
 | Hạng mục | Trạng thái |
 |---|---|
-| Tổng quan tài liệu sơ bộ | ✅ Hoàn thành bản nháp |
-| Notebook phân tích OULAD + UCI 697 | ✅ Đã viết, đang debug/chạy thực nghiệm |
-| Kết quả thực nghiệm (Accuracy/F1...) | ⏳ Đang chờ chạy xong |
-| Khung phân loại A/B/C | ✅ Đã thiết kế logic, chờ xác nhận bằng số liệu thật |
-| Module LLM | ⏳ Chưa bắt đầu (dự kiến sau khi có kết quả mô hình) |
-| RAG | ⏳ Dự kiến mở rộng, đang lên kế hoạch xin tài liệu quy chế học vụ |
+| Notebook phân tích và các phiên bản mô hình | ✅ Hoàn thành |
+| Mô hình SAGE và thực nghiệm trên OULAD, UCI 697 | ✅ Hoàn thành (`sage/`) |
+| Khảo sát cố vấn học tập (2 đợt, mỗi đợt 10 người) | ✅ Hoàn thành |
+| Bài báo | ✅ Đã gửi tạp chí, đang chờ kết quả |
+| Giải thích từng sinh viên (TreeSHAP) | ⏳ Dự kiến |
+| Module LLM + RAG sinh khuyến nghị | ⏳ Đang lên đề cương |
 | Dashboard | ⏳ Chưa bắt đầu |
-| Khảo sát đánh giá | ⏳ Chưa bắt đầu |
-
-*(Cập nhật lần cuối: theo tiến độ làm việc thực tế của nhóm — cần chỉnh sửa thủ công khi có thay đổi.)*
 
 ---
 
 ## 14. Nhóm thực hiện
 
-| Vai trò | Họ tên | Phụ trách chính |
-|---|---|---|
-| Thành viên 1 | *(điền tên)* | Dữ liệu, mô hình học máy (RF, XGBoost) |
-| Thành viên 2 | *(điền tên)* | Dashboard, tích hợp LLM/RAG |
-| GVHD | *(điền tên thầy/cô)* | Định hướng khoa học, phản biện |
+| Vai trò | Họ tên |
+|---|---|
+| Sinh viên | Đặng Đức Tài |
+| Sinh viên | Trần Thị Linh |
+| Giảng viên hướng dẫn | TS. Nguyễn Duy Hải |
 
-**Đơn vị:** *(điền tên khoa/trường)*
-**Loại đề tài:** Nghiên cứu khoa học cấp Khoa
+**Đơn vị:** Trường Đại học Phenikaa
 
 ---
 
@@ -412,7 +399,7 @@ Lộ trình được chia theo 3 cấp độ mở rộng, để nhóm chủ đ�
 
 Repo phục vụ mục đích học thuật (Nghiên cứu khoa học cấp Khoa). Dữ liệu OULAD và UCI 697 sử dụng theo giấy phép công khai gốc của từng bộ dữ liệu — vui lòng tham khảo điều khoản sử dụng tại nguồn gốc trước khi tái sử dụng cho mục đích khác.
 
-**Đóng góp:** Đây là dự án nội bộ nhóm 2 thành viên dưới sự hướng dẫn của GVHD. Mọi thắc mắc hoặc góp ý xin liên hệ qua thông tin ở [mục 14](#14-nhóm-thực-hiện).
+**Đóng góp:** Mã trong `sage/` theo giấy phép MIT (xem `sage/LICENSE`). Đây là dự án của nhóm sinh viên dưới sự hướng dẫn của GVHD. Mọi thắc mắc hoặc góp ý xin liên hệ qua thông tin ở [mục 14](#14-nhóm-thực-hiện).
 
 ---
 

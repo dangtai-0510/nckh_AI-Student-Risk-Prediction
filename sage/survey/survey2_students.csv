@@ -1,0 +1,7 @@
+student,probability_xgboost,sage_group,dropped_out
+1,0.35,yellow (32%),0
+2,0.53,yellow (36%),1
+3,>0.99,"red, academic (85%)",1
+4,0.7,yellow (36%),0
+5,0.92,"red, financial (87%)",1
+6,0.41,"red, academic (85%)",0

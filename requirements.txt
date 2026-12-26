@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+catboost
+matplotlib
+seaborn
+jupyter
+kagglehub
+ucimlrepo
