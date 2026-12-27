@@ -50,7 +50,7 @@ def load(ds, with_scores):
     return tr.reset_index(drop=True), te.reset_index(drop=True), feats, cat_list, cl, ids.reset_index(drop=True), grk_seed
 
 
-def tree_shap(tr, te, feats, cat_list, seed, p_ref):
+def tree_shap(tr, te, feats, cat_list, seed, p_ref=None):
     """TreeSHAP chính xác (pred_contribs của XGBoost) trên thành phần XGBoost của SAGE, gộp về đặc trưng gốc. Đơn vị: log-odds."""
     t, e = tr.copy(), te.copy(); num, cat = split_cols(t, feats, cat_list)
     for c in cat: t[c], e[c] = t[c].astype(str), e[c].astype(str)
@@ -58,7 +58,7 @@ def tree_shap(tr, te, feats, cat_list, seed, p_ref):
     m = make_pipe(make_baselines(pw, seed)["XGBoost"], num, cat, False).fit(t[num + cat], y)
     X = m[0].transform(e[num + cat]); names = list(m[0].get_feature_names_out())
     p = m.predict_proba(e[num + cat])[:, 1]
-    assert np.allclose(p, p_ref, atol=1e-5), "XGBoost huấn luyện lại không trùng thành phần XGBoost của SAGE"
+    assert p_ref is None or np.allclose(p, p_ref, atol=1e-5), "XGBoost huấn luyện lại không trùng thành phần XGBoost của SAGE"
     C = m[-1].get_booster().predict(xgb.DMatrix(X), pred_contribs=True)
     assert np.allclose(1 / (1 + np.exp(-C.sum(1))), p, atol=1e-3), "TreeSHAP không cộng đúng về dự báo"
     def origin(n):

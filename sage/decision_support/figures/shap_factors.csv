@@ -1,0 +1,16 @@
+dataset,factor,share_percent
+oulad,activity,22.28
+oulad,activity_trend,6.44
+oulad,context,8.88
+oulad,pre_course,3.66
+oulad,resource_use,6.56
+oulad,sensitive,18.99
+oulad,study_history,1.93
+oulad,study_load,5.3
+oulad,submission,25.96
+uci,assessment,4.26
+uci,context,15.11
+uci,finance,18.09
+uci,results,43.93
+uci,sensitive,13.81
+uci,study_load,4.79
