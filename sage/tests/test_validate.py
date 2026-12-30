@@ -52,3 +52,10 @@ def test_debt_note_not_repeated_when_draft_already_says_it():
     t = "Hỏi cán bộ quản lý lớp về gia hạn, nếu không được gia hạn thì không đủ điều kiện tham gia nhóm học, dự thi các học phần."
     a = dict(description=t, conditions_to_check=[], kb_ids=["PKA-40"])
     assert v.notes(dict(summary="", actions=[a]), p, "a4") == [] and len(v.notes(dict(summary="", actions=[dict(a, description="Hỏi về học phí.")]), p, "a4")) == 2
+
+
+def test_low_pass_rate_reminds_to_check_academic_warning():
+    f = lambda reg, ok: dict(evidence=[dict(id="E5", type="model_factor", observations=[dict(label="Số học phần đăng ký học kỳ 1", value=reg), dict(label="Số học phần đạt học kỳ 1", value=ok)])])
+    o = lambda t: dict(summary=t, actions=[]); ids = lambda *a: [i for i, _ in v.notes(*a)]
+    assert ids(o("Học lại."), f(6, 0), "a4") == ["PKA-01"] and ids(o("Học lại."), f(6, 2), "a4") == ["PKA-01"]
+    assert ids(o("Học lại."), f(6, 3), "a4") == [] and ids(o("Học lại."), f(0, 0), "a4") == [] and ids(o("Kiểm tra diện cảnh báo học tập."), f(6, 0), "a4") == [] and ids(o("Học lại."), f(6, 0), "nokb") == []

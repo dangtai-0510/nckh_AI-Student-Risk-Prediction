@@ -107,7 +107,10 @@ def notes(o, pack, arm):
     if debt and "quản lý lớp" not in t: n.append(("PKA-24", "Nếu sinh viên cần gia hạn nộp học phí: liên hệ cán bộ quản lý lớp trước, sau đó mang đơn lên văn phòng trường/khoa."))
     if re.search(r"(?:hủy|rút) (?:bớt )?(?:đăng ký )?học phần", t) and "50%" not in t: n.append(("PKA-36", "Rút học phần sau thời hạn điều chỉnh có phí: 50% học phí học phần đến hết tuần thứ 02, 100% từ tuần thứ 03. Xác nhận mốc ngày với Ban Đào tạo."))
     if "đăng ký bổ sung" in t and "tuần học đầu tiên" not in t: n.append(("PKA-30", "Đơn đăng ký bổ sung chỉ nhận trước tuần học đầu tiên của học kỳ."))
-    if "PKA-01" in cited and not re.search(r"thang điểm", t): n.append(("PKA-01", "Cảnh báo học tập xét theo điểm trung bình của trường; cần tra điểm chính thức, không suy ra từ điểm trong hồ sơ này."))
+    ob = {x["label"]: x["value"] for e in pack["evidence"] if e["type"] == "model_factor" for x in e["observations"]}; reg, ok = ob.get("Số học phần đăng ký học kỳ 1"), ob.get("Số học phần đạt học kỳ 1")
+    if reg and ok is not None and 2 * ok < reg and "cảnh báo học tập" not in t:      # ngưỡng "dưới một nửa" do nhóm chọn để nhắc tra cứu, không phải điều kiện cảnh báo của trường
+        n.append(("PKA-01", f"Sinh viên đạt {ok}/{reg} học phần. Cần tra điểm trung bình chính thức của trường để xem có thuộc diện cảnh báo học tập không, không suy ra từ điểm trong hồ sơ này."))
+    elif "PKA-01" in cited and not re.search(r"thang điểm", t): n.append(("PKA-01", "Cảnh báo học tập xét theo điểm trung bình của trường; cần tra điểm chính thức, không suy ra từ điểm trong hồ sơ này."))
     return n
 
 
