@@ -25,3 +25,28 @@ python -m decision_support.build_kb <phần 1> <phần 2>
 ```
 
 Tải phần 1 tại https://sotaysv.phenikaa-uni.edu.vn/home/llms-full.txt và phần 2 tại https://sotaysv.phenikaa-uni.edu.vn/home/llms-full.txt/1
+
+## Bước 2: Gemini soạn dự thảo gợi ý
+
+Cần biến môi trường `GEMINI_API_KEY` (không ghi key vào code). Chỉ dùng thư viện chuẩn của Python.
+
+```
+python -m decision_support.generate --check      # thử key và tên mô hình
+python -m decision_support.generate --dry-run    # xem prompt, không gọi API
+python -m decision_support.generate              # 10 hồ sơ thử
+```
+
+- `nokb`: SAGE + Gemini, không có tài liệu quy định. `fullkb`: đưa toàn bộ kho tri thức vào prompt, làm mốc so sánh cho RAG.
+- Kết quả đọc ở `results/evidence/llm/xem_ket_qua_v2.html`. Mỗi file JSON lưu mô hình, phiên bản prompt, mã sha256 của prompt và số token.
+- 10 hồ sơ này dùng để chỉnh prompt, không dùng để đánh giá cuối. Prompt nằm trong `prompts/`; khi sửa thì tạo phiên bản mới (v1 giữ lại để đối chiếu).
+
+## Bước 4: kiểm tra dự thảo bằng luật
+
+```
+python -m decision_support.validate --model gemini-3.5-flash-lite
+```
+
+- Không gọi mạng, không sửa câu chữ của LLM. In bảng đếm lỗi theo phiên bản prompt và ghi `results/evidence/llm/kiem_tra.csv`.
+- Bắt các lỗi: mã dẫn sai, số không có trong dữ liệu, sai đơn vị phần trăm, nhầm mức thường gặp, nhắc điều không được nhắc, đề xuất xử phạt, dùng thuật ngữ, lấy yếu tố tốt làm lý do.
+- Với cách chạy có tài liệu, code tự bổ sung lưu ý bị thiếu (hậu quả nợ học phí, thứ tự liên hệ khi gia hạn, phí hủy học phần, hạn đăng ký bổ sung).
+- Bộ luật được viết sau khi đọc 10 hồ sơ thử, nên số lỗi trên 10 hồ sơ này không phải kết quả đánh giá.

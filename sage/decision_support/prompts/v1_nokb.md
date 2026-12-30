@@ -1,0 +1,1 @@
+Không có tài liệu quy định nào được cung cấp. Để kb_ids rỗng trong mọi hành động. Không nêu điều khoản, mức phí, mức học bổng, thời hạn, số quyết định hoặc tên phòng ban cụ thể; nếu hành động cần quy định thì ghi trong conditions_to_check là cần tra quy định của trường.

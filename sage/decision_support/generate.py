@@ -1,0 +1,168 @@
+"""Bước 2 của hướng A: gọi Gemini để soạn dự thảo gợi ý từ gói bằng chứng.
+
+Hai cách chạy (arm):
+    nokb   SAGE + Gemini, không có tài liệu quy định            (A2 trong đề cương)
+    fullkb SAGE + Gemini, đưa toàn bộ kho tri thức vào prompt   (mốc so sánh cho RAG ở bước 3)
+
+Dùng (từ thư mục sage/, cần biến môi trường GEMINI_API_KEY; chỉ dùng thư viện chuẩn của Python):
+    python -m decision_support.generate --check                 # thử key và tên mô hình bằng một câu ngắn
+    python -m decision_support.generate --dry-run               # xem prompt, không gọi API
+    python -m decision_support.generate                         # 10 hồ sơ thử, cả hai cách
+Kết quả: results/evidence/llm/{model}/{phiên bản prompt}/{arm}/{case_id}.json
+(chạy lại sẽ bỏ qua hồ sơ đã có) và results/evidence/llm/xem_ket_qua_{phiên bản}.html"""
+import argparse, hashlib, json, os, socket, sys, time, urllib.error, urllib.request
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent; EVID = HERE.parent / "results" / "evidence"; OUT = EVID / "llm"
+PROMPT_VERSION = "v2"; MODEL = "gemini-3.8-flash"; ARMS = ("nokb", "fullkb")
+API = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
+ACTIONS = ["contact_student", "study_support", "submission_followup", "course_registration", "finance_referral", "academic_regulation", "it_support", "monitoring"]
+WHO = ["co_van_hoc_tap", "can_bo_quan_ly_lop", "giang_vien", "phong_ban", "sinh_vien"]
+
+_S = {"type": "string"}; _L = {"type": "array", "items": _S}
+def _obj(**p): return {"type": "object", "properties": p, "required": list(p)}
+SCHEMA = _obj(
+    summary={**_S, "description": "Tối đa 3 câu: vì sao cần ưu tiên"},
+    reasons={"type": "array", "minItems": 1, "maxItems": 4, "items": _obj(text=_S, evidence_ids=_L)},
+    actions={"type": "array", "minItems": 1, "maxItems": 4, "items": _obj(
+        action_type={**_S, "enum": ACTIONS}, description=_S, who={**_S, "enum": WHO}, evidence_ids=_L, kb_ids=_L, conditions_to_check=_L,
+        follow_up_days={"type": "integer", "minimum": 1, "maximum": 60})},
+    questions_for_student={"type": "array", "minItems": 1, "maxItems": 4, "items": _S},
+    missing_info=_L)
+
+
+def read(n): return (HERE / "prompts" / n).read_text(encoding="utf-8").strip()
+
+
+def load_kb():
+    keep = ("doc_id", "title", "text", "applies_only_if", "must_mention", "not_stated", "note", "see_also")
+    return [{k: d[k] for k in keep if d.get(k)} for d in json.loads((HERE / "kb" / "phenikaa_kb.json").read_text(encoding="utf-8"))["documents"]]
+
+
+def build_prompt(pack, arm, kb=None):
+    """Trả về (system, user). Bỏ tên bộ dữ liệu và thông tin nội bộ để LLM không dựa vào dữ liệu công khai đã biết."""
+    case = {k: pack[k] for k in ("case_id", "cutoff", "evidence", "limitations")}
+    case["case_id"] = "SV-" + pack["case_id"].split("-")[1]
+    system = read(f"{PROMPT_VERSION}.md") + "\n\n" + read(f"{PROMPT_VERSION}_{'nokb' if arm == 'nokb' else 'kb'}.md")
+    user = "" if arm == "nokb" else "TÀI LIỆU CỦA TRƯỜNG:\n" + json.dumps(kb if kb is not None else load_kb(), ensure_ascii=False) + "\n\n"
+    return system, user + "GÓI BẰNG CHỨNG:\n" + json.dumps(case, ensure_ascii=False)
+
+
+def body(system, user, legacy=False):
+    g = {"responseMimeType": "application/json", "responseJsonSchema": SCHEMA} if legacy else {"responseFormat": {"text": {"mimeType": "APPLICATION_JSON", "schema": SCHEMA}}}
+    return {"systemInstruction": {"parts": [{"text": system}]}, "contents": [{"role": "user", "parts": [{"text": user}]}], "generationConfig": g}
+
+
+_gai = socket.getaddrinfo
+def ipv4_first(*a, **k): return sorted(_gai(*a, **k), key=lambda x: x[0] != socket.AF_INET)
+
+
+class ApiError(Exception):
+    def __init__(self, code, msg): super().__init__(f"HTTP {code}: {msg}"); self.code, self.msg = code, msg
+
+
+def post(model, data, key, timeout=180):
+    r = urllib.request.Request(API.format(model), data=json.dumps(data).encode("utf-8"), headers={"x-goog-api-key": key, "Content-Type": "application/json"}, method="POST")
+    try:
+        with urllib.request.urlopen(r, timeout=timeout) as f: return json.loads(f.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        t = e.read().decode("utf-8", "replace")
+        try: t = json.loads(t)["error"]["message"]
+        except Exception: pass
+        raise ApiError(e.code, t.replace(key, "***")[:600]) from None
+    except (urllib.error.URLError, TimeoutError) as e: raise ApiError(0, f"không kết nối được: {e}") from None
+
+
+def call(model, system, user, key, tries=5, sleep=time.sleep):
+    legacy = False
+    for i in range(tries):
+        try: return post(model, body(system, user, legacy), key)
+        except ApiError as e:
+            if e.code == 400 and not legacy and ("responseFormat" in e.msg or "response_format" in e.msg): legacy = True; continue
+            if e.code in (0, 429, 500, 502, 503, 504) and i < tries - 1:
+                w = 15 * 2 ** i; print(f"   tạm lỗi {e.code} ({e.msg[:120]}), chờ {w} giây rồi thử lại", flush=True); sleep(w); continue
+            raise
+
+
+def parse(resp):
+    c = (resp.get("candidates") or [{}])[0]; t = "".join(p.get("text", "") for p in c.get("content", {}).get("parts", []) if not p.get("thought"))
+    try: d = json.loads(t)
+    except json.JSONDecodeError: return None, t, c.get("finishReason") or resp.get("promptFeedback")
+    return d, t, c.get("finishReason")
+
+
+def id_problems(d, pack, arm, kb_ids):
+    """Kiểm tra tối thiểu: mã dẫn có tồn tại không. Bộ kiểm tra đầy đủ nằm ở validate.py."""
+    ev = {e["id"] for e in pack["evidence"]}; bad = []
+    for k in ("reasons", "actions"):
+        for i, x in enumerate(d.get(k, []), 1):
+            if not x.get("evidence_ids"): bad.append(f"{k} {i}: không có mã bằng chứng")
+            bad += [f"{k} {i}: mã {e} không có trong hồ sơ" for e in x.get("evidence_ids", []) if e not in ev]
+            bad += [f"{k} {i}: mã {q} không có trong kho" for q in x.get("kb_ids", []) if q not in (kb_ids if arm != "nokb" else ())]
+    return bad
+
+
+def review_flags(d, pack):
+    """Lý do cần cố vấn xem lại, tính bằng luật từ gói bằng chứng (LLM ở v1 đặt cờ này không nhất quán)."""
+    ev = pack["evidence"]; f = []
+    if any(e["type"] == "agreement" and e["level"] == "low" for e in ev): f.append("các thành phần dự báo không thống nhất")
+    if not any(e.get("direction") == "raises" for e in ev): f.append("không có yếu tố rõ ràng làm tăng nguy cơ")
+    if any("thông tin nền" in l for l in pack["limitations"]): f.append("dự báo dựa nhiều vào thông tin nền")
+    if any("0 học phần" in l for l in pack["limitations"]): f.append("số học phần đăng ký bằng 0, cần kiểm tra dữ liệu")
+    n = sum(len(a.get("conditions_to_check", [])) for a in d.get("actions", []))
+    if n: f.append(f"còn {n} điều kiện phải xác minh")
+    return f
+
+
+def dev_cases(cases, n):
+    """n hồ sơ để chỉnh prompt, chia đều hai bộ dữ liệu và ba mức ưu tiên. Các hồ sơ này KHÔNG dùng để đánh giá cuối."""
+    cells = {}
+    for c in sorted(cases, key=lambda c: c["case_id"]): cells.setdefault((c["tier"], c["dataset"]), []).append(c)
+    out = []; order = sorted(cells, key=lambda k: (["top10", "top10_25", "top25_q"].index(k[0]), k[1]))
+    while len(out) < min(n, len(cases)):
+        for k in order:
+            if cells[k] and len(out) < n: out.append(cells[k].pop(0))
+    return out
+
+
+def main():
+    if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    ap = argparse.ArgumentParser(); ap.add_argument("--model", default=MODEL); ap.add_argument("--n", type=int, default=10); ap.add_argument("--arm", choices=ARMS)
+    ap.add_argument("--check", action="store_true"); ap.add_argument("--dry-run", action="store_true"); ap.add_argument("--wait", type=float, default=5); a = ap.parse_args()
+    socket.getaddrinfo = ipv4_first      # mạng có IPv6 trục trặc làm mỗi lần gọi phải chờ rất lâu
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key and not a.dry_run: sys.exit("Chưa có GEMINI_API_KEY. Trong cmd chạy: setx GEMINI_API_KEY \"key_cua_ban\" rồi đóng và mở lại cmd.")
+    if a.check:
+        print(f"Đang hỏi {a.model}, chờ tối đa 60 giây...", flush=True); t0 = time.time()
+        try: r = post(a.model, {"contents": [{"parts": [{"text": "Trả lời đúng một từ: OK"}]}]}, key, timeout=60)
+        except ApiError as e: sys.exit(f"Chưa được sau {time.time() - t0:.0f} giây. {e}")
+        print(f"Key và mô hình dùng được: {r.get('modelVersion', a.model)}, trả lời sau {time.time() - t0:.1f} giây"); return
+    cases = json.loads((EVID / "pilot_cases.json").read_text(encoding="utf-8")); kb = load_kb(); ids = {d["doc_id"] for d in kb}; sel = dev_cases(cases, a.n)
+    arms = [a.arm] if a.arm else list(ARMS)
+    if a.dry_run:
+        for arm in arms: s, u = build_prompt(sel[0], arm, kb); print(f"===== {arm}: {len(s) + len(u)} ký tự =====\n{s}\n-----\n{u if arm == 'nokb' else u[:1500] + ' ...'}\n")
+        print("Hồ sơ sẽ chạy:", ", ".join(c["case_id"] for c in sel)); return
+    tok = [0, 0]; fail = 0
+    for arm in arms:
+        d = OUT / a.model / PROMPT_VERSION / arm; d.mkdir(parents=True, exist_ok=True)
+        for i, c in enumerate(sel, 1):
+            f = d / f"{c['case_id']}.json"
+            if f.exists(): print(f"[{arm} {i}/{len(sel)}] {c['case_id']}: đã có, bỏ qua"); continue
+            s, u = build_prompt(c, arm, kb); t0 = time.time(); print(f"[{arm} {i}/{len(sel)}] {c['case_id']}: đang gọi...", flush=True)
+            try: r = call(a.model, s, u, key)
+            except ApiError as e:
+                print(f"[{arm} {i}/{len(sel)}] {c['case_id']}: LỖI {e}"); fail += 1
+                if e.code in (400, 401, 403, 404): sys.exit("Dừng lại vì lỗi này sẽ lặp lại ở mọi hồ sơ. Chép dòng lỗi gửi lại để kiểm tra.")
+                continue
+            out, text, fin = parse(r); m = r.get("usageMetadata", {}); tok[0] += m.get("promptTokenCount", 0); tok[1] += m.get("candidatesTokenCount", 0) + m.get("thoughtsTokenCount", 0)
+            if out is None: print(f"[{arm} {i}/{len(sel)}] {c['case_id']}: trả lời không phải JSON hợp lệ ({fin})"); fail += 1; continue
+            bad = id_problems(out, c, arm, ids)
+            f.write_text(json.dumps(dict(case_id=c["case_id"], arm=arm, model=a.model, model_version=r.get("modelVersion"), prompt_version=PROMPT_VERSION,
+                prompt_sha256=hashlib.sha256((s + u).encode()).hexdigest(), seconds=round(time.time() - t0, 1), usage=m, finish_reason=fin, id_problems=bad, review_flags=review_flags(out, c), output=out), ensure_ascii=False, indent=1), encoding="utf-8")
+            print(f"[{arm} {i}/{len(sel)}] {c['case_id']}: xong sau {time.time() - t0:.0f} giây, {len(out['actions'])} hành động" + (f", CẦN XEM: {'; '.join(bad)}" if bad else "")); time.sleep(a.wait)
+    print(f"Token vào {tok[0]:,}, token ra {tok[1]:,}, lỗi {fail}")
+    from decision_support.view import render
+    print("Mở file này để đọc:", render(sel, a.model, PROMPT_VERSION))
+
+
+if __name__ == "__main__": main()

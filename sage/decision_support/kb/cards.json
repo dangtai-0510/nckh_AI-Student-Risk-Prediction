@@ -559,8 +559,8 @@
   "url": "https://qldtbeta.phenikaa-uni.edu.vn/upload/ApisTinTuc/Doc/3984FE32CA964E57A190F3A82860BD88_202601210858402940_thu-tuc-1-ho-tro-dan.pdf",
   "applies_only_if": "đợt đăng ký học đã kết thúc",
   "legal_basis": null,
-  "not_stated": "mức phí với đơn nộp trong tuần học thứ nhất và thứ hai chưa rõ, cần hỏi Ban Đào tạo",
-  "must_mention": "phí hủy học phần 50% hoặc 100% học phí của học phần",
+  "not_stated": "ngày cụ thể kết thúc tuần học thứ hai (theo lịch của từng đợt học)",
+  "must_mention": "phí hủy: 50% học phí học phần nếu nộp trong 2 tuần học đầu, 100% từ tuần thứ ba; xác nhận mốc ngày với Ban Đào tạo",
   "heading": "THỦ TỤC 1. HỖ TRỢ ĐĂNG KÝ HỌC, RÚT ĐĂNG KÝ HỌC",
   "lines_containing": [
    "2. Hủy đăng ký",
@@ -570,7 +570,8 @@
    "Đơn xin hỗ trợ đăng ký/hủy",
    "Bước 2",
    "Bước 3"
-  ]
+  ],
+  "note": "Cách hiểu dùng trong đề tài: nộp trong 02 tuần học đầu tính 50%, từ tuần thứ ba tính 100% (theo sinh viên thực hiện đề tài, khớp với vế sau của văn bản). Khi gợi ý phải nhắc xác nhận mốc ngày với Ban Đào tạo."
  },
  {
   "doc_id": "PKA-30",

@@ -126,6 +126,7 @@ def build(ds, with_scores=False, seed=SEED):
         if level[i] == "low": lim.append("Các thành phần dự báo không thống nhất; cần cố vấn xem lại trước khi can thiệp.")
         if bg[i] >= .4: lim.append("Dự báo của trường hợp này dựa nhiều vào thông tin nền không hiển thị; các yếu tố nêu trên chỉ giải thích một phần.")
         if gap[i] >= .15: lim.append("Thứ hạng của XGBoost lệch nhiều so với SAGE ở trường hợp này; các yếu tố E5 trở đi có thể không phản ánh đúng kết quả SAGE.")
+        if ds == "uci" and te.enrolled_1[i] == 0: lim.append("Dữ liệu ghi 0 học phần đăng ký ở học kỳ 1; có thể là trường hợp đặc biệt hoặc lỗi dữ liệu, cần kiểm tra trước khi can thiệp.")
         if not up: lim.append("Không tìm thấy số đo bất lợi rõ rệt trong các yếu tố có thể hỗ trợ; cần cố vấn trao đổi để tìm hiểu.")
         packs.append(dict(schema_version=SCHEMA_VERSION, case_id=f"{pre}-{perm[i] + 1:05d}", dataset=ds,
                           cutoff="ngày 28 của học phần" if ds == "oulad" else "sau học kỳ 1", uses_scores=bool(with_scores or ds == "uci"),

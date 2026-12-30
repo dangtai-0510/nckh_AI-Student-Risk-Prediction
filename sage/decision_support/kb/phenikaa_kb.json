@@ -442,8 +442,9 @@
    "url": "https://qldtbeta.phenikaa-uni.edu.vn/upload/ApisTinTuc/Doc/3984FE32CA964E57A190F3A82860BD88_202601210858402940_thu-tuc-1-ho-tro-dan.pdf",
    "applies_only_if": "đợt đăng ký học đã kết thúc",
    "legal_basis": null,
-   "not_stated": "mức phí với đơn nộp trong tuần học thứ nhất và thứ hai chưa rõ, cần hỏi Ban Đào tạo",
-   "must_mention": "phí hủy học phần 50% hoặc 100% học phí của học phần",
+   "not_stated": "ngày cụ thể kết thúc tuần học thứ hai (theo lịch của từng đợt học)",
+   "must_mention": "phí hủy: 50% học phí học phần nếu nộp trong 2 tuần học đầu, 100% từ tuần thứ ba; xác nhận mốc ngày với Ban Đào tạo",
+   "note": "Cách hiểu dùng trong đề tài: nộp trong 02 tuần học đầu tính 50%, từ tuần thứ ba tính 100% (theo sinh viên thực hiện đề tài, khớp với vế sau của văn bản). Khi gợi ý phải nhắc xác nhận mốc ngày với Ban Đào tạo.",
    "text": "2. Hủy đăng ký: Đợt đăng ký học đã kết thúc và sinh viên không có nhu cầu học học phần đã đăng ký.\nThời gian Nhà trường nhận đơn hỗ trợ: Sau khi kết thúc đăng ký học; có mất phí theo thời gian nộp đơn:\n+ 50% học phí của học phần hủy nếu đơn nộp trước 02 tuần học đầu tiên của đợt học;\n+ 100% học phí của học phần hủy nếu đơn nộp từ tuần học thứ ba của đợt học.\nBước 1: Làm “Đơn xin hỗ trợ đăng ký/hủy học phần” theo mẫu, điền đầy đủ thông tin và ký xác nhận tại mục “Người viết đơn”\nBước 2: Xin xác nhận của của thầy/cô CVHT và Lãnh đạo Khoa quản lý sinh viên vào đơn\nBước 3: Nộp đơn có đầy đủ thông tin và chữ ký xác nhận về Phòng Đào tạo Đại học – Ban Đào tạo tại tầng 4 – Nhà A9",
    "verified_against_original": true
   },
