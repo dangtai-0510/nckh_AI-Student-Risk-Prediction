@@ -12,7 +12,7 @@ GOOD = dict(summary="s", reasons=[dict(text="<b>r</b>", evidence_ids=["E5"])], a
 
 
 def test_prompt_hides_internal_fields():
-    for arm in g.ARMS:
+    for arm in ("nokb", "fullkb"):
         s, u = g.build_prompt(PACK, arm); case = u.split("GÓI BẰNG CHỨNG:\n")[1]
         assert not any(w in case for w in ("dataset", "uci", "UC-", "alert_rate", "tier")) and "SV-00001" in case
         assert ("PKA-29" in u) == (arm == "fullkb")
@@ -46,3 +46,10 @@ def test_view_escapes(tmp_path, monkeypatch):
 def test_review_flags():
     f = g.review_flags(GOOD, PACK); assert f == ["còn 1 điều kiện phải xác minh"]
     low = json.loads(json.dumps(PACK)); low["evidence"][3]["level"] = "low"; low["evidence"].pop(); assert len(g.review_flags(GOOD, low)) == 3
+
+
+def test_readable_labels_and_fix_prompt():
+    s, u = g.build_prompt(PACK, "nokb"); assert "raises" not in u and "làm tăng nguy cơ" in u and PACK["evidence"][4]["direction"] == "raises"
+    ev = g.readable([dict(type="model_factor", direction="lowers", observations=[dict(label="Độ dốc hoạt động theo tuần (âm = giảm dần)", value=-1.7, typical=-.1)])])
+    assert ev[0]["direction"].startswith("yếu tố tốt") and "Độ dốc" not in ev[0]["observations"][0]["label"] and ev[0]["observations"][0]["value"] == -1.7
+    f = g.fix_prompt("U", GOOD, [("thuat_ngu", "Lý do 1: độ dốc")]); assert f.startswith("U") and "Lý do 1: độ dốc" in f and "Viết lại toàn bộ JSON" in f

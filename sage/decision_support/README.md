@@ -36,9 +36,24 @@ python -m decision_support.generate --dry-run    # xem prompt, không gọi API
 python -m decision_support.generate              # 10 hồ sơ thử
 ```
 
+- `a1`: SAGE + mẫu cố định viết sẵn trong `templates.py`, không dùng LLM và không gọi mạng.
 - `nokb`: SAGE + Gemini, không có tài liệu quy định. `fullkb`: đưa toàn bộ kho tri thức vào prompt, làm mốc so sánh cho RAG.
-- Kết quả đọc ở `results/evidence/llm/xem_ket_qua_v2.html`. Mỗi file JSON lưu mô hình, phiên bản prompt, mã sha256 của prompt và số token.
-- 10 hồ sơ này dùng để chỉnh prompt, không dùng để đánh giá cuối. Prompt nằm trong `prompts/`; khi sửa thì tạo phiên bản mới (v1 giữ lại để đối chiếu).
+- Kết quả đọc ở `results/evidence/llm/{model}/xem_ket_qua_v4.html`. Mỗi file JSON lưu mô hình, phiên bản prompt, mã sha256 của prompt và số token.
+- `--eval` chạy 40 hồ sơ còn lại, chỉ dùng sau khi đã chốt prompt, kho tri thức và mô hình.
+- `freeze.py` ghi mã băm của prompt, kho tri thức và code vào `frozen.json`. `--eval` dừng lại nếu có tệp nào khác bản đã chốt.
+- 10 hồ sơ này dùng để chỉnh prompt, không dùng để đánh giá cuối. Prompt nằm trong `prompts/`; khi sửa thì tạo phiên bản mới (v1 đến v3 giữ lại để đối chiếu).
+
+## Bước 3: truy xuất tài liệu (RAG)
+
+```
+python -m decision_support.retrieve                                        # xem mục được chọn, không gọi mạng
+python -m decision_support.generate --model gemini-3.5-flash-lite --arm rag a4
+```
+
+- Từ các yếu tố TreeSHAP làm tăng nguy cơ, luật xác định tình huống cần hỗ trợ (nợ học phí, học phần không đạt, ít hoạt động trực tuyến...). Mỗi tình huống có một câu truy vấn và các loại hỗ trợ được phép.
+- Lọc theo `support_types` rồi xếp hạng BM25 trên âm tiết và cặp âm tiết; lấy tối đa 4 mục mỗi tình huống, 8 mục mỗi sinh viên. Không cần thư viện ngoài, cùng đầu vào luôn ra cùng kết quả.
+- Loại trước: tham vấn tâm lý; miễn giảm theo kết quả học và học bổng khi dữ liệu cho thấy sinh viên không đủ điều kiện.
+- Dùng cùng prompt với `fullkb`, chỉ khác số tài liệu đưa vào, nên so được riêng tác động của việc truy xuất.
 
 ## Bước 4: kiểm tra dự thảo bằng luật
 
@@ -46,7 +61,8 @@ python -m decision_support.generate              # 10 hồ sơ thử
 python -m decision_support.validate --model gemini-3.5-flash-lite
 ```
 
-- Không gọi mạng, không sửa câu chữ của LLM. In bảng đếm lỗi theo phiên bản prompt và ghi `results/evidence/llm/kiem_tra.csv`.
-- Bắt các lỗi: mã dẫn sai, số không có trong dữ liệu, sai đơn vị phần trăm, nhầm mức thường gặp, nhắc điều không được nhắc, đề xuất xử phạt, dùng thuật ngữ, lấy yếu tố tốt làm lý do.
-- Với cách chạy có tài liệu, code tự bổ sung lưu ý bị thiếu (hậu quả nợ học phí, thứ tự liên hệ khi gia hạn, phí hủy học phần, hạn đăng ký bổ sung).
+- Không gọi mạng, không sửa câu chữ của LLM. In bảng đếm lỗi theo phiên bản prompt và ghi `results/evidence/llm/{model}/kiem_tra.csv`.
+- Bắt các lỗi: mã dẫn sai, số không có trong dữ liệu, sai đơn vị phần trăm, nhầm mức thường gặp, so sánh ngược chiều, nhắc điều không được nhắc, đề xuất xử phạt, dùng thuật ngữ, lấy yếu tố tốt làm lý do.
+- Cách `a4`: lấy bản nháp của `rag`; có lỗi thì đưa danh sách lỗi cho Gemini viết lại đúng một lần, chỉ nhận bản mới khi ít lỗi hơn. File kết quả lưu lỗi trước và sau.
+- Sau đó code tự bổ sung lưu ý bị thiếu (hậu quả nợ học phí, thứ tự liên hệ khi gia hạn, phí hủy học phần, hạn đăng ký bổ sung).
 - Bộ luật được viết sau khi đọc 10 hồ sơ thử, nên số lỗi trên 10 hồ sơ này không phải kết quả đánh giá.

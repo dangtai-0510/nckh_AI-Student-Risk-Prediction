@@ -1,15 +1,15 @@
 """Trang HTML để đọc và so sánh gợi ý của Gemini với gói bằng chứng. Không gọi mạng."""
 import html, json
 from pathlib import Path
-from decision_support.validate import check, folder, load_docs, notes
+from decision_support.validate import check, folder, given, load_docs, notes
 
 OUT = Path(__file__).resolve().parent.parent / "results" / "evidence" / "llm"
 WHO = {"co_van_hoc_tap": "Cố vấn học tập", "can_bo_quan_ly_lop": "Cán bộ quản lý lớp", "giang_vien": "Giảng viên", "phong_ban": "Phòng ban", "sinh_vien": "Sinh viên"}
 COL = {"green": "Xanh", "yellow": "Vàng", "orange": "Cam", "red": "Đỏ"}; LV = {"high": "cao", "medium": "trung bình", "low": "thấp"}
-ARM = {"nokb": "Không có tài liệu (A2)", "fullkb": "Có toàn bộ kho tri thức"}
+ARM = {"a1": "Mẫu cố định, không dùng LLM (A1)", "nokb": "Không có tài liệu (A2)", "fullkb": "Có toàn bộ kho tri thức", "rag": "RAG: chỉ các mục được chọn (A3)", "a4": "RAG + kiểm tra (A4)"}
 e = lambda x: html.escape(str(x)); num = lambda v: "Có" if v is True else "Không" if v is False else str(v).replace(".", ",")
-CSS = """body{font:15px/1.5 system-ui,Segoe UI,sans-serif;margin:0 auto;max-width:1240px;padding:20px;color:#222;background:#fff}h1{font-size:22px}h2{font-size:18px;margin:36px 0 8px;border-top:2px solid #1f5a85;padding-top:12px}
-h3{font-size:15px;margin:0 0 6px;color:#1f5a85}.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}.b{border:1px solid #d5dbe1;border-radius:6px;padding:12px}.ev{background:#f5f8fa}
+CSS = """body{font:15px/1.5 system-ui,Segoe UI,sans-serif;margin:0 auto;max-width:1840px;padding:20px;color:#222;background:#fff}h1{font-size:22px}h2{font-size:18px;margin:36px 0 8px;border-top:2px solid #1f5a85;padding-top:12px}
+h3{font-size:15px;margin:0 0 6px;color:#1f5a85}.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}.b{border:1px solid #d5dbe1;border-radius:6px;padding:12px}.ev{background:#f5f8fa}
 ul,ol{margin:4px 0 10px;padding-left:20px}li{margin:4px 0}.id{color:#1f5a85;font-weight:600;font-size:13px}.w{color:#b3470b;font-weight:600}small{color:#555}"""
 
 
@@ -37,13 +37,15 @@ def suggestion(r, pack, arm, kb):
         h += "".join(f"<br><small>Cần kiểm tra: {e(c)}</small>" for c in x["conditions_to_check"]) + "</li>"
     h += "</ol><b>Hỏi sinh viên</b><ul>" + "".join(f"<li>{e(q)}</li>" for q in o["questions_for_student"]) + "</ul>"
     if r.get("review_flags"): h += f'<p class="w">Cần xem lại: {e("; ".join(r["review_flags"]))}</p>'
-    bad = check(o, pack, arm, kb); ns = notes(o, pack, arm)
-    if ns: h += "<b>Lưu ý code tự bổ sung từ tài liệu</b><ul>" + "".join(f"<li>{e(t)} {ids([i])}</li>" for i, t in ns) + "</ul>"
+    bad = check(o, pack, arm, given(r, kb)); ns = notes(o, pack, arm)
+    if arm == "rag": h += "<details><summary><small>Các mục RAG đã chọn</small></summary><ul>" + "".join(f"<li><small>{e(kb[i]['title'])} {ids([i])}</small></li>" for i in r.get("docs", []) if i in kb) + "</ul></details>"
+    if r.get("errors_before"): h += f"<p><small>Bản RAG có {len(r['errors_before'])} lỗi, sau khi viết lại còn {len(r['errors_after'])}.</small></p>"
+    if ns and arm == "a4": h += "<b>Lưu ý code tự bổ sung từ tài liệu</b><ul>" + "".join(f"<li>{e(t)} {ids([i])}</li>" for i, t in ns) + "</ul>"
     if bad: h += '<p class="w">Code bắt lỗi:</p><ul class="w">' + "".join(f"<li>{e(t)}</li>" for _, t in bad) + "</ul>"
     return h
 
 
-def render(cases, model, version):
+def render(cases, model, version, suffix=""):
     b = []; kb = load_docs()
     for c in cases:
         cols = f'<div class="b ev"><h3>Bằng chứng từ SAGE</h3>{evidence(c)}</div>'
@@ -51,6 +53,6 @@ def render(cases, model, version):
             f = folder(model, version, arm) / f"{c['case_id']}.json"
             cols += f'<div class="b"><h3>{name}</h3>' + (suggestion(json.loads(f.read_text(encoding="utf-8")), c, arm, kb) if f.exists() else "Chưa có kết quả") + "</div>"
         b.append(f'<h2>{e(c["case_id"])} <small>({e(c["cutoff"])})</small></h2><div class="g">{cols}</div>')
-    OUT.mkdir(parents=True, exist_ok=True); p = OUT / f"xem_ket_qua_{version}.html"
-    p.write_text(f'<!DOCTYPE html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Gợi ý của Gemini</title><style>{CSS}</style><h1>Dự thảo gợi ý của Gemini, {len(cases)} hồ sơ thử</h1><p>Mô hình {e(model)}, prompt {e(version)}. Đây là dự thảo để kiểm tra, chưa dùng cho sinh viên thật.</p>' + "".join(b), encoding="utf-8")
+    (OUT / model).mkdir(parents=True, exist_ok=True); p = OUT / model / f"xem_ket_qua_{version}{suffix}.html"
+    p.write_text(f'<!DOCTYPE html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Gợi ý của Gemini</title><style>{CSS}</style><h1>Dự thảo gợi ý của Gemini, {len(cases)} hồ sơ</h1><p>Mô hình {e(model)}, prompt {e(version)}. Đây là dự thảo để kiểm tra, chưa dùng cho sinh viên thật.</p>' + "".join(b), encoding="utf-8")
     return p
