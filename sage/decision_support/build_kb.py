@@ -1,7 +1,7 @@
 """Dựng kho tri thức Phenikaa: lấy đoạn trích NGUYÊN VĂN từ sổ tay sinh viên (file llms-full.txt tải từ sotaysv.phenikaa-uni.edu.vn).
 Sổ tay chia làm 2 phần: .../home/llms-full.txt và .../home/llms-full.txt/1; đưa cả hai vào theo thứ tự.
 Dùng: python -m decision_support.build_kb <phần 1> <phần 2>   -> decision_support/kb/phenikaa_kb.json
-Văn bản ngoài sổ tay (thủ tục của Ban Đào tạo) chép nguyên văn trong kb/sources/*.md và được đọc tự động.
+Văn bản ngoài sổ tay (quy chế đào tạo, thủ tục của Ban Đào tạo, quy chế công tác sinh viên) chép nguyên văn trong kb/sources/*.md và được đọc tự động.
 File sổ tay gốc không đưa vào repo; mã sha256 của nó được ghi lại để biết kho dựng từ bản nào."""
 import hashlib, html, json, re, sys
 from pathlib import Path
@@ -31,7 +31,7 @@ def sections(raw):
 
 def excerpt(sec, c):
     body = sec[c["heading"]]; assert len(body) == 1, f"{c['doc_id']}: tiêu đề bị trùng"
-    lines = body[0].splitlines(); keep = c.get("lines_containing")
+    lines = [l for l in body[0].splitlines() if not l.startswith("Nguồn: ")]; keep = c.get("lines_containing")
     if keep:
         got = []
         for k in keep:
@@ -55,7 +55,7 @@ def main(*paths):
             assert not bad, f"{c['doc_id']}: số không có trong bản gốc {bad}"
         else: d["verified_against_original"] = False
         docs.append(d)
-    KB.write_text(json.dumps(dict(source="Sổ tay sinh viên Đại học Phenikaa (https://sotaysv.phenikaa-uni.edu.vn/home, lấy 2026-12-26) và Thủ tục 1, 3 của Ban Đào tạo (lấy 2026-12-30)", retrieved="2026-12-30",
+    KB.write_text(json.dumps(dict(source="Sổ tay sinh viên Đại học Phenikaa (https://sotaysv.phenikaa-uni.edu.vn/home, lấy 2026-12-26), Quy chế đào tạo trình độ đại học số 1528/QĐ-ĐHP-ĐT ngày 20/04/2026, Thủ tục 1, 3 của Ban Đào tạo và Quy chế công tác sinh viên số 4705/QĐ-ĐHP-CTSV&KN ngày 27/11/2026 (lấy 2026-12-30)", retrieved="2026-12-30",
                                   source_sha256=hashlib.sha256(raw.encode()).hexdigest(), documents=docs), ensure_ascii=False, indent=1), encoding="utf-8")
     print(len(docs), "mục;", sum(d["verified_against_original"] for d in docs), "mục trích nguyên văn;", "chưa đối chiếu:", [d["doc_id"] for d in docs if not d["verified_against_original"]])
 

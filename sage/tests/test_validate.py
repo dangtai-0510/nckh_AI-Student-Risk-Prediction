@@ -30,6 +30,6 @@ def test_no_false_alarm():
 
 def test_notes():
     p = copy.deepcopy(PACK); p["evidence"][4]["observations"][0]["label"] = "Đang có khoản nợ với trường"
-    assert [i for i, _ in v.notes(OK, p, "fullkb")] == ["PKA-09", "PKA-24"] and v.notes(OK, p, "nokb") == [] and v.notes(OK, PACK, "fullkb") == []
-    a = copy.deepcopy(OK["actions"]); a[0]["description"] = "Hướng dẫn hủy học phần."; assert [i for i, _ in v.notes(dict(OK, actions=a), PACK, "fullkb")] == ["PKA-29"]
-    assert all(i in KB for i in ("PKA-01", "PKA-09", "PKA-24", "PKA-29", "PKA-30"))
+    assert [i for i, _ in v.notes(OK, p, "fullkb")] == ["PKA-40", "PKA-24"] and v.notes(OK, p, "nokb") == [] and v.notes(OK, PACK, "fullkb") == []
+    a = copy.deepcopy(OK["actions"]); a[0]["description"] = "Hướng dẫn hủy học phần."; assert [i for i, _ in v.notes(dict(OK, actions=a), PACK, "fullkb")] == ["PKA-36"]
+    assert all(i in KB for i in ("PKA-01", "PKA-24", "PKA-30", "PKA-36", "PKA-40"))

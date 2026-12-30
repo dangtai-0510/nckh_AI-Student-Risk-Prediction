@@ -5,12 +5,12 @@
    "academic_regulation"
   ],
   "title": "Điều kiện cảnh báo học tập",
-  "section": "I.6.1",
-  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/6.-canh-bao-hoc-vu/6.1.-cuoi-moi-hoc-ky-sinh-vien-duoc-canh-bao-hoc-tap-neu-roi-vao-mot-trong-cac-truong-hop-sau",
+  "section": "Điều 17 khoản 1",
+  "url": "https://phenikaa-uni.edu.vn/vi/post/dao-tao/phenikaa-dao-tao-dai-hoc/quy-che-dao-tao-trinh-do-dai-hoc-dai-hoc-phenikaa",
   "applies_only_if": null,
-  "legal_basis": null,
-  "not_stated": "số quyết định, ngày hiệu lực",
-  "heading": "6.1. Cuối mỗi học kỳ, sinh viên được cảnh báo học tập nếu rơi vào một trong các trường hợp sau:",
+  "legal_basis": "Quyết định 1528/QĐ-ĐHP-ĐT ngày 20/04/2026",
+  "not_stated": null,
+  "heading": "QUY CHẾ ĐÀO TẠO 1528 - CẢNH BÁO HỌC TẬP",
   "lines_containing": null
  },
  {
@@ -19,13 +19,14 @@
    "academic_regulation"
   ],
   "title": "Các trường hợp buộc thôi học",
-  "section": "I.6.2",
-  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/6.-canh-bao-hoc-vu/6.2.-sinh-vien-bi-buoc-thoi-hoc-neu-roi-vao-mot-trong-cac-truong-hop-sau",
+  "section": "Điều 17 khoản 2",
+  "url": "https://phenikaa-uni.edu.vn/vi/post/dao-tao/phenikaa-dao-tao-dai-hoc/quy-che-dao-tao-trinh-do-dai-hoc-dai-hoc-phenikaa",
   "applies_only_if": null,
-  "legal_basis": "Khoản 5 Điều 2 Quy chế đào tạo (thời gian học tối đa)",
-  "not_stated": "thời gian học tối đa cụ thể, ngày hiệu lực",
-  "heading": "6.2. Sinh viên bị buộc thôi học nếu rơi vào một trong các trường hợp sau:",
-  "lines_containing": null
+  "legal_basis": "Quyết định 1528/QĐ-ĐHP-ĐT ngày 20/04/2026",
+  "not_stated": null,
+  "heading": "QUY CHẾ ĐÀO TẠO 1528 - BUỘC THÔI HỌC",
+  "lines_containing": null,
+  "note": "Sổ tay sinh viên ghi 'vượt quá 2 lần liên tiếp', khác quy chế. Dùng theo quy chế: lần thứ 2 liên tiếp. Chỉ để cố vấn nắm mức cấp thiết, không dùng để dọa sinh viên."
  },
  {
   "doc_id": "PKA-03",
@@ -33,12 +34,12 @@
    "academic_support"
   ],
   "title": "Học lại và học cải thiện",
-  "section": "I.5",
-  "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/5.-hoc-lai-hoc-cai-thien",
+  "section": "Điều 4 khoản 1, Điều 10 khoản 7",
+  "url": "https://phenikaa-uni.edu.vn/vi/post/dao-tao/phenikaa-dao-tao-dai-hoc/quy-che-dao-tao-trinh-do-dai-hoc-dai-hoc-phenikaa",
   "applies_only_if": null,
-  "legal_basis": "Điều 4 Quy chế đào tạo trình độ đại học",
-  "not_stated": "số lần học lại tối đa, thời hạn đăng ký",
-  "heading": "5. HỌC LẠI, HỌC CẢI THIỆN",
+  "legal_basis": "Quyết định 1528/QĐ-ĐHP-ĐT ngày 20/04/2026",
+  "not_stated": "thời hạn đăng ký, mức học phí học lại",
+  "heading": "QUY CHẾ ĐÀO TẠO 1528 - HỌC LẠI, HỌC CẢI THIỆN",
   "lines_containing": null
  },
  {
@@ -51,7 +52,7 @@
   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/2.-dang-ky-hoc-phan/2.3.-cong-thong-tin",
   "applies_only_if": null,
   "legal_basis": null,
-  "not_stated": "số tín chỉ tối thiểu/tối đa mỗi học kỳ, hạn rút học phần",
+  "not_stated": "hạn rút học phần của từng kỳ",
   "heading": "2.3. Cổng thông tin",
   "lines_containing": [
    "khoảng 4 tuần",
@@ -60,7 +61,9 @@
   ],
   "see_also": [
    "PKA-29",
-   "PKA-30"
+   "PKA-30",
+   "PKA-35",
+   "PKA-36"
   ]
  },
  {
@@ -74,9 +77,10 @@
   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/4.-kiem-tra-danh-gia/4.1.-dieu-kien-du-thi-hoc-phan",
   "applies_only_if": null,
   "legal_basis": null,
-  "not_stated": "ngày hiệu lực",
+  "not_stated": null,
   "heading": "4.1. Điều kiện dự thi học phần",
-  "lines_containing": null
+  "lines_containing": null,
+  "note": "Khớp với Điều 9 khoản 6 và Điều 12 khoản 1 của Quy chế đào tạo 1528/QĐ-ĐHP-ĐT."
  },
  {
   "doc_id": "PKA-06",
@@ -88,12 +92,14 @@
   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/4.-kiem-tra-danh-gia/4.4.-dieu-kien-hoan-thi-va-thi-bo-sung",
   "applies_only_if": "có lý do bất khả kháng và minh chứng",
   "legal_basis": null,
-  "not_stated": "hạn nộp đơn",
+  "not_stated": "hạn nộp đơn xin hoãn trước ngày thi",
   "heading": "4.4. Điều kiện hoãn thi và thi bổ sung",
   "lines_containing": null,
   "see_also": [
-   "PKA-31"
-  ]
+   "PKA-31",
+   "PKA-41"
+  ],
+  "note": "Quy chế đào tạo (Điều 12 khoản 4) chỉ nêu tai nạn, ốm đau có xác nhận của cơ sở y tế; các lý do khác phải được Giám đốc đại học phê duyệt. Gặp lý do khác thì hỏi Phòng Khảo thí trước."
  },
  {
   "doc_id": "PKA-07",
@@ -153,7 +159,8 @@
   "not_stated": "hạn nộp cụ thể, ngày hiệu lực",
   "see_also": [
    "PKA-24",
-   "PKA-14"
+   "PKA-14",
+   "PKA-40"
   ],
   "heading": "3. HỌC PHÍ",
   "lines_containing": null
@@ -473,10 +480,14 @@
   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/vi.-cam-nang-ky-nang/7.-faq",
   "applies_only_if": null,
   "legal_basis": null,
-  "not_stated": "hồ sơ, thời hạn, điều kiện cụ thể",
+  "not_stated": "điều kiện, hồ sơ, thời hạn gia hạn học phí",
   "heading": "7. FAQ",
   "lines_containing": [
    "thủ tục bảo lưu, quay trở lại"
+  ],
+  "see_also": [
+   "PKA-37",
+   "PKA-40"
   ]
  },
  {
@@ -571,7 +582,10 @@
    "Bước 2",
    "Bước 3"
   ],
-  "note": "Cách hiểu dùng trong đề tài: nộp trong 02 tuần học đầu tính 50%, từ tuần thứ ba tính 100% (theo sinh viên thực hiện đề tài, khớp với vế sau của văn bản). Khi gợi ý phải nhắc xác nhận mốc ngày với Ban Đào tạo."
+  "note": "Quy chế đào tạo (Điều 8 khoản 10) nói rõ: đến hết tuần thứ 02 của học kỳ đóng 50%, từ tuần thứ 03 đóng 100%. Khi gợi ý phải nhắc xác nhận mốc ngày với Ban Đào tạo.",
+  "see_also": [
+   "PKA-36"
+  ]
  },
  {
   "doc_id": "PKA-30",
@@ -604,9 +618,214 @@
   "url": "https://qldtbeta.phenikaa-uni.edu.vn/upload/ApisTinTuc/Doc/87239C2CC5794D89ABD94A8265F5E502_20260603132147520_tt3hoan-thi-va-thi-b.pdf",
   "applies_only_if": "có lý do đột xuất, bất khả kháng và minh chứng hợp lệ",
   "legal_basis": null,
-  "not_stated": "hạn nộp đơn",
+  "not_stated": "hạn nộp đơn xin hoãn trước ngày thi",
   "must_mention": "phải có minh chứng; quên lịch thi hoặc việc cá nhân không được hoãn",
   "heading": "THỦ TỤC 3. THỰC HIỆN XIN HOÃN THI VÀ ĐĂNG KÝ THI BỔ SUNG",
+  "lines_containing": null,
+  "see_also": [
+   "PKA-41"
+  ]
+ },
+ {
+  "doc_id": "PKA-32",
+  "support_types": [
+   "contact_advisor",
+   "academic_support"
+  ],
+  "title": "Phân công cố vấn học tập và cán bộ quản lý lớp",
+  "section": "Điều 20 khoản 10, 11",
+  "url": null,
+  "source_file": "Quy chế công tác sinh viên (bản scan có dấu)",
+  "applies_only_if": null,
+  "legal_basis": "Quyết định 4705/QĐ-ĐHP-CTSV&KN ngày 27/11/2026",
+  "not_stated": null,
+  "see_also": [
+   "PKA-07",
+   "PKA-08"
+  ],
+  "heading": "QUY CHẾ CÔNG TÁC SINH VIÊN - ĐIỀU 20",
+  "lines_containing": [
+   "10. Cán bộ quản lý lớp",
+   "11. Cố vấn học tập"
+  ]
+ },
+ {
+  "doc_id": "PKA-33",
+  "support_types": [
+   "finance",
+   "contact_office"
+  ],
+  "title": "Đơn vị hỗ trợ thủ tục vay vốn ưu đãi, miễn giảm học phí",
+  "section": "Điều 16 khoản 2, 3",
+  "url": null,
+  "source_file": "Quy chế công tác sinh viên (bản scan có dấu)",
+  "applies_only_if": "sinh viên cho biết cần vay vốn hoặc thuộc diện miễn, giảm học phí",
+  "legal_basis": "Quyết định 4705/QĐ-ĐHP-CTSV&KN ngày 27/11/2026",
+  "not_stated": "điều kiện vay, mức vay, hồ sơ, thời hạn",
+  "see_also": [
+   "PKA-10",
+   "PKA-11",
+   "PKA-25"
+  ],
+  "heading": "QUY CHẾ CÔNG TÁC SINH VIÊN - ĐIỀU 16",
+  "lines_containing": [
+   "2. Vai trò",
+   "3. Vai trò",
+   "e) Thực hiện"
+  ]
+ },
+ {
+  "doc_id": "PKA-34",
+  "support_types": [
+   "academic_support",
+   "academic_regulation"
+  ],
+  "title": "Quyền được cố vấn về tiến độ học tập, nghỉ học tạm thời, học theo tiến độ chậm",
+  "section": "Điều 4 khoản 3",
+  "url": null,
+  "source_file": "Quy chế công tác sinh viên (bản scan có dấu)",
+  "applies_only_if": null,
+  "legal_basis": "Quyết định 4705/QĐ-ĐHP-CTSV&KN ngày 27/11/2026",
+  "not_stated": "điều kiện, hồ sơ (xem PKA-37)",
+  "see_also": [
+   "PKA-37"
+  ],
+  "heading": "QUY CHẾ CÔNG TÁC SINH VIÊN - ĐIỀU 4 KHOẢN 3",
+  "lines_containing": [
+   "g) Tham vấn",
+   "i) Nghỉ học"
+  ]
+ },
+ {
+  "doc_id": "PKA-35",
+  "support_types": [
+   "academic_support",
+   "academic_regulation"
+  ],
+  "title": "Số tín chỉ tối thiểu và tối đa mỗi học kỳ",
+  "section": "Điều 8 khoản 3, 4, 7",
+  "url": "https://phenikaa-uni.edu.vn/vi/post/dao-tao/phenikaa-dao-tao-dai-hoc/quy-che-dao-tao-trinh-do-dai-hoc-dai-hoc-phenikaa",
+  "applies_only_if": null,
+  "legal_basis": "Quyết định 1528/QĐ-ĐHP-ĐT ngày 20/04/2026",
+  "not_stated": "năm học hiện tại chia mấy học kỳ chính",
+  "see_also": [
+   "PKA-04",
+   "PKA-30"
+  ],
+  "heading": "QUY CHẾ ĐÀO TẠO 1528 - KHỐI LƯỢNG ĐĂNG KÝ",
+  "lines_containing": null
+ },
+ {
+  "doc_id": "PKA-36",
+  "support_types": [
+   "academic_support",
+   "finance"
+  ],
+  "title": "Điều chỉnh đăng ký và rút bớt học phần",
+  "section": "Điều 8 khoản 9, 10",
+  "url": "https://phenikaa-uni.edu.vn/vi/post/dao-tao/phenikaa-dao-tao-dai-hoc/quy-che-dao-tao-trinh-do-dai-hoc-dai-hoc-phenikaa",
+  "applies_only_if": null,
+  "legal_basis": "Quyết định 1528/QĐ-ĐHP-ĐT ngày 20/04/2026",
+  "not_stated": "ngày hết hạn điều chỉnh của từng học kỳ",
+  "must_mention": "trong thời gian điều chỉnh thì không mất học phí; sau đó 50% đến hết tuần thứ 02, 100% từ tuần thứ 03; xác nhận mốc ngày với Ban Đào tạo",
+  "see_also": [
+   "PKA-29"
+  ],
+  "heading": "QUY CHẾ ĐÀO TẠO 1528 - ĐIỀU CHỈNH, RÚT BỚT HỌC PHẦN",
+  "lines_containing": null
+ },
+ {
+  "doc_id": "PKA-37",
+  "support_types": [
+   "academic_support",
+   "academic_regulation"
+  ],
+  "title": "Nghỉ học tạm thời: điều kiện, thời gian, thủ tục, quay lại học",
+  "section": "Điều 23 khoản 1 đến 4",
+  "url": "https://phenikaa-uni.edu.vn/vi/post/dao-tao/phenikaa-dao-tao-dai-hoc/quy-che-dao-tao-trinh-do-dai-hoc-dai-hoc-phenikaa",
+  "applies_only_if": "sinh viên cho biết muốn tạm nghỉ",
+  "legal_basis": "Quyết định 1528/QĐ-ĐHP-ĐT ngày 20/04/2026",
+  "not_stated": null,
+  "must_mention": "phải hoàn thành nghĩa vụ với trường trước khi nộp đơn; nghỉ vì lý do cá nhân cần học tối thiểu 01 học kỳ và tối đa 01 năm học",
+  "note": "Liên hệ cán bộ quản lý lớp trước để được hướng dẫn (PKA-24).",
+  "see_also": [
+   "PKA-24",
+   "PKA-08"
+  ],
+  "heading": "QUY CHẾ ĐÀO TẠO 1528 - NGHỈ HỌC TẠM THỜI",
+  "lines_containing": null
+ },
+ {
+  "doc_id": "PKA-38",
+  "support_types": [
+   "academic_support",
+   "academic_regulation"
+  ],
+  "title": "Học phần E-learning, tiểu luận, bài tập lớn: điều kiện được đánh giá",
+  "section": "Điều 9 khoản 6 điểm d",
+  "url": "https://phenikaa-uni.edu.vn/vi/post/dao-tao/phenikaa-dao-tao-dai-hoc/quy-che-dao-tao-trinh-do-dai-hoc-dai-hoc-phenikaa",
+  "applies_only_if": "học phần là E-learning hoặc có tiểu luận, bài tập lớn, đồ án",
+  "legal_basis": "Quyết định 1528/QĐ-ĐHP-ĐT ngày 20/04/2026",
+  "not_stated": "học phần cụ thể có thuộc loại này không (xem Đề cương chi tiết)",
+  "note": "Câu về E-learning trong bản gốc bị thiếu chữ 'không'; hiểu là sinh viên KHÔNG hoàn thành 100% hoạt động bắt buộc thì không được dự đánh giá kết thúc học phần.",
+  "see_also": [
+   "PKA-21"
+  ],
+  "heading": "QUY CHẾ ĐÀO TẠO 1528 - HỌC PHẦN E-LEARNING VÀ BÀI TẬP LỚN",
+  "lines_containing": null
+ },
+ {
+  "doc_id": "PKA-39",
+  "support_types": [
+   "academic_support"
+  ],
+  "title": "Giảng viên học phần hướng dẫn tự học và giải đáp thắc mắc",
+  "section": "Điều 9 khoản 5 điểm d",
+  "url": "https://phenikaa-uni.edu.vn/vi/post/dao-tao/phenikaa-dao-tao-dai-hoc/quy-che-dao-tao-trinh-do-dai-hoc-dai-hoc-phenikaa",
+  "applies_only_if": null,
+  "legal_basis": "Quyết định 1528/QĐ-ĐHP-ĐT ngày 20/04/2026",
+  "not_stated": null,
+  "heading": "QUY CHẾ ĐÀO TẠO 1528 - GIẢNG VIÊN HỖ TRỢ SINH VIÊN",
+  "lines_containing": null
+ },
+ {
+  "doc_id": "PKA-40",
+  "support_types": [
+   "finance",
+   "academic_regulation"
+  ],
+  "title": "Quy định học phí: hậu quả khi chưa nộp và vai trò của gia hạn",
+  "section": "Điều 30",
+  "url": "https://phenikaa-uni.edu.vn/vi/post/dao-tao/phenikaa-dao-tao-dai-hoc/quy-che-dao-tao-trinh-do-dai-hoc-dai-hoc-phenikaa",
+  "applies_only_if": null,
+  "legal_basis": "Quyết định 1528/QĐ-ĐHP-ĐT ngày 20/04/2026",
+  "not_stated": "điều kiện, hồ sơ, thời hạn xin gia hạn học phí",
+  "must_mention": "hậu quả chỉ áp dụng khi không nộp đúng hạn và không được xét gia hạn; nên hỏi về gia hạn sớm",
+  "see_also": [
+   "PKA-09",
+   "PKA-24",
+   "PKA-26"
+  ],
+  "heading": "QUY CHẾ ĐÀO TẠO 1528 - HỌC PHÍ",
+  "lines_containing": null
+ },
+ {
+  "doc_id": "PKA-41",
+  "support_types": [
+   "academic_regulation"
+  ],
+  "title": "Vắng thi có lý do: hạn nộp đơn để thi bổ sung",
+  "section": "Điều 10 khoản 4",
+  "url": "https://phenikaa-uni.edu.vn/vi/post/dao-tao/phenikaa-dao-tao-dai-hoc/quy-che-dao-tao-trinh-do-dai-hoc-dai-hoc-phenikaa",
+  "applies_only_if": "sinh viên vắng thi vì lý do chính đáng và có minh chứng",
+  "legal_basis": "Quyết định 1528/QĐ-ĐHP-ĐT ngày 20/04/2026",
+  "not_stated": null,
+  "must_mention": "nộp đơn trong 10 ngày làm việc kể từ ngày thi",
+  "see_also": [
+   "PKA-06",
+   "PKA-31"
+  ],
+  "heading": "QUY CHẾ ĐÀO TẠO 1528 - VẮNG THI CÓ LÝ DO",
   "lines_containing": null
  }
 ]

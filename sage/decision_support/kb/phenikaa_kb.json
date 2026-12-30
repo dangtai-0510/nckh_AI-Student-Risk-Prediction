@@ -1,7 +1,7 @@
 {
- "source": "Sổ tay sinh viên Đại học Phenikaa (https://sotaysv.phenikaa-uni.edu.vn/home, lấy 2026-12-26) và Thủ tục 1, 3 của Ban Đào tạo (lấy 2026-12-30)",
+ "source": "Sổ tay sinh viên Đại học Phenikaa (https://sotaysv.phenikaa-uni.edu.vn/home, lấy 2026-12-26), Quy chế đào tạo trình độ đại học số 1528/QĐ-ĐHP-ĐT ngày 20/04/2026, Thủ tục 1, 3 của Ban Đào tạo và Quy chế công tác sinh viên số 4705/QĐ-ĐHP-CTSV&KN ngày 27/11/2026 (lấy 2026-12-30)",
  "retrieved": "2026-12-30",
- "source_sha256": "7cca79819849409ff67c7715993276517f098319ff3eff9888f7c9981d28910d",
+ "source_sha256": "524a4b07425c918183bfe18b3fdb8177d35fe54be6d2918c4aa699f2b2fb228d",
  "documents": [
   {
    "doc_id": "PKA-01",
@@ -9,12 +9,12 @@
     "academic_regulation"
    ],
    "title": "Điều kiện cảnh báo học tập",
-   "section": "I.6.1",
-   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/6.-canh-bao-hoc-vu/6.1.-cuoi-moi-hoc-ky-sinh-vien-duoc-canh-bao-hoc-tap-neu-roi-vao-mot-trong-cac-truong-hop-sau",
+   "section": "Điều 17 khoản 1",
+   "url": "https://phenikaa-uni.edu.vn/vi/post/dao-tao/phenikaa-dao-tao-dai-hoc/quy-che-dao-tao-trinh-do-dai-hoc-dai-hoc-phenikaa",
    "applies_only_if": null,
-   "legal_basis": null,
-   "not_stated": "số quyết định, ngày hiệu lực",
-   "text": "- Điểm trung bình học kỳ đạt dưới 0,80 đối với học kỳ đầu của khóa học, dưới 1,00 đối với các học kỳ tiếp theo;\n- Điểm trung bình tích lũy đạt dưới 1,20 đối với sinh viên trình độ năm thứ nhất, dưới 1,40 đối với sinh viên trình độ năm thứ 2, dưới 1,60 đối với sinh viên trình độ năm thứ ba hoặc dưới 1,80 đối với sinh viên trình độ các năm tiếp theo;\n- Sinh viên có số tín chỉ nợ đọng từ đầu khóa lớn hơn 24 tín chỉ.",
+   "legal_basis": "Quyết định 1528/QĐ-ĐHP-ĐT ngày 20/04/2026",
+   "not_stated": null,
+   "text": "1. Sinh viên được cảnh báo học tập của học kỳ nếu vi phạm một trong các trường hợp sau:\na) Điểm trung bình học kỳ đạt dưới 0,80 đối với học kỳ đầu của khóa học, dưới 1,00 đối với các học kỳ tiếp theo;\nb) Điểm trung bình tích lũy đạt dưới 1,20 đối với sinh viên trình độ năm thứ nhất; dưới 1,40 đối với sinh viên trình độ năm thứ hai; dưới 1,60 đối với sinh viên trình độ năm thứ ba và dưới 1,80 đối với sinh viên các năm tiếp theo;\nc) Sinh viên có số tín chỉ nợ đọng từ đầu khóa lớn hơn 24 tín chỉ;",
    "verified_against_original": true
   },
   {
@@ -23,12 +23,13 @@
     "academic_regulation"
    ],
    "title": "Các trường hợp buộc thôi học",
-   "section": "I.6.2",
-   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/6.-canh-bao-hoc-vu/6.2.-sinh-vien-bi-buoc-thoi-hoc-neu-roi-vao-mot-trong-cac-truong-hop-sau",
+   "section": "Điều 17 khoản 2",
+   "url": "https://phenikaa-uni.edu.vn/vi/post/dao-tao/phenikaa-dao-tao-dai-hoc/quy-che-dao-tao-trinh-do-dai-hoc-dai-hoc-phenikaa",
    "applies_only_if": null,
-   "legal_basis": "Khoản 5 Điều 2 Quy chế đào tạo (thời gian học tối đa)",
-   "not_stated": "thời gian học tối đa cụ thể, ngày hiệu lực",
-   "text": "- Số lần cảnh báo học tập vượt quá 2 lần liên tiếp;\n- Vượt quá thời gian tối đa được phép học tại Trường quy định tại Khoản 5 Điều 2 của Quy chế đào tạo;\n- Không đăng ký học tập trong 02 học kỳ chính liên tiếp.\nTrường thông báo danh sách sinh viên bị buộc thôi học trên cổng thông tin điện tử của Trường, Khoa/Viện quản lý sinh viên thông báo cho sinh viên hoặc thông báo cho người thân của sinh viên (nếu có địa chỉ).",
+   "legal_basis": "Quyết định 1528/QĐ-ĐHP-ĐT ngày 20/04/2026",
+   "not_stated": null,
+   "note": "Sổ tay sinh viên ghi 'vượt quá 2 lần liên tiếp', khác quy chế. Dùng theo quy chế: lần thứ 2 liên tiếp. Chỉ để cố vấn nắm mức cấp thiết, không dùng để dọa sinh viên.",
+   "text": "2. Sinh viên bị buộc thôi học trong các trường hợp sau:\na) Lần thứ 2 liên tiếp có kết quả học tập rơi vào các trường hợp thuộc điểm a hoặc điểm b hoặc điểm c khoản 1 Điều này;\nb) Vượt quá thời gian tối đa được phép học quy định tại khoản 5 Điều 2 của Quy chế này;\nc) Không đăng ký khối lượng học tập trong 02 học kỳ chính liên tiếp.\nĐiều 2 khoản 5: b) Thời gian tối đa để sinh viên hoàn thành khóa học không vượt quá 02 lần thời gian theo kế hoạch học tập chuẩn toàn khoá đối với mỗi hình thức đào tạo;",
    "verified_against_original": true
   },
   {
@@ -37,12 +38,12 @@
     "academic_support"
    ],
    "title": "Học lại và học cải thiện",
-   "section": "I.5",
-   "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/5.-hoc-lai-hoc-cai-thien",
+   "section": "Điều 4 khoản 1, Điều 10 khoản 7",
+   "url": "https://phenikaa-uni.edu.vn/vi/post/dao-tao/phenikaa-dao-tao-dai-hoc/quy-che-dao-tao-trinh-do-dai-hoc-dai-hoc-phenikaa",
    "applies_only_if": null,
-   "legal_basis": "Điều 4 Quy chế đào tạo trình độ đại học",
-   "not_stated": "số lần học lại tối đa, thời hạn đăng ký",
-   "text": "a. Học lại\n- Sinh viên có học phần không đạt sẽ phải đăng ký học lại theo quy định tại Điều 4 của Quy chế đào tạo trình độ đại học;\n- Sinh viên thực hiện đăng ký học lại trong các học kỳ tiếp theo như đăng ký học lần đầu;\n- Tùy theo điều kiện thực tế, Trường tổ chức cho sinh viên có nhu cầu học lại theo một trong hai hình thức: (1) Học lại theo lớp ghép; (2) Học lại theo lớp riêng.\nb. Học cải thiện điểm (học nâng điểm)\n- Sinh viên đã có điểm học phần đạt được đăng ký học lại để cải thiện điểm;\n- Điểm của học phần là điểm cao nhất trong các lần học;\n- Sinh viên đã hoàn thành chương trình đào tạo nếu có nguyện vọng học cải thiện điểm phải làm đơn xin hoãn xét tốt nghiệp.",
+   "legal_basis": "Quyết định 1528/QĐ-ĐHP-ĐT ngày 20/04/2026",
+   "not_stated": "thời hạn đăng ký, mức học phí học lại",
+   "text": "Điều 4 khoản 1: b. Sinh viên không đạt một học phần bắt buộc sẽ phải học lại học phần đó hoặc học một học phần tương đương theo quy định trong chương trình đào tạo, hoặc học một học phần thay thế nếu học phần đó không còn được giảng dạy;\nc. Sinh viên không đạt một học phần tự chọn sẽ phải học lại học phần đó hoặc có thể chọn học một học phần tự chọn khác trong cùng nhóm tự chọn hoặc đăng ký học phần tương đương, học phần thay thế theo quy định trong chương trình đào tạo.\nĐiều 10 khoản 7: a) Sinh viên có học phần không đạt phải đăng ký học lại theo quy định tại khoản 1 Điều 4 của Quy chế này, trừ trường hợp quy định tại điểm c khoản 7 Điều này; điểm học lần cuối là điểm chính thức của học phần;\nb) Sinh viên được quyền đăng ký học lại, học đổi (đối với các học phần tự chọn) các học phần đạt để cải thiện điểm. Điểm cao nhất trong các lần học sẽ được dùng để tính điểm trung bình học kỳ, trung bình tích lũy. Đại học không giới hạn số lần đăng ký học lại hoặc học đổi trong thời gian sinh viên được phép hoàn thành chương trình theo quy định. Sinh viên có thể đăng ký học lại, học đổi trong học kỳ chính hoặc học kỳ phụ theo kế hoạch tổ chức đào tạo của Đại học. Thủ tục đăng ký học lại, học đổi giống như đối với đăng ký một học phần mới;",
    "verified_against_original": true
   },
   {
@@ -55,10 +56,12 @@
    "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/2.-dang-ky-hoc-phan/2.3.-cong-thong-tin",
    "applies_only_if": null,
    "legal_basis": null,
-   "not_stated": "số tín chỉ tối thiểu/tối đa mỗi học kỳ, hạn rút học phần",
+   "not_stated": "hạn rút học phần của từng kỳ",
    "see_also": [
     "PKA-29",
-    "PKA-30"
+    "PKA-30",
+    "PKA-35",
+    "PKA-36"
    ],
    "text": "Trước khi bắt đầu học kỳ mới (khoảng 4 tuần) Nhà trường sẽ thông báo Kế hoạch đăng ký học tập đến sinh viên;\nCăn cứ vào thời gian tổ chức đăng ký học của Nhà trường sinh viên đăng nhập vào hệ thống; chọn ĐĂNG KÝ TRỰC TUYẾN/ĐĂNG KÝ HỌC; chọn Kế hoạch tổ chức đăng ký học nhà trường đã ban hành (hình 3)\nTại màn hình giao diện (hình 3); chọn Kế hoạch đăng ký ở vùng ❺ nhấn dòng Tổng số tín chỉ đã đăng ký xuất hiện hình 5; để hủy lớp học phần nào nhấn nút lệnh HỦY tương ứng lớp học phần đó:",
    "verified_against_original": true
@@ -74,7 +77,8 @@
    "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/4.-kiem-tra-danh-gia/4.1.-dieu-kien-du-thi-hoc-phan",
    "applies_only_if": null,
    "legal_basis": null,
-   "not_stated": "ngày hiệu lực",
+   "not_stated": null,
+   "note": "Khớp với Điều 9 khoản 6 và Điều 12 khoản 1 của Quy chế đào tạo 1528/QĐ-ĐHP-ĐT.",
    "text": "1. Đáp ứng các điều kiện dự thi theo Đề cương chi tiết học phần.\n2. Đảm bảo tỷ lệ tham dự lớp học theo quy định:\n- Học phần chỉ có lý thuyết: tham dự tối thiểu 80% số giờ học lý thuyết.\n- Học phần có lý thuyết và thực hành/thí nghiệm: tham dự tối thiểu 80% số giờ học lý thuyết và 100% số giờ thực hành/thí nghiệm đối với lĩnh vực Sức khỏe hoặc 90% số giờ thực hành/thí nghiệm đối với các lĩnh vực khác.\n- Học phần chỉ có thực hành/thí nghiệm: tham dự 100% số giờ thực hành/thí nghiệm đối với lĩnh vực Sức khỏe hoặc 90% số giờ thực hành/thí nghiệm đối với các lĩnh vực khác.\n3. Không có điểm đánh giá thành phần bị điểm liệt.\nĐiểm liệt: Là điểm dưới 2,0 (thang điểm 10) đối với các học phần và dưới 5,0 đối với học phần đồ án/khóa luận tốt nghiệp.\n4. Hoàn thành nghĩa vụ học phí theo quy định của Trường;\n5. Phòng Khảo thí (Ban Đào tạo) là đầu mối phối hợp với Ban Tài chính Kế toán và các khoa chuyên môn xét điều kiện dự thi kết thúc học phần của sinh viên thông qua dữ liệu trên phần mềm quản lý đào tạo.",
    "verified_against_original": true
   },
@@ -88,10 +92,12 @@
    "url": "https://sotaysv.phenikaa-uni.edu.vn/home/i.-hanh-trinh-hoc-tap-va-trai-nghiem-cua-sinh-vien/4.-kiem-tra-danh-gia/4.4.-dieu-kien-hoan-thi-va-thi-bo-sung",
    "applies_only_if": "có lý do bất khả kháng và minh chứng",
    "legal_basis": null,
-   "not_stated": "hạn nộp đơn",
+   "not_stated": "hạn nộp đơn xin hoãn trước ngày thi",
    "see_also": [
-    "PKA-31"
+    "PKA-31",
+    "PKA-41"
    ],
+   "note": "Quy chế đào tạo (Điều 12 khoản 4) chỉ nêu tai nạn, ốm đau có xác nhận của cơ sở y tế; các lý do khác phải được Giám đốc đại học phê duyệt. Gặp lý do khác thì hỏi Phòng Khảo thí trước.",
    "text": "- Sinh viên chỉ được hoãn thi trong các trường hợp bất khả kháng như:\n(I) Lý do sức khỏe phải nằm viện, chữa trị hoặc do bác sĩ chỉ định (có giấy tờ hợp pháp của Trung tâm y tế cấp xã/phường trở lên hoặc trạm y tế Đại học Phenikaa);\n(II) Tai nạn giao thông hoặc những tình huống bất thường khác;\n(III) Việc hiếu -hỉ của gia đình mà sinh viên không thể vắng mặt (liên quan trực tiếp tới người thân ruột thịt trong gia đình);\n(IV) Triệu tập của cơ quan chức năng có thẩm quyền;\n(VI) Sinh viên tham gia các kỳ thi khác của Đại học tổ chức hoặc được Đại học cử đi tham dự (có QĐ cử đi).\nNhững lý do liên quan đến kế hoạch riêng như du lịch cùng gia đình, đã đặt vé di chuyển trong và ngoài nước…đều không được chấp nhận là lý do chính đáng để hoãn tham gia kỳ thi hoặc các hoạt động đánh giá khác.\n- Sinh viên chỉ được phép hoãn thi khi cung cấp đầy đủ minh chứng và Đơn xin hoãn thi theo quy định.\n- Những sinh viên được phép hoãn thi từ kỳ trước và chưa thi bổ sung được thi bổ sung các học phần có ở đợt thi gần nhất.",
    "verified_against_original": true
   },
@@ -145,7 +151,8 @@
    "not_stated": "hạn nộp cụ thể, ngày hiệu lực",
    "see_also": [
     "PKA-24",
-    "PKA-14"
+    "PKA-14",
+    "PKA-40"
    ],
    "text": "Sinh viên đăng ký học phần -> Nộp học phí -> Kiểm tra thông tin -> Phản hồi (nếu có).\n- Thời gian đóng học phí: Học phí được thu sau khi sinh viên hoàn tất việc đăng ký tín chỉ học tập mỗi học kỳ. Nhà trường sẽ có thông báo thời gian cụ thể hoàn thành nghĩa vụ học phí đối với sinh viên\n- Mức thu và cách thức nộp học phí: Sinh viên đăng nhập vào cổng thông tin quản lý đào tạo bằng tài khoản cá nhân đã được cấp để tra cứu và thanh toán học phí online tại địa chỉ: https://qldtbeta.phenikaa-uni.edu.vn/congsinhvien/login.aspx\nLưu ý:\n- Sau thời hạn thu tiền học phí, cổng thanh toán học phí sẽ đóng, sinh viên không thực hiện được việc thanh toán học phí.\n- Sinh viên không nộp/ nộp không đủ học phí sẽ bị xóa tên khỏi danh sách học phần đã đăng ký; danh sách thi kết thúc học phần; hủy điểm học phần (nếu có); không được giao đề tài tốt nghiệp và không được hưởng các chế độ khen thưởng, học bổng của Nhà trường.\n- Sinh viên còn nợ học phí của các học kỳ trước sẽ không được đăng ký học phần của học kỳ tiếp theo.",
    "verified_against_original": true
@@ -366,7 +373,11 @@
    "url": "https://sotaysv.phenikaa-uni.edu.vn/home/vi.-cam-nang-ky-nang/7.-faq",
    "applies_only_if": null,
    "legal_basis": null,
-   "not_stated": "hồ sơ, thời hạn, điều kiện cụ thể",
+   "not_stated": "điều kiện, hồ sơ, thời hạn gia hạn học phí",
+   "see_also": [
+    "PKA-37",
+    "PKA-40"
+   ],
    "text": "| 20. Các vấn đề liên quan đến thủ tục bảo lưu, quay trở lại, thôi học, gia hạn nộp học phí ? - Trước tiên bạn hãy liên hệ với Thầy/ Cô quản lý lớp để được tư vấn và hỗ trợ các thủ tục cần thiết. - Sau đó mang đơn lên văn phòng trường/khoa mình theo học để xin xác nhận. |",
    "verified_against_original": true
   },
@@ -444,7 +455,10 @@
    "legal_basis": null,
    "not_stated": "ngày cụ thể kết thúc tuần học thứ hai (theo lịch của từng đợt học)",
    "must_mention": "phí hủy: 50% học phí học phần nếu nộp trong 2 tuần học đầu, 100% từ tuần thứ ba; xác nhận mốc ngày với Ban Đào tạo",
-   "note": "Cách hiểu dùng trong đề tài: nộp trong 02 tuần học đầu tính 50%, từ tuần thứ ba tính 100% (theo sinh viên thực hiện đề tài, khớp với vế sau của văn bản). Khi gợi ý phải nhắc xác nhận mốc ngày với Ban Đào tạo.",
+   "note": "Quy chế đào tạo (Điều 8 khoản 10) nói rõ: đến hết tuần thứ 02 của học kỳ đóng 50%, từ tuần thứ 03 đóng 100%. Khi gợi ý phải nhắc xác nhận mốc ngày với Ban Đào tạo.",
+   "see_also": [
+    "PKA-36"
+   ],
    "text": "2. Hủy đăng ký: Đợt đăng ký học đã kết thúc và sinh viên không có nhu cầu học học phần đã đăng ký.\nThời gian Nhà trường nhận đơn hỗ trợ: Sau khi kết thúc đăng ký học; có mất phí theo thời gian nộp đơn:\n+ 50% học phí của học phần hủy nếu đơn nộp trước 02 tuần học đầu tiên của đợt học;\n+ 100% học phí của học phần hủy nếu đơn nộp từ tuần học thứ ba của đợt học.\nBước 1: Làm “Đơn xin hỗ trợ đăng ký/hủy học phần” theo mẫu, điền đầy đủ thông tin và ký xác nhận tại mục “Người viết đơn”\nBước 2: Xin xác nhận của của thầy/cô CVHT và Lãnh đạo Khoa quản lý sinh viên vào đơn\nBước 3: Nộp đơn có đầy đủ thông tin và chữ ký xác nhận về Phòng Đào tạo Đại học – Ban Đào tạo tại tầng 4 – Nhà A9",
    "verified_against_original": true
   },
@@ -473,9 +487,204 @@
    "url": "https://qldtbeta.phenikaa-uni.edu.vn/upload/ApisTinTuc/Doc/87239C2CC5794D89ABD94A8265F5E502_20260603132147520_tt3hoan-thi-va-thi-b.pdf",
    "applies_only_if": "có lý do đột xuất, bất khả kháng và minh chứng hợp lệ",
    "legal_basis": null,
-   "not_stated": "hạn nộp đơn",
+   "not_stated": "hạn nộp đơn xin hoãn trước ngày thi",
    "must_mention": "phải có minh chứng; quên lịch thi hoặc việc cá nhân không được hoãn",
+   "see_also": [
+    "PKA-41"
+   ],
    "text": "I. XIN HOÃN THI\nĐối tượng áp dụng: Sinh viên gặp vấn đề đột xuất, bất khả kháng, không thể tham gia theo lịch thi đã ban hành, sinh viên phải nộp minh chứng hợp lệ khi xin hoãn thi (áp dụng theo Quy chế đào tạo Đại học).\nLưu ý: Không xử lý hoãn thi cho các trường hợp SV quên lịch thi, hoặc có việc cá nhân thông thường.\nBước 1: Làm “Đơn xin hoãn thi” theo mẫu, điền đầy đủ thông tin và ký xác nhận tại mục “Người viết đơn”\nBước 2: Xin xác nhận của của thầy/cô CVHT và Lãnh đạo Khoa quản lý sinh viên vào đơn\nBước 3: Nộp đơn có đầy đủ thông tin và chữ ký xác nhận về Phòng Khảo thí – Ban Đào tạo tại tầng 5 – Nhà A9\nII. ĐĂNG KÝ THI BỔ SUNG\nĐối tượng áp dụng: Chỉ áp dụng đối với sinh viên đã thực hiện thủ tục hoãn thi trước đó.\nSinh viên chủ động theo dõi lịch thi trong các đợt thi và làm đơn xin thi bổ sung theo hướng dẫn sau:\nBước 1: Làm “Đơn xin thi bổ sung” theo mẫu, điền đầy đủ thông tin và ký xác nhận tại mục “Người viết đơn”\nBước 2: Xin xác nhận của thầy/cô CVHT và Lãnh đạo Khoa quản lý sinh viên vào đơn\nBước 3: Nộp đơn có đầy đủ thông tin và chữ ký xác nhận về Phòng Khảo thí – Ban Đào tạo tại tầng 5 – Nhà A9",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-32",
+   "support_types": [
+    "contact_advisor",
+    "academic_support"
+   ],
+   "title": "Phân công cố vấn học tập và cán bộ quản lý lớp",
+   "section": "Điều 20 khoản 10, 11",
+   "url": null,
+   "source_file": "Quy chế công tác sinh viên (bản scan có dấu)",
+   "applies_only_if": null,
+   "legal_basis": "Quyết định 4705/QĐ-ĐHP-CTSV&KN ngày 27/11/2026",
+   "not_stated": null,
+   "see_also": [
+    "PKA-07",
+    "PKA-08"
+   ],
+   "text": "10. Cán bộ quản lý lớp chuyên nghiệp (CBQLLCN) thực hiện việc quản lý thông tin sinh viên; tổ chức sinh hoạt lớp định kỳ; quản lý hoạt động ngoại khóa của sinh viên; tư vấn, hỗ trợ sinh viên; tham gia xét khen thưởng, kỷ luật sinh viên; đánh giá kết quả rèn luyện cho sinh viên; quản lý sinh viên nội trú, ngoại trú; tư vấn hỗ trợ phụ huynh sinh viên; quản lý sinh viên chậm tiến độ ra trường và các nhiệm vụ phát sinh khác. Đồng thời, tạo cầu nối giữa sinh viên, gia đình sinh viên và cựu sinh viên với Nhà trường.\n11. Cố vấn học tập (CVHT) thực hiện việc hướng dẫn, tư vấn cho sinh viên trong lĩnh vực học tập, NCKH và định hướng nghề nghiệp.",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-33",
+   "support_types": [
+    "finance",
+    "contact_office"
+   ],
+   "title": "Đơn vị hỗ trợ thủ tục vay vốn ưu đãi, miễn giảm học phí",
+   "section": "Điều 16 khoản 2, 3",
+   "url": null,
+   "source_file": "Quy chế công tác sinh viên (bản scan có dấu)",
+   "applies_only_if": "sinh viên cho biết cần vay vốn hoặc thuộc diện miễn, giảm học phí",
+   "legal_basis": "Quyết định 4705/QĐ-ĐHP-CTSV&KN ngày 27/11/2026",
+   "not_stated": "điều kiện vay, mức vay, hồ sơ, thời hạn",
+   "see_also": [
+    "PKA-10",
+    "PKA-11",
+    "PKA-25"
+   ],
+   "text": "2. Vai trò của Ban Công tác sinh viên và Khởi nghiệp\ne) Thực hiện chế độ, chính sách với sinh viên: Chủ trì, đầu mối triển khai công tác bảo hiểm thân thể cho sinh viên; hỗ trợ giải quyết các trường hợp sinh viên bị ốm đau, tai nạn rủi ro. Tư vấn, phối hợp với các đơn vị liên quan, hỗ trợ thủ tục thực hiện các chế độ chính sách của Nhà nước về miễn giảm học phí, bảo hiểm, và các chế độ chính sách khác có liên quan đến sinh viên.\n3. Vai trò của các Trường/Khoa thuộc Đại học\ne) Thực hiện chế độ, chính sách với sinh viên: Phối hợp với Ban CTSV& KN trong việc triển khai công tác bảo hiểm thân thể, hỗ trợ sinh viên gặp rủi ro, tai nạn; cung cấp thông tin và hỗ trợ thực hiện thủ tục vay vốn ưu đãi, miễn giảm học phí, bảo hiểm và các chế độ chính sách khác theo quy định của Nhà nước.",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-34",
+   "support_types": [
+    "academic_support",
+    "academic_regulation"
+   ],
+   "title": "Quyền được cố vấn về tiến độ học tập, nghỉ học tạm thời, học theo tiến độ chậm",
+   "section": "Điều 4 khoản 3",
+   "url": null,
+   "source_file": "Quy chế công tác sinh viên (bản scan có dấu)",
+   "applies_only_if": null,
+   "legal_basis": "Quyết định 4705/QĐ-ĐHP-CTSV&KN ngày 27/11/2026",
+   "not_stated": "điều kiện, hồ sơ (xem PKA-37)",
+   "see_also": [
+    "PKA-37"
+   ],
+   "text": "g) Tham vấn, cố vấn về tiến độ học tập; về lựa chọn môn học, định hướng nghề nghiệp, việc làm;\ni) Nghỉ học tạm thời, học theo tiến độ chậm, tiến độ nhanh, học cùng lúc hai chương trình, chuyển trường theo quy định của quy chế về đào tạo của Bộ GD&ĐT; được nghỉ hè, nghỉ tết, nghỉ lễ theo quy định.",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-35",
+   "support_types": [
+    "academic_support",
+    "academic_regulation"
+   ],
+   "title": "Số tín chỉ tối thiểu và tối đa mỗi học kỳ",
+   "section": "Điều 8 khoản 3, 4, 7",
+   "url": "https://phenikaa-uni.edu.vn/vi/post/dao-tao/phenikaa-dao-tao-dai-hoc/quy-che-dao-tao-trinh-do-dai-hoc-dai-hoc-phenikaa",
+   "applies_only_if": null,
+   "legal_basis": "Quyết định 1528/QĐ-ĐHP-ĐT ngày 20/04/2026",
+   "not_stated": "năm học hiện tại chia mấy học kỳ chính",
+   "see_also": [
+    "PKA-04",
+    "PKA-30"
+   ],
+   "text": "3. Học kỳ đầu tiên của năm thứ nhất, sinh viên được Đại học sắp xếp học theo tiến độ đào tạo chuẩn. Từ học kỳ thứ hai trở đi sinh viên được tư vấn để tự chọn và tự đăng ký khối lượng học tập.\n4. Khối lượng học tập mà mỗi sinh viên phải đăng ký trong mỗi học kỳ chính không tính các học phần ngoài khung chương trình đào tạo, các học phần Giáo dục thể chất, Giáo dục quốc phòng-an ninh, được quy định như sau:\na) Trường hợp, một năm có 02 học kỳ chính\n- Khối lượng học tập tối thiểu 12 tín chỉ cho mỗi học kỳ; không quy định khối lượng học tập tối thiểu nếu sinh viên còn nợ khối lượng học tập dưới mức tối thiểu hoặc trong học kỳ không có lớp học phần để sinh viên đăng ký đủ khối lượng học tập tối thiểu quy định ở trên;\n- Khối lượng học tập tối đa 24 tín chỉ cho mỗi học kỳ;\n- Các trường hợp đặc biệt do Giám đốc quyết định.\nb) Trường hợp, một năm có 03 học kỳ chính\n- Khối lượng học tập tối thiểu 08 tín chỉ cho mỗi học kỳ; không quy định khối lượng học tập tối thiểu nếu sinh viên còn nợ khối lượng học tập dưới mức tối thiểu hoặc trong học kỳ không có lớp học phần để sinh viên đăng ký đủ khối lượng học tập tối thiểu quy định ở trên;\n- Khối lượng học tập tối đa 16 tín chỉ cho mỗi học kỳ;\n- Các trường hợp đặc biệt do Giám đốc quyết định.\n7. Những sinh viên đăng ký không đủ khối lượng học tập tối thiểu ở học kỳ chính nào sẽ được Trưởng đơn vị đào tạo xem xét và đề xuất Giám đốc quyết định cho học tiếp hoặc tạm dừng học ở học kỳ đó.",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-36",
+   "support_types": [
+    "academic_support",
+    "finance"
+   ],
+   "title": "Điều chỉnh đăng ký và rút bớt học phần",
+   "section": "Điều 8 khoản 9, 10",
+   "url": "https://phenikaa-uni.edu.vn/vi/post/dao-tao/phenikaa-dao-tao-dai-hoc/quy-che-dao-tao-trinh-do-dai-hoc-dai-hoc-phenikaa",
+   "applies_only_if": null,
+   "legal_basis": "Quyết định 1528/QĐ-ĐHP-ĐT ngày 20/04/2026",
+   "not_stated": "ngày hết hạn điều chỉnh của từng học kỳ",
+   "must_mention": "trong thời gian điều chỉnh thì không mất học phí; sau đó 50% đến hết tuần thứ 02, 100% từ tuần thứ 03; xác nhận mốc ngày với Ban Đào tạo",
+   "see_also": [
+    "PKA-29"
+   ],
+   "text": "9. Điều chỉnh đăng ký học tập\nTrong thời gian quy định (theo kế hoạch đăng ký học tập từng học kỳ của Đại học) sinh viên không vi phạm khoản 5 Điều này được phép rút khỏi lớp học phần đã đăng ký trên Hệ thống quản lý đào tạo của Đại học và không phải đóng học phí; hoặc có thể đăng ký học bổ sung.\n10. Rút bớt khỏi lớp học phần đã đăng ký\na) Sau thời hạn điều chỉnh đăng ký học, sinh viên không vi phạm quy định tại khoản 5 Điều này có nguyện vọng rút bớt học phần đã đăng ký thực hiện theo quy định sau, nếu được chấp thuận:\n- Từ khi hết hạn điều chỉnh đến hết tuần thứ 02 của học kỳ: sinh viên nộp đơn về Ban Đào tạo và đóng 50% học phí học phần đó;\n- Từ tuần thứ 03 của học kỳ trở đi: sinh viên nộp đơn về Ban Đào tạo và đóng 100% học phí học phần đó.\nb) Sinh viên có đơn thôi học, nghỉ học tạm thời hoặc chuyển cơ sở đào tạo được xử lý các học phần đang học chưa tích lũy tại thời điểm nộp đơn theo quy định tại điểm a khoản này.",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-37",
+   "support_types": [
+    "academic_support",
+    "academic_regulation"
+   ],
+   "title": "Nghỉ học tạm thời: điều kiện, thời gian, thủ tục, quay lại học",
+   "section": "Điều 23 khoản 1 đến 4",
+   "url": "https://phenikaa-uni.edu.vn/vi/post/dao-tao/phenikaa-dao-tao-dai-hoc/quy-che-dao-tao-trinh-do-dai-hoc-dai-hoc-phenikaa",
+   "applies_only_if": "sinh viên cho biết muốn tạm nghỉ",
+   "legal_basis": "Quyết định 1528/QĐ-ĐHP-ĐT ngày 20/04/2026",
+   "not_stated": null,
+   "must_mention": "phải hoàn thành nghĩa vụ với trường trước khi nộp đơn; nghỉ vì lý do cá nhân cần học tối thiểu 01 học kỳ và tối đa 01 năm học",
+   "note": "Liên hệ cán bộ quản lý lớp trước để được hướng dẫn (PKA-24).",
+   "see_also": [
+    "PKA-24",
+    "PKA-08"
+   ],
+   "text": "1. Sinh viên được nghỉ học tạm thời và bảo lưu kết quả đã học trong các trường hợp sau:\na) Được điều động vào lực lượng vũ trang;\nb) Được cơ quan có thẩm quyền điều động, đại diện quốc gia tham dự các kỳ thi, giải đấu quốc tế;\nc) Bị ốm, thai sản hoặc tai nạn phải điều trị thời gian dài có chứng nhận của cơ sở khám bệnh, chữa bệnh có thẩm quyền theo quy định của Bộ Y tế;\nd) Vì lý do cá nhân khác nhưng đã phải học tối thiểu 01 học kỳ tại Đại học và không thuộc các trường hợp bị xem xét buộc thôi học hoặc xem xét kỷ luật.\n2. Thời gian nghỉ học tạm thời vì lý do cá nhân được tính vào thời gian học chính thức quy định tại khoản 5 Điều 2 của Quy chế này (Thời gian bảo lưu tối đa là 01 năm học).\n3. Thủ tục cho sinh viên nghỉ học tạm thời:\na) Sinh viên hoàn thành các nghĩa vụ đối với Đại học, làm đơn xin nghỉ học tạm thời và kèm theo các hồ sơ minh chứng;\nb) Trưởng đơn vị đào tạo tiếp nhận hồ sơ, đối chiếu các quy định tại khoản 1 Điều này và ký xác nhận trước khi gửi về Ban Công tác sinh viên và Khởi nghiệp;\nc) Ban Công tác sinh viên và Khởi nghiệp kiểm tra hồ sơ, ra quyết định cho sinh viên nghỉ học tạm thời và trình Giám đốc ký duyệt.\n4. Sinh viên nghỉ học tạm thời có kế hoạch trở lại học tập phải làm đơn gửi về Đơn vị đào tạo trước thời điểm bắt đầu đăng ký khối lượng học tập của học kỳ ít nhất 02 tuần;",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-38",
+   "support_types": [
+    "academic_support",
+    "academic_regulation"
+   ],
+   "title": "Học phần E-learning, tiểu luận, bài tập lớn: điều kiện được đánh giá",
+   "section": "Điều 9 khoản 6 điểm d",
+   "url": "https://phenikaa-uni.edu.vn/vi/post/dao-tao/phenikaa-dao-tao-dai-hoc/quy-che-dao-tao-trinh-do-dai-hoc-dai-hoc-phenikaa",
+   "applies_only_if": "học phần là E-learning hoặc có tiểu luận, bài tập lớn, đồ án",
+   "legal_basis": "Quyết định 1528/QĐ-ĐHP-ĐT ngày 20/04/2026",
+   "not_stated": "học phần cụ thể có thuộc loại này không (xem Đề cương chi tiết)",
+   "note": "Câu về E-learning trong bản gốc bị thiếu chữ 'không'; hiểu là sinh viên KHÔNG hoàn thành 100% hoạt động bắt buộc thì không được dự đánh giá kết thúc học phần.",
+   "see_also": [
+    "PKA-21"
+   ],
+   "text": "d) Được đánh giá và tính điểm học phần trừ các trường hợp sau:\n- Đối với học phần E-learning (E-learning hoàn toàn hoặc E-learning một phần): sinh viên cần hoàn thành 100% các hoạt động học tập bắt buộc trên hệ thống học tập trực tuyến (bao gồm: bài giảng, bài kiểm tra định kỳ, bài tập, thảo luận và các nhiệm vụ học tập khác được quy định trong Đề cương chi tiết học phần) sẽ không được tham dự đánh giá kết thúc học phần, nhận điểm 0 (không) là điểm học phần;\n- Đối với các học phần Tiểu luận, Bài tập lớn, Đồ án/Dự án: Sinh viên không báo cáo kết quả quá trình thực hiện hoặc không hoàn thành nhiệm vụ theo tiến độ yêu cầu trong Phiếu giao Tiểu luận, Bài tập lớn, Đồ án/Dự án sẽ không được tham dự đánh giá kết thúc học phần, nhận điểm 0 (không) là điểm học phần.",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-39",
+   "support_types": [
+    "academic_support"
+   ],
+   "title": "Giảng viên học phần hướng dẫn tự học và giải đáp thắc mắc",
+   "section": "Điều 9 khoản 5 điểm d",
+   "url": "https://phenikaa-uni.edu.vn/vi/post/dao-tao/phenikaa-dao-tao-dai-hoc/quy-che-dao-tao-trinh-do-dai-hoc-dai-hoc-phenikaa",
+   "applies_only_if": null,
+   "legal_basis": "Quyết định 1528/QĐ-ĐHP-ĐT ngày 20/04/2026",
+   "not_stated": null,
+   "text": "5. Trách nhiệm và quyền hạn của giảng viên được phân công giảng dạy các lớp học phần:\nd) Hướng dẫn sinh viên xây dựng kế hoạch tự học, phương pháp học tập và nghiên cứu phù hợp với đặc thù của học phần; bố trí thời gian hợp lý để hướng dẫn, giải đáp thắc mắc trong quá trình sinh viên tự học, chuẩn bị bài và làm bài tập thông qua các hình thức sau:\n- Tư vấn trực tiếp tại Văn phòng bộ môn/đơn vị đào tạo hoặc qua các kênh liên lạc chính thức trong giờ hành chính;\n- Thực hiện tư vấn, hỗ trợ sinh viên thông qua hệ thống học tập trực tuyến và các kênh thông tin chính thức được công bố; thường xuyên cập nhật và phản hồi trên hệ thống quản lý học tập của Đại học;",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-40",
+   "support_types": [
+    "finance",
+    "academic_regulation"
+   ],
+   "title": "Quy định học phí: hậu quả khi chưa nộp và vai trò của gia hạn",
+   "section": "Điều 30",
+   "url": "https://phenikaa-uni.edu.vn/vi/post/dao-tao/phenikaa-dao-tao-dai-hoc/quy-che-dao-tao-trinh-do-dai-hoc-dai-hoc-phenikaa",
+   "applies_only_if": null,
+   "legal_basis": "Quyết định 1528/QĐ-ĐHP-ĐT ngày 20/04/2026",
+   "not_stated": "điều kiện, hồ sơ, thời hạn xin gia hạn học phí",
+   "must_mention": "hậu quả chỉ áp dụng khi không nộp đúng hạn và không được xét gia hạn; nên hỏi về gia hạn sớm",
+   "see_also": [
+    "PKA-09",
+    "PKA-24",
+    "PKA-26"
+   ],
+   "text": "1. Ban Tài chính Kế toán của Đại học có trách nhiệm tính và thông báo học phí theo quy định, thời gian nộp và hướng dẫn cách thức nộp học phí cho sinh viên theo học kỳ hoặc theo đợt đăng ký học phần.\n2. Sinh viên thực hiện nghĩa vụ học phí theo Quy định về việc quản lý nguồn thu từ hoạt động giáo dục của Đại học. Sinh viên có nghĩa vụ nộp học phí trong thời gian Đại học thông báo để đảm bảo các quyền lợi học và thi. Sinh viên không hoàn thành nghĩa vụ học phí đúng thời gian quy định (và không được xét gia hạn học phí) sẽ không đủ điều kiện tham gia nhóm học, không đủ điều kiện dự thi tất cả các học phần và không được công nhận điểm học phần. Phần học phí này được ghi nợ và sinh viên có nghĩa vụ hoàn thành học phí này ở các lần đóng tiếp theo.",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-41",
+   "support_types": [
+    "academic_regulation"
+   ],
+   "title": "Vắng thi có lý do: hạn nộp đơn để thi bổ sung",
+   "section": "Điều 10 khoản 4",
+   "url": "https://phenikaa-uni.edu.vn/vi/post/dao-tao/phenikaa-dao-tao-dai-hoc/quy-che-dao-tao-trinh-do-dai-hoc-dai-hoc-phenikaa",
+   "applies_only_if": "sinh viên vắng thi vì lý do chính đáng và có minh chứng",
+   "legal_basis": "Quyết định 1528/QĐ-ĐHP-ĐT ngày 20/04/2026",
+   "not_stated": null,
+   "must_mention": "nộp đơn trong 10 ngày làm việc kể từ ngày thi",
+   "see_also": [
+    "PKA-06",
+    "PKA-31"
+   ],
+   "text": "4. Sinh viên vắng mặt trong buổi thi, đánh giá không có lý do chính đáng phải nhận điểm 0. Sinh viên vắng mặt có lý do chính đáng được dự thi, đánh giá bổ sung và được tính điểm lần đầu. Đối với thi kết thúc học phần, trong 10 ngày làm việc kể từ ngày thi, những sinh viên vắng mặt có lý do chính đáng phải làm đơn (kèm theo hồ sơ minh chứng cho lý do vắng mặt), ký xác nhận bởi Trưởng đơn vị quản lý sinh viên để được xem xét tham dự kỳ thi bổ sung do Phòng Khảo thí tổ chức.\n> Chép nguyên văn từ hai file PDF của Ban Đào tạo, Đại học Phenikaa (cổng qldtbeta.phenikaa-uni.edu.vn). Chỉ nối lại các dòng bị ngắt.",
    "verified_against_original": true
   }
  ]

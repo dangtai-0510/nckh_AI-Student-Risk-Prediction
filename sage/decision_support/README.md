@@ -17,7 +17,7 @@ khi chiếm ít nhất 5% tổng |TreeSHAP| và sinh viên có ít nhất một 
 
 ## Kho tri thức (cho bước RAG)
 
-`kb/phenikaa_kb.json`: 31 mục, đều là đoạn trích nguyên văn: 28 mục từ sổ tay sinh viên và 3 mục từ thủ tục của Ban Đào tạo (`kb/sources/`). Mỗi mục có mã, link, điều kiện áp dụng
+`kb/phenikaa_kb.json`: 41 mục, đều là đoạn trích nguyên văn: 25 mục từ sổ tay sinh viên, 10 mục từ Quy chế đào tạo số 1528/QĐ-ĐHP-ĐT, 3 mục từ thủ tục của Ban Đào tạo và 3 mục từ Quy chế công tác sinh viên số 4705/QĐ-ĐHP-CTSV&KN (`kb/sources/`). Mỗi mục có mã, link, điều kiện áp dụng
 (`applies_only_if`) và nội dung sổ tay không nêu (`not_stated`). Dựng lại khi sổ tay đổi:
 
 ```

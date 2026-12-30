@@ -83,9 +83,9 @@ def notes(o, pack, arm):
     if arm == "nokb": return []
     t = " ".join([o["summary"]] + [a["description"] + " " + " ".join(a["conditions_to_check"]) for a in o["actions"]]).lower(); cited = {c for a in o["actions"] for c in a["kb_ids"]}; n = []
     debt = any(x["label"] == "Đang có khoản nợ với trường" and x["value"] is True for e in pack["evidence"] if e["type"] == "model_factor" for x in e["observations"])
-    if debt and not re.search(r"xóa tên|không được đăng ký", t): n.append(("PKA-09", "Không nộp hoặc nộp không đủ học phí sẽ bị xóa tên khỏi danh sách học phần đã đăng ký và danh sách thi kết thúc học phần."))
+    if debt and not re.search(r"xóa tên|không được đăng ký|không đủ điều kiện dự thi|không được dự thi", t): n.append(("PKA-40", "Không nộp học phí đúng hạn và không được xét gia hạn thì không đủ điều kiện dự thi, không được công nhận điểm học phần. Nên hỏi về gia hạn sớm."))
     if debt and "quản lý lớp" not in t: n.append(("PKA-24", "Nếu sinh viên cần gia hạn nộp học phí: liên hệ cán bộ quản lý lớp trước, sau đó mang đơn lên văn phòng trường/khoa."))
-    if re.search(r"hủy (?:bớt )?(?:đăng ký )?học phần", t) and "50%" not in t: n.append(("PKA-29", "Hủy học phần sau đợt đăng ký có phí: 50% học phí học phần trong 2 tuần học đầu, 100% từ tuần thứ ba. Xác nhận mốc ngày với Ban Đào tạo."))
+    if re.search(r"(?:hủy|rút) (?:bớt )?(?:đăng ký )?học phần", t) and "50%" not in t: n.append(("PKA-36", "Rút học phần sau thời hạn điều chỉnh có phí: 50% học phí học phần đến hết tuần thứ 02, 100% từ tuần thứ 03. Xác nhận mốc ngày với Ban Đào tạo."))
     if "đăng ký bổ sung" in t and "tuần học đầu tiên" not in t: n.append(("PKA-30", "Đơn đăng ký bổ sung chỉ nhận trước tuần học đầu tiên của học kỳ."))
     if "PKA-01" in cited and not re.search(r"thang điểm", t): n.append(("PKA-01", "Cảnh báo học tập xét theo điểm trung bình của trường; cần tra điểm chính thức, không suy ra từ điểm trong hồ sơ này."))
     return n
