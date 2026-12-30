@@ -1,7 +1,7 @@
 {
- "source": "Sổ tay sinh viên Đại học Phenikaa, https://sotaysv.phenikaa-uni.edu.vn/home",
- "retrieved": "2026-12-26",
- "source_sha256": "49f024da5908c9816c727b948ca604e1c8fa615a374cb74d7be2411b863c0206",
+ "source": "Sổ tay sinh viên Đại học Phenikaa (https://sotaysv.phenikaa-uni.edu.vn/home, lấy 2026-12-26) và Thủ tục 1, 3 của Ban Đào tạo (lấy 2026-12-30)",
+ "retrieved": "2026-12-30",
+ "source_sha256": "7cca79819849409ff67c7715993276517f098319ff3eff9888f7c9981d28910d",
  "documents": [
   {
    "doc_id": "PKA-01",
@@ -56,6 +56,10 @@
    "applies_only_if": null,
    "legal_basis": null,
    "not_stated": "số tín chỉ tối thiểu/tối đa mỗi học kỳ, hạn rút học phần",
+   "see_also": [
+    "PKA-29",
+    "PKA-30"
+   ],
    "text": "Trước khi bắt đầu học kỳ mới (khoảng 4 tuần) Nhà trường sẽ thông báo Kế hoạch đăng ký học tập đến sinh viên;\nCăn cứ vào thời gian tổ chức đăng ký học của Nhà trường sinh viên đăng nhập vào hệ thống; chọn ĐĂNG KÝ TRỰC TUYẾN/ĐĂNG KÝ HỌC; chọn Kế hoạch tổ chức đăng ký học nhà trường đã ban hành (hình 3)\nTại màn hình giao diện (hình 3); chọn Kế hoạch đăng ký ở vùng ❺ nhấn dòng Tổng số tín chỉ đã đăng ký xuất hiện hình 5; để hủy lớp học phần nào nhấn nút lệnh HỦY tương ứng lớp học phần đó:",
    "verified_against_original": true
   },
@@ -85,6 +89,9 @@
    "applies_only_if": "có lý do bất khả kháng và minh chứng",
    "legal_basis": null,
    "not_stated": "hạn nộp đơn",
+   "see_also": [
+    "PKA-31"
+   ],
    "text": "- Sinh viên chỉ được hoãn thi trong các trường hợp bất khả kháng như:\n(I) Lý do sức khỏe phải nằm viện, chữa trị hoặc do bác sĩ chỉ định (có giấy tờ hợp pháp của Trung tâm y tế cấp xã/phường trở lên hoặc trạm y tế Đại học Phenikaa);\n(II) Tai nạn giao thông hoặc những tình huống bất thường khác;\n(III) Việc hiếu -hỉ của gia đình mà sinh viên không thể vắng mặt (liên quan trực tiếp tới người thân ruột thịt trong gia đình);\n(IV) Triệu tập của cơ quan chức năng có thẩm quyền;\n(VI) Sinh viên tham gia các kỳ thi khác của Đại học tổ chức hoặc được Đại học cử đi tham dự (có QĐ cử đi).\nNhững lý do liên quan đến kế hoạch riêng như du lịch cùng gia đình, đã đặt vé di chuyển trong và ngoài nước…đều không được chấp nhận là lý do chính đáng để hoãn tham gia kỳ thi hoặc các hoạt động đánh giá khác.\n- Sinh viên chỉ được phép hoãn thi khi cung cấp đầy đủ minh chứng và Đơn xin hoãn thi theo quy định.\n- Những sinh viên được phép hoãn thi từ kỳ trước và chưa thi bổ sung được thi bổ sung các học phần có ở đợt thi gần nhất.",
    "verified_against_original": true
   },
@@ -154,6 +161,7 @@
    "applies_only_if": "không thuộc diện miễn, giảm của Nhà nước; không có học bổng đầu khóa; học kỳ liền trước có GPA trên 3,2 và điểm rèn luyện trên 80; đủ số tín chỉ tối thiểu",
    "legal_basis": "Quyết định 1652/QĐ-ĐHP-CTSV&KN ngày 28/04/2026",
    "not_stated": null,
+   "must_mention": "chỉ xét khi GPA kỳ trước trên 3.2 và điểm rèn luyện trên 80",
    "text": "Căn cứ Quyết định số 1652/QĐ-ĐHP-CTSV&KN ngày 28/04/2026 của Giám đốc Đại học Phenikaa về việc ban hành Quy định về chính sách miễn, giảm học phí đối với sinh viên đại học hệ chính quy không thuộc đối tượng chính sách theo quy định của Nhà nước tại Đại học Phenikaa\n- Sinh viên có hoàn cảnh khó khăn không được hưởng chính sách miễn giảm theo quy định của Nhà nước;\n- Sinh viên có anh, chị, em ruột đang học tại Đại học Phenikaa;\n- Sinh viên nộp hồ sơ xét miễn, giảm trong thời gian 02 tuần sau khi có thông báo thu học phí của Đại học Phenikaa. Kết quả xét miễn, giảm được thông báo cho sinh viên trước thời điểm kết thúc đợt cuối cùng thu học phí của học kỳ xét.\n- Đang trong thời gian học tập của chương trình đào tạo chuẩn;\n- Không thuộc các đối tượng được hưởng chế độ chính sách được miễn, giảm học phí theo quy định của Nhà nước;\n- Không thuộc các đối tượng được học bổng đầu khóa của Đại học Phenikaa;\n- Học kỳ được xét phải học số tín chỉ tối thiểu theo quy định;\n- Điểm trung bình chung học tập của kỳ liền trước (GPA) > 3.2;\n- Điểm rèn luyện trung bình của kỳ liền trước > 80.\n1 | Hộ nghèo hoặc cận nghèo | 20 | A1\n2 | Mồ côi bố hoặc mẹ | 20 | A2\n3 | Hộ nghèo hoặc cận nghèo và mồ côi bố hoặc mẹ | 40 | A3\n4 | Hộ nghèo hoặc cận nghèo, bố hoặc mẹ mắc bệnh hiểm nghèo hoặc bị tai nạn không còn khả năng lao động | 40 | A4\n5 | Hộ nghèo hoặc cận nghèo, mồ côi bố hoặc mẹ, người còn lại mắc bệnh hiểm nghèo hoặc bị tai nạn không còn khả năng lao động | 45 | A5\n6 | Sinh viên bị bệnh hiểm nghèo hoặc gặp tai nạn mức độ nặng cần điều trị trong thời gian dài | 45 | A6\n7 | Gia đình chịu thiệt hại nặng nề do thiên tai, hỏa hoạn, dịch bệnh | 50 | A7\nGiảm 10% học phí/học kỳ, áp dụng cho sinh viên có kết quả xếp loại tốt hơn (Đối tượng B).\nTuỳ theo mức độ, Hội đồng xét miễn giảm của Đại học Phenikaa sẽ xem xét miễn, giảm từ 10-100% học phí (Đối tượng C).\n+ Bản sao có chứng thực giấy khai sinh của anh, chị, em ruột đang học tại Đại học Phenikaa;",
    "verified_against_original": true
   },
@@ -297,6 +305,10 @@
    "applies_only_if": null,
    "legal_basis": null,
    "not_stated": null,
+   "see_also": [
+    "PKA-06",
+    "PKA-31"
+   ],
    "text": "- Thang điểm chấm thi là thang điểm 10. Đối với các câu hỏi tự luận, các ý nhỏ được chấm lẻ đến 0,25 điểm. Đối với môn thi trắc nghiệm có thể chấm khác thang điểm 10 sau đó quy về thang điểm 10. Điểm bài thi làm tròn đến một chữ số thập phân. Đối với những trường hợp điểm thi là điểm liệt, điểm học phần bằng 0 (không) và phải học lại;\n- Những trường hợp sinh viên vắng mặt không có lý do chính đáng là những sinh viên không có đơn xin hoãn thi được phê duyệt, phải nhận điểm thi bằng 0 (không) và được tính điểm học phần bằng 0 (không); sinh viên vắng mặt có lý do chính đáng được thi bù ở những đợt kế tiếp và được tính điểm lần 1.",
    "verified_against_original": true
   },
@@ -417,6 +429,52 @@
    "legal_basis": null,
    "not_stated": null,
    "text": "| 26. Em cần tư vấn về chương trình đào tạo, cách thức xây dựng kế hoạch học tập cho toàn khóa học đảm bảo phù hợp với năng lực và hoàn cảnh của sinh viên ? Em cần tư vấn về lộ trình đăng ký học phần cho sinh viên ? Em cần tư vấn về phương pháp học tập và NCKH, tư vấn hướng nghiệp và việc làm cho sinh viên ? - Bạn tới Trường/Khoa đang theo học gặp thầy cô Cố vấn học tập để được tư vấn và hỗ trợ (ví dụ: sinh viên Khoa Luật thì tới trực tiếp văn phòng Khoa tại tầng 21 tòa A9,...). |",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-29",
+   "support_types": [
+    "academic_support",
+    "finance"
+   ],
+   "title": "Hủy học phần sau khi hết đợt đăng ký",
+   "section": "Thủ tục 1",
+   "url": "https://qldtbeta.phenikaa-uni.edu.vn/upload/ApisTinTuc/Doc/3984FE32CA964E57A190F3A82860BD88_202601210858402940_thu-tuc-1-ho-tro-dan.pdf",
+   "applies_only_if": "đợt đăng ký học đã kết thúc",
+   "legal_basis": null,
+   "not_stated": "mức phí với đơn nộp trong tuần học thứ nhất và thứ hai chưa rõ, cần hỏi Ban Đào tạo",
+   "must_mention": "phí hủy học phần 50% hoặc 100% học phí của học phần",
+   "text": "2. Hủy đăng ký: Đợt đăng ký học đã kết thúc và sinh viên không có nhu cầu học học phần đã đăng ký.\nThời gian Nhà trường nhận đơn hỗ trợ: Sau khi kết thúc đăng ký học; có mất phí theo thời gian nộp đơn:\n+ 50% học phí của học phần hủy nếu đơn nộp trước 02 tuần học đầu tiên của đợt học;\n+ 100% học phí của học phần hủy nếu đơn nộp từ tuần học thứ ba của đợt học.\nBước 1: Làm “Đơn xin hỗ trợ đăng ký/hủy học phần” theo mẫu, điền đầy đủ thông tin và ký xác nhận tại mục “Người viết đơn”\nBước 2: Xin xác nhận của của thầy/cô CVHT và Lãnh đạo Khoa quản lý sinh viên vào đơn\nBước 3: Nộp đơn có đầy đủ thông tin và chữ ký xác nhận về Phòng Đào tạo Đại học – Ban Đào tạo tại tầng 4 – Nhà A9",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-30",
+   "support_types": [
+    "academic_support"
+   ],
+   "title": "Đăng ký bổ sung học phần",
+   "section": "Thủ tục 1",
+   "url": "https://qldtbeta.phenikaa-uni.edu.vn/upload/ApisTinTuc/Doc/3984FE32CA964E57A190F3A82860BD88_202601210858402940_thu-tuc-1-ho-tro-dan.pdf",
+   "applies_only_if": "đợt đăng ký đã kết thúc và chưa bắt đầu tuần học đầu tiên của học kỳ",
+   "legal_basis": null,
+   "not_stated": null,
+   "must_mention": "chỉ nhận đơn trước tuần học đầu tiên",
+   "text": "1. Đăng ký bổ sung: Đợt đăng ký học đã kết thúc và sinh viên cần Nhà trường hỗ trợ đăng ký lớp học.\nThời gian Nhà trường nhận đơn hỗ trợ: Sau khi kết thúc đăng ký học và trước khi bắt đầu tuần học đầu tiên của học kỳ; không mất phí hỗ trợ.\nBước 1: Làm “Đơn xin hỗ trợ đăng ký/hủy học phần” theo mẫu, điền đầy đủ thông tin và ký xác nhận tại mục “Người viết đơn”\nBước 2: Xin xác nhận của của thầy/cô CVHT và Lãnh đạo Khoa quản lý sinh viên vào đơn\nBước 3: Nộp đơn có đầy đủ thông tin và chữ ký xác nhận về Phòng Đào tạo Đại học – Ban Đào tạo tại tầng 4 – Nhà A9",
+   "verified_against_original": true
+  },
+  {
+   "doc_id": "PKA-31",
+   "support_types": [
+    "academic_regulation"
+   ],
+   "title": "Thủ tục xin hoãn thi và thi bổ sung",
+   "section": "Thủ tục 3",
+   "url": "https://qldtbeta.phenikaa-uni.edu.vn/upload/ApisTinTuc/Doc/87239C2CC5794D89ABD94A8265F5E502_20260603132147520_tt3hoan-thi-va-thi-b.pdf",
+   "applies_only_if": "có lý do đột xuất, bất khả kháng và minh chứng hợp lệ",
+   "legal_basis": null,
+   "not_stated": "hạn nộp đơn",
+   "must_mention": "phải có minh chứng; quên lịch thi hoặc việc cá nhân không được hoãn",
+   "text": "I. XIN HOÃN THI\nĐối tượng áp dụng: Sinh viên gặp vấn đề đột xuất, bất khả kháng, không thể tham gia theo lịch thi đã ban hành, sinh viên phải nộp minh chứng hợp lệ khi xin hoãn thi (áp dụng theo Quy chế đào tạo Đại học).\nLưu ý: Không xử lý hoãn thi cho các trường hợp SV quên lịch thi, hoặc có việc cá nhân thông thường.\nBước 1: Làm “Đơn xin hoãn thi” theo mẫu, điền đầy đủ thông tin và ký xác nhận tại mục “Người viết đơn”\nBước 2: Xin xác nhận của của thầy/cô CVHT và Lãnh đạo Khoa quản lý sinh viên vào đơn\nBước 3: Nộp đơn có đầy đủ thông tin và chữ ký xác nhận về Phòng Khảo thí – Ban Đào tạo tại tầng 5 – Nhà A9\nII. ĐĂNG KÝ THI BỔ SUNG\nĐối tượng áp dụng: Chỉ áp dụng đối với sinh viên đã thực hiện thủ tục hoãn thi trước đó.\nSinh viên chủ động theo dõi lịch thi trong các đợt thi và làm đơn xin thi bổ sung theo hướng dẫn sau:\nBước 1: Làm “Đơn xin thi bổ sung” theo mẫu, điền đầy đủ thông tin và ký xác nhận tại mục “Người viết đơn”\nBước 2: Xin xác nhận của thầy/cô CVHT và Lãnh đạo Khoa quản lý sinh viên vào đơn\nBước 3: Nộp đơn có đầy đủ thông tin và chữ ký xác nhận về Phòng Khảo thí – Ban Đào tạo tại tầng 5 – Nhà A9",
    "verified_against_original": true
   }
  ]

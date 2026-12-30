@@ -57,6 +57,10 @@
    "khoảng 4 tuần",
    "Căn cứ vào thời gian tổ chức đăng ký học",
    "để hủy lớp học phần nào"
+  ],
+  "see_also": [
+   "PKA-29",
+   "PKA-30"
   ]
  },
  {
@@ -86,7 +90,10 @@
   "legal_basis": null,
   "not_stated": "hạn nộp đơn",
   "heading": "4.4. Điều kiện hoãn thi và thi bổ sung",
-  "lines_containing": null
+  "lines_containing": null,
+  "see_also": [
+   "PKA-31"
+  ]
  },
  {
   "doc_id": "PKA-07",
@@ -182,7 +189,8 @@
    "| A7",
    "Giảm 10%",
    "Hội đồng xét miễn giảm"
-  ]
+  ],
+  "must_mention": "chỉ xét khi GPA kỳ trước trên 3.2 và điểm rèn luyện trên 80"
  },
  {
   "doc_id": "PKA-11",
@@ -389,6 +397,10 @@
   "lines_containing": [
    "điểm thi là điểm liệt",
    "vắng mặt không có lý do chính đáng"
+  ],
+  "see_also": [
+   "PKA-06",
+   "PKA-31"
   ]
  },
  {
@@ -535,5 +547,65 @@
   "lines_containing": [
    "Em cần tư vấn về lộ trình đăng ký học phần"
   ]
+ },
+ {
+  "doc_id": "PKA-29",
+  "support_types": [
+   "academic_support",
+   "finance"
+  ],
+  "title": "Hủy học phần sau khi hết đợt đăng ký",
+  "section": "Thủ tục 1",
+  "url": "https://qldtbeta.phenikaa-uni.edu.vn/upload/ApisTinTuc/Doc/3984FE32CA964E57A190F3A82860BD88_202601210858402940_thu-tuc-1-ho-tro-dan.pdf",
+  "applies_only_if": "đợt đăng ký học đã kết thúc",
+  "legal_basis": null,
+  "not_stated": "mức phí với đơn nộp trong tuần học thứ nhất và thứ hai chưa rõ, cần hỏi Ban Đào tạo",
+  "must_mention": "phí hủy học phần 50% hoặc 100% học phí của học phần",
+  "heading": "THỦ TỤC 1. HỖ TRỢ ĐĂNG KÝ HỌC, RÚT ĐĂNG KÝ HỌC",
+  "lines_containing": [
+   "2. Hủy đăng ký",
+   "có mất phí theo thời gian",
+   "+ 50%",
+   "+ 100%",
+   "Đơn xin hỗ trợ đăng ký/hủy",
+   "Bước 2",
+   "Bước 3"
+  ]
+ },
+ {
+  "doc_id": "PKA-30",
+  "support_types": [
+   "academic_support"
+  ],
+  "title": "Đăng ký bổ sung học phần",
+  "section": "Thủ tục 1",
+  "url": "https://qldtbeta.phenikaa-uni.edu.vn/upload/ApisTinTuc/Doc/3984FE32CA964E57A190F3A82860BD88_202601210858402940_thu-tuc-1-ho-tro-dan.pdf",
+  "applies_only_if": "đợt đăng ký đã kết thúc và chưa bắt đầu tuần học đầu tiên của học kỳ",
+  "legal_basis": null,
+  "not_stated": null,
+  "must_mention": "chỉ nhận đơn trước tuần học đầu tiên",
+  "heading": "THỦ TỤC 1. HỖ TRỢ ĐĂNG KÝ HỌC, RÚT ĐĂNG KÝ HỌC",
+  "lines_containing": [
+   "1. Đăng ký bổ sung",
+   "không mất phí hỗ trợ",
+   "Đơn xin hỗ trợ đăng ký/hủy",
+   "Bước 2",
+   "Bước 3"
+  ]
+ },
+ {
+  "doc_id": "PKA-31",
+  "support_types": [
+   "academic_regulation"
+  ],
+  "title": "Thủ tục xin hoãn thi và thi bổ sung",
+  "section": "Thủ tục 3",
+  "url": "https://qldtbeta.phenikaa-uni.edu.vn/upload/ApisTinTuc/Doc/87239C2CC5794D89ABD94A8265F5E502_20260603132147520_tt3hoan-thi-va-thi-b.pdf",
+  "applies_only_if": "có lý do đột xuất, bất khả kháng và minh chứng hợp lệ",
+  "legal_basis": null,
+  "not_stated": "hạn nộp đơn",
+  "must_mention": "phải có minh chứng; quên lịch thi hoặc việc cá nhân không được hoãn",
+  "heading": "THỦ TỤC 3. THỰC HIỆN XIN HOÃN THI VÀ ĐĂNG KÝ THI BỔ SUNG",
+  "lines_containing": null
  }
 ]
