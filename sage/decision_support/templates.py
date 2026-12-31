@@ -2,13 +2,13 @@
 
 Cùng gói bằng chứng, cùng luật xác định tình huống (retrieve.needs) và cùng định dạng đầu ra với các cách dùng LLM.
 Câu chữ viết sẵn cho từng tình huống; chỉ số liệu được điền từ gói bằng chứng."""
+from decision_support import facts
 from decision_support.retrieve import needs
 
 FACTORS = {"finance": {"finance"}, "failed": {"results"}, "exam": {"assessment"}, "submission": {"submission"}, "repeat": {"study_history"},
            "online": {"activity", "activity_trend", "resource_use", "pre_course"}, "load_zero": {"study_load"}, "load_high": {"study_load"}, "load_low": {"study_load"}}
-PLAIN = {"activity_trend": "Hoạt động theo tuần giảm dần hoặc không đều."}      # nhóm có số đo khó đọc: dùng câu cố định
 SHORT = {"Điểm trung bình học phần đạt (thang 20; 0 = không có học phần đạt)": "điểm trung bình các học phần đạt (thang 20)", "Số tuần không có hoạt động (trên 4 tuần)": "số tuần không có hoạt động trong 4 tuần",
-         "Số ngày nộp sớm trung bình (âm = nộp muộn)": "số ngày nộp sớm trung bình", "Đã đóng học phí đúng hạn": "đóng học phí đúng hạn", "Đang có khoản nợ với trường": "còn nợ học phí", "Đang nhận học bổng": None,
+         "Đã đóng học phí đúng hạn": "đóng học phí đúng hạn", "Đang có khoản nợ với trường": "còn nợ học phí", "Đang nhận học bổng": None,
          "Số ngày hoạt động cao hơn hoặc bằng bao nhiêu % sinh viên cùng học phần": None}      # None: không hiển thị
 CV, QL, GV = "co_van_hoc_tap", "can_bo_quan_ly_lop", "giang_vien"
 # tình huống: [(loại, mô tả, người thực hiện, mã tài liệu, điều kiện cần kiểm tra, số ngày theo dõi)], câu hỏi, thông tin còn thiếu
@@ -39,13 +39,12 @@ T = {
                 "Việc học của em trong thời gian qua thế nào?", "Tình hình học tập hiện tại")}
 
 
-def _v(x): return "có" if x is True else "không" if x is False else str(x).replace(".", ",")
-
-
 def _reason(e):
-    if e["factor"] in PLAIN: return PLAIN[e["factor"]]
-    s = [(SHORT.get(o["label"], o["label"][0].lower() + o["label"][1:]), o) for o in e["observations"]]
-    return e["label"] + ". " + "; ".join(f"{l}: {_v(o['value'])}" + (f" (thường gặp {_v(o['typical'])})" if o.get("typical") is not None else "") for l, o in s if l).capitalize() + "."
+    s = []
+    for o in e["observations"]:
+        n, v, t, _ = facts.say(o); n = SHORT.get(o["label"], n[0].lower() + n[1:])
+        if n: s.append(f"{n}: {v}" + (f" (thường gặp {t})" if t is not None else ""))
+    return e["label"] + ". " + "; ".join(s).capitalize() + "."
 
 
 def build(pack):

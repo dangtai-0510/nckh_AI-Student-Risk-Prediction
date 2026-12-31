@@ -1,13 +1,15 @@
 {
  "model": "gemini-3.5-flash-lite",
  "files": {
-  "prompts/v4.md": "51d6dc68a698fbb6e3b2225464d7a8c60a51e31a8f4b43803ea1eaba79244efa",
-  "prompts/v4_kb.md": "c9529aceb9263be9ebc7db37b3d9186cc30c65ef954f4882042db0ef896f972d",
-  "prompts/v4_nokb.md": "6be592ed7e359d30a7449b551658eb618a5835f797345253dabac2e3fb5651e0",
+  "prompts/v5.md": "7d5aa7cdca62907cf8281eb808a0faf36c4e456736f566dd0df314d1e759ea1d",
+  "prompts/v5_kb.md": "214ec3256a08399f6970e601868269ac9a59cf13f4c4a914f8a40a079db8ca51",
+  "prompts/v5_nokb.md": "6be592ed7e359d30a7449b551658eb618a5835f797345253dabac2e3fb5651e0",
   "kb/phenikaa_kb.json": "64782e0fbf89d46c2c4424a57d0339cf091aec8c76ae76fd429db4bbe44ec8a7",
-  "generate.py": "5ec694c3846618e5fa13eb6abb4490b367ded2f2f2d0243eab37f99013e6bbbd",
+  "generate.py": "6e29b88043ad0f21eafc4d9c0074ef65f6b7168c6d62c64a3b9f396206886231",
   "retrieve.py": "d2801a58e241b8959524c394b03dd4b1aa85691f682f761adce121f8ac0ec08a",
-  "templates.py": "66c98d48da97436620f61bf29a61ba389b0e13becb7c17a84aa719acee5382ea",
-  "validate.py": "57d2caf94b3539ffe2fcad5b009193e05ddadc5effa2afc73870b4cfbbd53b8f"
+  "templates.py": "d4c1a87218bd64e952bce802b4d88be9efae2e1189679b1062b120ebb1340430",
+  "validate.py": "7c25dcc66f66f8ca7e033655a14ed3e7166dea6456873b3e07de9d0c8e606fa3",
+  "facts.py": "7ec08283e1be81cd83cbc7a70e46dce8bcf313cb8e80a1161bc34032f54360d7",
+  "../results/evidence/eval_cases.json": "50b68d94889d04c4e53ce63fcfb4cb16a929768d3d7d889ea7d31dc2fc69e920"
  }
 }

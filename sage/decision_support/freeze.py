@@ -1,15 +1,15 @@
-"""Khóa phiên bản trước khi chạy 40 hồ sơ chính thức: ghi mã băm của prompt, kho tri thức và code vào frozen.json.
+"""Khóa phiên bản trước khi chạy 40 hồ sơ chính thức: ghi mã băm của prompt, kho tri thức, code và danh sách hồ sơ vào frozen.json.
     python -m decision_support.freeze gemini-3.5-flash-lite     # chỉ chạy khi chốt
 generate --eval dừng lại nếu có tệp nào khác bản đã chốt."""
 import hashlib, json, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-FILES = ("prompts/v4.md", "prompts/v4_kb.md", "prompts/v4_nokb.md", "kb/phenikaa_kb.json", "generate.py", "retrieve.py", "templates.py", "validate.py")
+FILES = ("prompts/v5.md", "prompts/v5_kb.md", "prompts/v5_nokb.md", "kb/phenikaa_kb.json", "generate.py", "retrieve.py", "templates.py", "validate.py", "facts.py", "../results/evidence/eval_cases.json")
 
 
 def digest(p): return hashlib.sha256(p.read_bytes().replace(b"\r\n", b"\n")).hexdigest()      # Windows và Linux xuống dòng khác nhau
-def current(): return {f: digest(HERE / f) for f in FILES}
+def current(): return {f: digest(HERE / f) if (HERE / f).exists() else "không có tệp" for f in FILES}
 
 
 def problems(model, path=None):

@@ -5,23 +5,23 @@ Năm cách chạy (arm):
     nokb   SAGE + Gemini, không có tài liệu quy định            (A2 trong đề cương)
     fullkb SAGE + Gemini, đưa toàn bộ kho tri thức vào prompt   (mốc so sánh cho RAG)
     rag    SAGE + Gemini, chỉ đưa các mục do retrieve.py chọn    (A3 trong đề cương; cùng prompt với fullkb)
-    a4     lấy bản nháp của rag, kiểm tra bằng validate.py; có lỗi thì cho Gemini viết lại một lần, rồi code bổ sung lưu ý còn thiếu (A4)
+    a4     lấy bản nháp của rag, kiểm tra bằng validate.py; có lỗi thì cho Gemini viết lại tối đa hai lần, rồi code bổ sung lưu ý còn thiếu (A4)
 
 Dùng (từ thư mục sage/, cần biến môi trường GEMINI_API_KEY; chỉ dùng thư viện chuẩn của Python):
     python -m decision_support.generate --check                 # thử key và tên mô hình bằng một câu ngắn
     python -m decision_support.generate --dry-run               # xem prompt, không gọi API
     python -m decision_support.generate                         # 10 hồ sơ thử, cả năm cách
-    python -m decision_support.generate --eval                  # 40 hồ sơ chính thức; chỉ chạy sau khi đã chốt prompt và kho
+    python -m decision_support.generate --eval                  # 40 hồ sơ chính thức (eval_cases.json); chỉ chạy sau khi đã khóa phiên bản
 Kết quả: results/evidence/llm/{model}/{phiên bản prompt}/{arm}/{case_id}.json
 và results/evidence/llm/{model}/xem_ket_qua_{phiên bản}.html. Chạy lại sẽ bỏ qua hồ sơ đã có;
 nếu prompt hoặc kho tri thức đã đổi thì gọi lại, kết quả cũ chuyển sang thư mục {arm}_cu."""
 import argparse, hashlib, json, os, socket, sys, time, urllib.error, urllib.request
 from pathlib import Path
-from decision_support import templates, validate
+from decision_support import facts, templates, validate
 from decision_support.retrieve import retrieve
 
 HERE = Path(__file__).resolve().parent; EVID = HERE.parent / "results" / "evidence"; OUT = EVID / "llm"
-PROMPT_VERSION = "v4"; MODEL = "gemini-3.8-flash"; ARMS = ("a1", "nokb", "fullkb", "rag", "a4")
+PROMPT_VERSION = "v5"; MODEL = "gemini-3.8-flash"; ARMS = ("a1", "nokb", "fullkb", "rag", "a4"); REWRITES = 2
 API = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
 ACTIONS = ["contact_student", "study_support", "submission_followup", "course_registration", "finance_referral", "academic_regulation", "it_support", "monitoring"]
 WHO = ["co_van_hoc_tap", "can_bo_quan_ly_lop", "giang_vien", "phong_ban", "sinh_vien"]
@@ -46,25 +46,6 @@ def load_kb():
     return [{k: d[k] for k in keep if d.get(k)} for d in json.loads((HERE / "kb" / "phenikaa_kb.json").read_text(encoding="utf-8"))["documents"]]
 
 
-# Nhãn khó đọc trong gói bằng chứng được đổi sang lời thường trước khi đưa cho LLM; số liệu giữ nguyên.
-RELABEL = {"Độ dốc hoạt động theo tuần (âm = giảm dần)": "Thay đổi hoạt động qua các tuần (số âm là giảm dần)",
-           "Độ dao động hoạt động giữa các tuần (cao = thất thường)": "Mức không đều giữa các tuần (càng cao càng thất thường)",
-           "Số ngày hoạt động cao hơn hoặc bằng bao nhiêu % sinh viên cùng học phần": "Tỷ lệ sinh viên cùng học phần có số ngày hoạt động bằng hoặc ít hơn sinh viên này",
-           "Tỷ lệ sinh viên cùng học phần có số ngày hoạt động thấp hơn hoặc bằng": "Tỷ lệ sinh viên cùng học phần có số ngày hoạt động bằng hoặc ít hơn (số liệu của nhóm)"}
-DIRECTION = {"raises": "làm tăng nguy cơ", "lowers": "yếu tố tốt, không dùng làm lý do"}
-
-
-def readable(ev):
-    out = []
-    for e in ev:
-        e = dict(e)
-        if "direction" in e: e["direction"] = DIRECTION[e["direction"]]
-        for k in ("observations", "items"):
-            if k in e: e[k] = [{**o, "label": RELABEL.get(o["label"], o["label"])} for o in e[k]]
-        out.append(e)
-    return out
-
-
 def docs_for(pack, arm, kb):
     """Các mục tài liệu LLM được đọc ở từng cách chạy."""
     if arm == "nokb": return []
@@ -76,14 +57,14 @@ def docs_for(pack, arm, kb):
 def build_prompt(pack, arm, kb=None):
     """Trả về (system, user). Bỏ tên bộ dữ liệu và thông tin nội bộ để LLM không dựa vào dữ liệu công khai đã biết."""
     case = {k: pack[k] for k in ("case_id", "cutoff", "evidence", "limitations")}
-    case["evidence"] = readable(case["evidence"]); case["case_id"] = "SV-" + pack["case_id"].split("-")[1]
+    case["evidence"] = facts.for_llm(pack); case["case_id"] = "SV-" + pack["case_id"].split("-")[1]
     system = read(f"{PROMPT_VERSION}.md") + "\n\n" + read(f"{PROMPT_VERSION}_{'nokb' if arm == 'nokb' else 'kb'}.md")
     user = "" if arm == "nokb" else "TÀI LIỆU CỦA TRƯỜNG:\n" + json.dumps(kb if kb is not None else docs_for(pack, arm, load_kb()), ensure_ascii=False) + "\n\n"
     return system, user + "GÓI BẰNG CHỨNG:\n" + json.dumps(case, ensure_ascii=False)
 
 
 def fix_prompt(user, draft, bad):
-    """Yêu cầu viết lại một lần khi bản nháp của rag có lỗi (dùng cho a4)."""
+    """Yêu cầu viết lại khi bản nháp của rag có lỗi (dùng cho a4)."""
     return (user + "\n\nBẢN NHÁP TRƯỚC:\n" + json.dumps(draft, ensure_ascii=False) + "\n\nBẢN NHÁP CÓ CÁC LỖI SAU:\n" + "\n".join(f"- {validate.KIND[k]}: {t}" for k, t in bad)
             + "\n\nViết lại toàn bộ JSON. Chỉ sửa các lỗi trên, giữ nguyên các phần khác.")
 
@@ -181,7 +162,7 @@ def main():
     if a.eval and not a.dry_run:
         from decision_support.freeze import problems
         if (e := problems(a.model)): sys.exit("Chưa chạy 40 hồ sơ chính thức được: " + "; ".join(e))
-    if a.eval: dev = {c["case_id"] for c in dev_cases(cases, 10)}; sel = [c for c in cases if c["case_id"] not in dev]
+    if a.eval: sel = json.loads((EVID / "eval_cases.json").read_text(encoding="utf-8"))      # hồ sơ mới, không trùng 50 hồ sơ đã dùng để chỉnh
     arms = [x for x in ARMS if not a.arm or x in a.arm]
     if a.dry_run:
         for arm in (x for x in arms if x not in ("a1", "a4")): s, u = build_prompt(sel[0], arm, docs_for(sel[0], arm, kb)); print(f"===== {arm}: {len(s) + len(u)} ký tự =====\n{s}\n-----\n{u if arm == 'nokb' else u[:1500] + ' ...'}\n")
@@ -205,16 +186,19 @@ def main():
                 sha = hashlib.sha256((json.dumps(o0, ensure_ascii=False, sort_keys=True) + repr(bad0)).encode()).hexdigest()
                 if f.exists() and json.loads(f.read_text(encoding="utf-8")).get("prompt_sha256") == sha: print(f"{tag}: đã có, bỏ qua"); continue
                 out, m, bad1 = o0, {}, bad0
-                if bad0:
-                    print(f"{tag}: bản rag có {len(bad0)} lỗi, đang gọi để viết lại...", flush=True); s, u = build_prompt(c, "rag", [d0 for d0 in kb if d0["doc_id"] in given])
-                    try: r = call(a.model, s, fix_prompt(u, o0, bad0), key)
-                    except ApiError as e: print(f"{tag}: LỖI {e}"); fail += 1; continue
-                    o1, _, _ = parse(r); m = r.get("usageMetadata", {}); tok[0] += m.get("promptTokenCount", 0); tok[1] += m.get("candidatesTokenCount", 0) + m.get("thoughtsTokenCount", 0)
+                s, u = build_prompt(c, "rag", [d0 for d0 in kb if d0["doc_id"] in given]); n = 0; err = None
+                while bad1 and n < REWRITES:
+                    n += 1; print(f"{tag}: còn {len(bad1)} lỗi, đang gọi để viết lại lần {n}...", flush=True)
+                    try: r = call(a.model, s, fix_prompt(u, out, bad1), key)
+                    except ApiError as e: err = e; break
+                    o1, _, _ = parse(r); mm = r.get("usageMetadata", {}); m = {k: m.get(k, 0) + mm.get(k, 0) for k in ("promptTokenCount", "candidatesTokenCount", "thoughtsTokenCount")}
+                    tok[0] += mm.get("promptTokenCount", 0); tok[1] += mm.get("candidatesTokenCount", 0) + mm.get("thoughtsTokenCount", 0)
                     if o1 is not None:
                         b1 = validate.check(o1, c, "rag", given)
-                        if len(b1) < len(bad0): out, bad1 = o1, b1
+                        if len(b1) < len(bad1): out, bad1 = o1, b1
                     time.sleep(a.wait)
-                f.write_text(json.dumps(dict(case_id=c["case_id"], arm=arm, model=a.model, prompt_version=PROMPT_VERSION, prompt_sha256=sha, docs=r0["docs"], errors_before=bad0, errors_after=bad1, usage=m,
+                if err: print(f"{tag}: LỖI {err}"); fail += 1; continue
+                f.write_text(json.dumps(dict(case_id=c["case_id"], arm=arm, model=a.model, prompt_version=PROMPT_VERSION, prompt_sha256=sha, docs=r0["docs"], errors_before=bad0, errors_after=bad1, rewrites=n, usage=m,
                     notes=validate.notes(out, c, "a4"), review_flags=review_flags(out, c) + [f"còn {len(bad1)} lỗi code bắt được"] * bool(bad1), output=out), ensure_ascii=False, indent=1), encoding="utf-8")
                 print(f"{tag}: " + ("bản rag đã sạch, giữ nguyên" if not bad0 else f"lỗi {len(bad0)} -> {len(bad1)}")); continue
             docs = docs_for(c, arm, kb); ids = [d["doc_id"] for d in docs]; s, u = build_prompt(c, arm, docs); sha = hashlib.sha256((s + u).encode()).hexdigest()
